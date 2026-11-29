@@ -1442,5 +1442,22 @@
     "scorer_team_id": "21",
     "final_home_score": 38.0,
     "final_away_score": 39.0
+  },
+  "401873093_Game_Total_Under": {
+    "id": "401873093_Game_Total_Under",
+    "game_id": "401873093",
+    "home_id": "24",
+    "away_id": "17",
+    "home_team": "Los Angeles Chargers",
+    "away_team": "New England Patriots",
+    "label": "Game Total Under",
+    "prob": 70,
+    "logged_at": "2026-11-29T21:28:48.522229+00:00",
+    "logged_period": 1,
+    "logged_clock": "6:47",
+    "logged_home_score": 0.0,
+    "logged_away_score": 0.0,
+    "pregame_total": 49.5,
+    "status": "pending"
   }
 }
