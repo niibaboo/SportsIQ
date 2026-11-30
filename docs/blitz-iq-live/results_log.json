@@ -1458,6 +1458,25 @@
     "logged_home_score": 0.0,
     "logged_away_score": 0.0,
     "pregame_total": 49.5,
+    "status": "hit",
+    "final_home_score": 10.0,
+    "final_away_score": 35.0
+  },
+  "401873086_Game_Total_Under": {
+    "id": "401873086_Game_Total_Under",
+    "game_id": "401873086",
+    "home_id": "5",
+    "away_id": "13",
+    "home_team": "Cleveland Browns",
+    "away_team": "Las Vegas Raiders",
+    "label": "Game Total Under",
+    "prob": 88,
+    "logged_at": "2026-11-30T02:51:23.595364+00:00",
+    "logged_period": 2,
+    "logged_clock": "0:00",
+    "logged_home_score": 10.0,
+    "logged_away_score": 3.0,
+    "pregame_total": 49.0,
     "status": "pending"
   }
 }
