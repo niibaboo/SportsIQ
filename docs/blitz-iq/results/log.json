@@ -18772,9 +18772,10 @@
     "athlete_id": "4047650",
     "stat_key": "REC",
     "logged_at": "2026-10-15T13:08:55.290997+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 11.0,
+    "verified_at": "2026-11-30T20:47:28.960361+00:00"
   },
   {
     "id": "ffa04557825ea197",
@@ -18791,9 +18792,10 @@
     "athlete_id": "4047650",
     "stat_key": "TD",
     "logged_at": "2026-10-15T13:08:55.290999+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0.0,
+    "verified_at": "2026-11-30T20:47:28.960410+00:00"
   },
   {
     "id": "c859b58ca54b5e9b",
@@ -18810,9 +18812,10 @@
     "athlete_id": "8439",
     "stat_key": "YDS",
     "logged_at": "2026-10-15T13:08:55.291002+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 253.0,
+    "verified_at": "2026-11-30T20:47:28.960417+00:00"
   },
   {
     "id": "aa1b72003a1b3148",
@@ -18829,9 +18832,10 @@
     "athlete_id": "4430802",
     "stat_key": "REC",
     "logged_at": "2026-10-15T13:08:55.291006+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4.0,
+    "verified_at": "2026-11-30T20:47:28.960424+00:00"
   },
   {
     "id": "ada04b6ec29eaa19",
@@ -18848,9 +18852,10 @@
     "athlete_id": "4430802",
     "stat_key": "TD",
     "logged_at": "2026-10-15T13:08:55.291008+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1.0,
+    "verified_at": "2026-11-30T20:47:28.960446+00:00"
   },
   {
     "id": "c061df85b3dd9aa2",
@@ -18867,9 +18872,10 @@
     "athlete_id": "4569987",
     "stat_key": "YDS",
     "logged_at": "2026-10-15T13:08:55.291011+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 50.0,
+    "verified_at": "2026-11-30T20:47:28.960452+00:00"
   },
   {
     "id": "6ef3ffae3428b99f",
@@ -18886,9 +18892,10 @@
     "athlete_id": "4569987",
     "stat_key": "TD",
     "logged_at": "2026-10-15T13:08:55.291014+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0.0,
+    "verified_at": "2026-11-30T20:47:28.960473+00:00"
   },
   {
     "id": "6cb17bf7eb1457c6",
