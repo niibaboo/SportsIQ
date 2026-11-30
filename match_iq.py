@@ -1597,7 +1597,7 @@ SCANNER_CONFIGS = [
     },
     {
         "dir": "over45", "market_key": "over45", "min": SCANNER_OVER45_MIN,
-        "title": "Over 4.5 Goals Daily Scanner", "icon": "🎯", "badge_label": "O4.5",
+        "title": "Over 4.5 Goals Daily Scanner", "icon": "🥅", "badge_label": "O4.5",
         "subtitle_fmt": f"All matches with ≥{SCANNER_OVER45_MIN}% Over 4.5 probability",
     },
     {
@@ -1661,8 +1661,14 @@ def post_daily_digest_to_telegram(all_predictions):
             continue
         top = max(qualified, key=lambda p: _scanner_badge_value(p, cfg["market_key"]))
         val = _scanner_badge_value(top, cfg["market_key"])
-        lines.append(f"{cfg['icon']} {cfg['badge_label']}: {top['home_team']} vs {top['away_team']} "
-                      f"— {val}% ({top['league']})")
+        # Win & BTTS is two-sided, so name the picked side (2026-11-30, user
+        # request: the post didn't say which team had to win).
+        pick = ""
+        if cfg["market_key"] == "win_btts_best":
+            side_team = top["home_team"] if top["win_btts_side"] == "home" else top["away_team"]
+            pick = f" — {side_team} to win & BTTS"
+        lines.append(f"{cfg['icon']} {cfg['badge_label']}: {top['home_team']} vs {top['away_team']}"
+                      f"{pick} — {val}% ({top['league']})")
         any_picks = True
 
     if not any_picks:
