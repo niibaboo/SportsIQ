@@ -1,38 +1,5 @@
 {
-  "generated": "2026-11-30T02:51:23.592352+00:00",
-  "total_live": 1,
-  "games": [
-    {
-      "game_id": "401873086",
-      "home_id": "5",
-      "away_id": "13",
-      "home_team": "Cleveland Browns",
-      "away_team": "Las Vegas Raiders",
-      "home_score": 10.0,
-      "away_score": 3.0,
-      "period": 2,
-      "display_clock": "0:00",
-      "status": "Halftime",
-      "elapsed_minute": 30.0,
-      "minutes_remaining": 30.0,
-      "next_score": {
-        "home": 65,
-        "away": 35
-      },
-      "game_total_pace": {
-        "prob": 12,
-        "status": "On Pace: Under"
-      },
-      "model_signal": {
-        "label": "Game Total Under",
-        "prob": 88,
-        "qualifies": true
-      },
-      "pregame_projection": {
-        "exp_home": 27.0,
-        "exp_away": 22.0,
-        "exp_total": 49.0
-      }
-    }
-  ]
+  "generated": "2026-11-30T12:36:56.241800+00:00",
+  "total_live": 0,
+  "games": []
 }
