@@ -1480,5 +1480,22 @@
     "status": "hit",
     "final_home_score": 13.0,
     "final_away_score": 16.0
+  },
+  "401873094_Game_Total_Over": {
+    "id": "401873094_Game_Total_Over",
+    "game_id": "401873094",
+    "home_id": "27",
+    "away_id": "29",
+    "home_team": "Tampa Bay Buccaneers",
+    "away_team": "Carolina Panthers",
+    "label": "Game Total Over",
+    "prob": 72,
+    "logged_at": "2026-12-01T03:05:32.393049+00:00",
+    "logged_period": 3,
+    "logged_clock": "13:58",
+    "logged_home_score": 14.0,
+    "logged_away_score": 17.0,
+    "pregame_total": 49.1,
+    "status": "pending"
   }
 }
