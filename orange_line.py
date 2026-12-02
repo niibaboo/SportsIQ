@@ -187,8 +187,6 @@ def get_scoreboard(league_key, date_str=None):
 
 roster_cache = {}
 team_form_cache = {}
-team_event_id_cache = {}  # (league_key, team_id) -> {event date: event id}, for the
-                            # 1st-half division panel (needs per-game summaries)
 team_season_meta_cache = {}  # (league_key, team_id) -> FULL current-season dated
                                # (date, scored, allowed) tuples, no RECENT_GAMES trim --
                                # feeds the "100% Team Total" season feature below.
@@ -311,7 +309,6 @@ def get_team_form(league_key, team_id):
     # whether `scored` above ends up using the prior-season fallback
     # below, since "this season" for the 100% feature must never include
     # last season's games. Reuses current_events, so zero extra calls.
-    team_event_id_cache[cache_key] = {e.get('date', ''): e.get('id') for e in current_events if e.get('id')}
     team_season_meta_cache[cache_key] = (
         _extract_all_completed_team_games(current_events, team_id) if current_events else []
     )
@@ -1629,14 +1626,23 @@ SEASON_STREAK_UNDER_THRESHOLD = {"REB": 4.0, "AST": 2.0, "RA": 6.0, "PTS": 10.0,
 # mostly bench noise, so no Under line is defined for them. Thresholds are
 # judgment calls, not fitted: 1+ block / 1+ steal in EVERY game, 25+ PRA.
 SEASON_EXTRA_OVER = {"BLK": 1.0, "STL": 1.0, "PRA": 25.0}
-STAT_LABELS.update({"BLK": "Blocks", "STL": "Steals", "PRA": "Pts+Ast+Reb"})
+STAT_LABELS.update({"BLK": "Blocks", "STL": "Steals", "PRA": "Points+Assists+Rebounds",
+                    "PR": "Points+Rebounds", "PA": "Points+Assists"})
 # Panel trimmed to the four lines that matter (user request, 2026-11-24:
 # "kill the noise"): Over only, STRICTLY above the line, every game this
 # season. Under, RA, Blocks, Steals and Pts+Ast+Reb are switched off by
 # leaving them out of this dict (their helpers above are kept for reuse).
 SEASON_ALLOW_MISS_FROM = 5
-SEASON_PANEL_OVER = {"PTS": 20.0, "REB": 7.0, "AST": 5.0, "3PM": 2.0}
-SEASON_COMBINED = {"RA": ("REB", "AST"), "PRA": ("PTS", "REB", "AST")}
+SEASON_PANEL_OVER = {"PTS": 17.0, "REB": 7.0, "AST": 4.0, "3PM": 2.0}
+# Combo markets (user request 2026-12-02, from the book's Combos tab) live in
+# their own LAST-7 Real Streak panel below, not in this season panel
+# (user, same day: "make it last 7 real streak"). Lines are the SUM of the
+# single-stat lines above -- consistent, but a judgment call, not fitted.
+COMBO_STREAK_LINES = {"PRA": 28.0, "PR": 24.0, "PA": 21.0, "RA": 11.0}
+COMBO_STREAK_WINDOW = 7       # same last-7 window as Real Streak (RECENT_GAMES)
+COMBO_STREAK_MIN_LENGTH = 5   # consecutive most-recent games above the line
+SEASON_COMBINED = {"RA": ("REB", "AST"), "PRA": ("PTS", "REB", "AST"),
+                   "PR": ("PTS", "REB"), "PA": ("PTS", "AST")}
 
 
 def _season_values(league_key, athlete_id, stat_key, year):
@@ -1756,6 +1762,81 @@ def render_season_perfect_panel(entries):
     )
     filters = SEASON_FILTER_BAR.format(fixture_options=fixture_options, stat_options=stat_options)
     return SEASON_PERFECT_PANEL_TEMPLATE.format(recent=RECENT_GAMES, filters=filters, cards=cards)
+
+
+# --- Combo Streaks (last 7) ------------------------------------------------
+# Real-Streak logic (consecutive most-recent games, walking backward, stopping
+# at the first game that does not clear the line) applied to the book's
+# combo markets within the last COMBO_STREAK_WINDOW games. STRICTLY above the
+# line, like the season panel. Reads the full-season dated gamelog cache via
+# _season_values (combos are summed game by game, date-matched), so no extra
+# requests. The single-stat Hot Form / Real Streak panel stays hidden.
+
+def build_combo_streak_entries(predictions):
+    entries = []
+    for p in predictions:
+        league_key = p.get("league", "").lower()
+        current_year = _current_season_year(league_key)
+        for team_name, props in [(p["home_team"], p.get("home_props") or []),
+                                   (p["away_team"], p.get("away_props") or [])]:
+            for prop in props:
+                for stat_key, line in COMBO_STREAK_LINES.items():
+                    values = _season_values(league_key, prop["player_id"], stat_key, current_year)
+                    window = values[-COMBO_STREAK_WINDOW:]
+                    streak = 0
+                    for v in reversed(window):
+                        if v > line:
+                            streak += 1
+                        else:
+                            break
+                    if streak >= COMBO_STREAK_MIN_LENGTH:
+                        entries.append({
+                            "name": prop["name"], "team": team_name, "league": p.get("league", ""),
+                            "match": p["match"], "stat": stat_key, "line": line, "values": window,
+                            "streak": streak, "player_id": prop["player_id"],
+                            "game_id": p.get("game_id"), "date": p.get("date", ""),
+                        })
+    entries.sort(key=lambda e: (-e["streak"], e["name"]))
+    return entries
+
+
+def render_combo_streak_panel(entries):
+    if not entries:
+        return ""
+    fixtures = sorted({e["match"] for e in entries})
+    stats = [s for s in COMBO_STREAK_LINES if any(e["stat"] == s for e in entries)]
+    rows = ""
+    for e in entries:
+        chips = "".join(
+            f'<span style="display:inline-block;margin:1px 2px 1px 0;padding:1px 5px;border-radius:4px;font-size:10px;'
+            f'background:{"#12301f" if v > e["line"] else "#3a1414"};color:{"#10b981" if v > e["line"] else "#f87171"}">{v:g}</span>'
+            for v in e["values"])
+        rows += (f'<div class="combo-row" data-match="{html_lib.escape(e["match"], quote=True)}" data-stat="{e["stat"]}" '
+                 f'style="background:#241a14;border-radius:8px;padding:10px 12px;margin:8px 0;display:flex;gap:10px;align-items:flex-start">'
+                 f'<div style="min-width:56px;text-align:center;background:#0f0a08;border:1px solid #f59e0b;border-radius:8px;padding:6px 4px;flex-shrink:0">'
+                 f'<div style="font-size:9px;color:#998">STREAK</div>'
+                 f'<div style="font-size:18px;font-weight:bold;color:#f59e0b">{e["streak"]}</div></div>'
+                 f'<div style="flex:1;min-width:0"><div style="font-size:10px;color:#998">{html_lib.escape(e["league"])} · {html_lib.escape(e["match"])}</div>'
+                 f'<div style="font-size:14px;font-weight:bold;margin:1px 0 4px">{html_lib.escape(e["name"])} ({html_lib.escape(e["team"])}) '
+                 f'<span style="color:#998;font-weight:normal;font-size:11px">Over {e["line"]:g} {STAT_LABELS[e["stat"]]}</span></div>'
+                 f'<div style="line-height:1.6">{chips}</div>'
+                 f'<div style="font-size:10px;color:#998;margin-top:2px">{e["streak"]} straight above the line · last {len(e["values"])} games, oldest → newest</div></div></div>')
+    sel = ('background:#0f0a08;border:1px solid #3a2a20;color:#f59e0b;padding:5px 8px;border-radius:6px')
+    filters = (f'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:11px">'
+               f'<select id="comboFixtureFilter" onchange="filterComboStreak()" style="{sel}"><option value="all">All Fixtures</option>'
+               + "".join(f'<option value="{html_lib.escape(m, quote=True)}">{html_lib.escape(m)}</option>' for m in fixtures) + '</select>'
+               f'<select id="comboStatFilter" onchange="filterComboStreak()" style="{sel}"><option value="all">All Combos</option>'
+               + "".join(f'<option value="{s}">{STAT_LABELS[s]}</option>' for s in stats) + '</select></div>')
+    script = ("<script>function filterComboStreak(){var f=document.getElementById('comboFixtureFilter').value;"
+              "var s=document.getElementById('comboStatFilter').value;"
+              "document.querySelectorAll('.combo-row').forEach(function(r){"
+              "r.style.display=((f==='all'||r.getAttribute('data-match')===f)&&(s==='all'||r.getAttribute('data-stat')===s))?'flex':'none';});}</script>")
+    return ('<div style="background:#1a1310;border-radius:12px;padding:16px;margin:12px 0;border:1px solid #3a2a20">'
+            '<div style="font-size:14px;font-weight:bold;margin-bottom:10px">🔥 Combo Streaks — Last 7</div>'
+            f'<div style="font-size:11px;color:#998;margin-bottom:10px">Points+Assists+Rebounds, Points+Rebounds, Points+Assists and '
+            f'Assists+Rebounds. A player appears when his {COMBO_STREAK_MIN_LENGTH}+ most recent games in a row (within the last '
+            f'{COMBO_STREAK_WINDOW}) were all above the line; one bad game ends the streak. Lines are set by this tool, not the bookmaker — '
+            f'compare with the price on offer.</div>{filters}{rows}{script}</div>')
 
 
 # --- 100% Team Total ---------------------------------------------------
@@ -2195,8 +2276,8 @@ HTML_TEMPLATE = """<!DOCTYPE html><html><head><meta charset="utf-8">
 {builder}
 {streak_panel}
 {season_panel}
+{combo_streak_panel}
 {team_total_panel}
-{division_panel}
 {volume_panel}
 {cards}
 </body></html>"""
@@ -2477,7 +2558,7 @@ def _bucket_label(lo, hi):
     return f"{lo}+" if hi is None else f"{lo}-{hi}"
 
 
-def first_half_html(p):
+def first_half_margin_html(p):
     params = first_half_params(p)
     if not params:
         return ""
@@ -2516,6 +2597,90 @@ def first_half_html(p):
             '<div style="color:#776;font-size:10px;line-height:1.5;margin-top:4px">&ldquo;Fair&rdquo; odds = 1 divided by the model\'s chance; the bookmaker\'s margin-free chance removes their built-in margin. '
             'The spread behind these numbers is a starting guess until enough first halves are logged; '
             'a wrong spread moves the big-margin buckets the most.</div></details>')
+
+
+HALF_SPREAD_LINES = 9  # half-point lines shown either side of the model's expected margin
+
+
+def first_half_spread_html(p):
+    """1st Half Result (home / tie / away) + Alternative 1st Half Point Spread ladder.
+    Same margin model as the winning-margin block: D = home - away ~ Normal(mu, sd).
+    Half-point lines only (no pushes): home covers a handicap of h when D > -h."""
+    params = first_half_params(p)
+    if not params:
+        return ""
+    mu, sd = params
+    home, away = p['home_team'], p['away_team']
+    box_style = ('style="width:58px;background:#0f0a08;color:#e8dcd0;border:1px solid #443;'
+                 'border-radius:4px;padding:3px;text-align:center"')
+    cell = 'style="padding:3px 4px;text-align:center"'
+
+    def inp(pr, grp):
+        pr = min(max(pr, 0.0005), 0.9995)
+        return (f'<td {cell}><input type="number" step="0.01" min="1.01" inputmode="decimal" class="fhsin" '
+                f'data-g="{grp}" data-p="{pr:.5f}" placeholder="odds" {box_style}>'
+                f'<div class="fhso" style="font-size:10px;color:#998">{pr * 100:.1f}% &middot; fair {1 / pr:.2f}</div></td>')
+
+    # 1st half result (3-way, from the integer margin with the same continuity correction)
+    p_tie = norm_cdf(0.5, mu, sd) - norm_cdf(-0.5, mu, sd)
+    p_home = 1 - norm_cdf(0.5, mu, sd)
+    p_away = norm_cdf(-0.5, mu, sd)
+    res = (f'<table style="width:100%;border-collapse:collapse"><tr style="color:#e8dcd0"><th>{home}</th><th>Tie</th><th>{away}</th></tr>'
+           f'<tr>{inp(p_home, "res")}{inp(p_tie, "res")}{inp(p_away, "res")}</tr></table>'
+           '<div class="fhss" data-g="res" style="margin:2px 0 8px;color:#998"></div>')
+
+    # Spread ladder centred on the model's expected margin
+    base = math.floor(-mu) + 0.5
+    rows = ""
+    for i in range(-(HALF_SPREAD_LINES // 2), HALF_SPREAD_LINES // 2 + 1):
+        h = base + i  # handicap applied to the HOME team
+        p_h = 1 - norm_cdf(-h, mu, sd)
+        p_a = 1 - p_h
+        grp = f"s{i + HALF_SPREAD_LINES}"
+        rows += (f'<tr><td style="padding:3px 4px;color:#998;white-space:nowrap">{home} {h:+g}</td>{inp(p_h, grp)}'
+                 f'{inp(p_a, grp)}<td style="padding:3px 4px;color:#998;white-space:nowrap">{away} {-h:+g}</td>'
+                 f'<td class="fhss" data-g="{grp}" style="font-size:10px;color:#998"></td></tr>')
+    lead = home if mu > 0 else away
+    return ('<details class="fhs" style="background:#0f0a08;border-radius:8px;padding:8px 10px;margin-bottom:8px;font-size:11px">'
+            '<summary style="cursor:pointer;color:#ff9a2e">1st Half Result &amp; Alternative Spread — model vs bookmaker</summary>'
+            f'<div style="color:#998;margin:6px 0">Model: expected half-time lead {lead} by {abs(mu):.1f} (spread &plusmn;{sd:.1f}, uncalibrated). '
+            'Each box = the model\'s chance of that bet winning and its fair odds. Type the bookmaker\'s decimal odds to see their margin-free chance beside it '
+            '(removed per market: result across its 3 prices, each spread line across its 2).</div>'
+            f'<div style="color:#e8dcd0;margin:4px 0 4px"><b>1st Half Result</b></div>{res}'
+            '<div style="color:#e8dcd0;margin:4px 0 4px"><b>Alternative 1st Half Point Spread</b> (half-point lines; a handicap covers when the team\'s half-time score plus the handicap beats the opponent)</div>'
+            f'<table style="width:100%;border-collapse:collapse">{rows}</table>'
+            '<div style="color:#776;font-size:10px;line-height:1.5;margin-top:4px">Fair odds = 1 divided by the model\'s chance. '
+            'Lines far from the expected margin depend heavily on the spread guess, which stays a starting estimate until enough first halves are logged '
+            '(see the Results tracker\'s 1st-half calibration). Whole-number lines (with pushes) are not shown.</div></details>')
+
+
+def first_half_html(p):
+    return first_half_spread_html(p) + first_half_margin_html(p)
+
+
+FIRST_HALF_SPREAD_SCRIPT = """<script>
+(function(){
+  document.addEventListener('input', function(e){
+    var t = e.target;
+    if (!t.classList || !t.classList.contains('fhsin')) return;
+    var box = t.closest('.fhs'); if (!box) return;
+    var g = t.getAttribute('data-g');
+    var ins = Array.prototype.slice.call(box.querySelectorAll('.fhsin[data-g="' + g + '"]'));
+    var odds = ins.map(function(i){ return parseFloat(i.value); });
+    var filled = odds.filter(function(o){ return o > 1; }).length;
+    var total = 0; odds.forEach(function(o){ if (o > 1) total += 1 / o; });
+    ins.forEach(function(inp, k){
+      var out = inp.parentNode.querySelector('.fhso'), p = parseFloat(inp.getAttribute('data-p'));
+      var base = (p * 100).toFixed(1) + '% \\u00b7 fair ' + (1 / p).toFixed(2);
+      if (!(odds[k] > 1)) { out.textContent = base; return; }
+      if (filled < ins.length) { out.textContent = base + ' \\u00b7 book ' + (100 / odds[k]).toFixed(1) + '% (raw)'; return; }
+      out.textContent = base + ' \\u00b7 book ' + ((1 / odds[k]) / total * 100).toFixed(1) + '%';
+    });
+    var s = box.querySelector('.fhss[data-g="' + g + '"]');
+    if (s) s.textContent = filled < ins.length ? '' : 'margin ' + ((total - 1) * 100).toFixed(1) + '%';
+  });
+})();
+</script>"""
 
 
 FIRST_HALF_SCRIPT = """<script>
@@ -2817,173 +2982,6 @@ VOLUME_PANEL_TEMPLATE = """<div id="volPanel" data-k='{k_json}' style="backgroun
 </script>"""
 
 
-# ---------------------------------------------------------------------------
-# Division leaders -- FIRST-HALF winning-margin streaks (NBA only).
-# Top three teams per division are picked by full-game win% (tie -> point
-# differential) from team_season_meta_cache, which build_predictions already
-# fills for every NBA team. Their last DIVISION_CHIPS games' FIRST-HALF
-# margins come from per-game summaries (period linescores), so this costs up
-# to 18 teams x 7 games extra requests (de-duplicated, cached). The streak is
-# consecutive most-recent games in which the team led at half by
-# DIVISION_HALF_MARGIN_MIN+ points. The ranking is our own tally, not ESPN's.
-# ---------------------------------------------------------------------------
-DIVISION_HALF_MARGIN_MIN = 5
-DIVISION_CHIPS = 7
-DIVISION_TOP_N = 3
-NBA_DIVISIONS = {
-    "Atlantic": ["Celtics", "Nets", "Knicks", "76ers", "Raptors"],
-    "Central": ["Bulls", "Cavaliers", "Pistons", "Pacers", "Bucks"],
-    "Southeast": ["Hawks", "Hornets", "Heat", "Magic", "Wizards"],
-    "Northwest": ["Nuggets", "Timberwolves", "Thunder", "Trail Blazers", "Jazz"],
-    "Pacific": ["Warriors", "Clippers", "Lakers", "Suns", "Kings"],
-    "Southwest": ["Mavericks", "Rockets", "Grizzlies", "Pelicans", "Spurs"],
-}
-_summary_cache = {}
-
-
-def _division_of(team_name):
-    low = (team_name or "").lower()
-    for div, nicks in NBA_DIVISIONS.items():
-        for n in nicks:
-            if low.endswith(n.lower()):
-                return div
-    return None
-
-
-def _fetch_summary(league_key, event_id):
-    key = (league_key, event_id)
-    if key not in _summary_cache:
-        r = _get(f"{BASE_FMT.format(league=league_key)}/summary", params={"event": event_id})
-        try:
-            _summary_cache[key] = r.json() if r is not None else None
-        except Exception:
-            _summary_cache[key] = None
-    return _summary_cache[key]
-
-
-def _team_first_half_margin(summary, team_id):
-    """First-half margin from this team's point of view (2 quarters), or None."""
-    comps = (summary or {}).get("header", {}).get("competitions", [{}])[0].get("competitors", [])
-    me = next((c for c in comps if str((c.get("team") or {}).get("id", c.get("id"))) == str(team_id)), None)
-    opp = next((c for c in comps if c is not me), None)
-    if not me or not opp:
-        return None
-
-    def half(c):
-        ls = c.get("linescores") or []
-        if len(ls) < 3:  # finished game has 4+ periods
-            return None
-        try:
-            return sum(float(i.get("value", i.get("displayValue"))) for i in ls[:2])
-        except (TypeError, ValueError):
-            return None
-    h1, h2 = half(me), half(opp)
-    return None if h1 is None or h2 is None else h1 - h2
-
-
-def build_division_leaders(teams, predictions, season_cache=None, id_cache=None,
-                           summary_fn=None, league_key="nba"):
-    """Returns [(division, [team dicts])] with top-N per division."""
-    cache = team_season_meta_cache if season_cache is None else season_cache
-    ids = team_event_id_cache if id_cache is None else id_cache
-    fetch = summary_fn or _fetch_summary
-    playing = {}
-    for p in predictions:
-        if p.get("league", "").lower() == league_key:
-            playing[p["home_team"]] = p["away_team"]
-            playing[p["away_team"]] = p["home_team"]
-    by_div = {d: [] for d in NBA_DIVISIONS}
-    for t in teams:
-        info = t.get("team", t)
-        name = info.get("displayName") or info.get("name") or ""
-        tid = info.get("id")
-        div = _division_of(name)
-        if div is None:
-            print(f"  [DIAG] division panel: no division match for '{name}'")
-            continue
-        dated = cache.get((league_key, tid)) or []
-        if not dated:
-            continue
-        margins = [sc - al for _, sc, al in dated]
-        wins = sum(1 for m in margins if m > 0)
-        by_div[div].append({"name": name, "id": tid, "wins": wins, "losses": len(margins) - wins,
-                            "diff": sum(margins), "dated": dated, "opp": playing.get(name)})
-    out = []
-    missing = 0
-    for div in NBA_DIVISIONS:
-        rows = by_div[div]
-        rows.sort(key=lambda r: (-(r["wins"] / max(1, r["wins"] + r["losses"])), -r["diff"]))
-        rows = rows[:DIVISION_TOP_N]
-        for r in rows:
-            idmap = ids.get((league_key, r["id"])) or {}
-            halves = []
-            for d, _, _ in r["dated"][-DIVISION_CHIPS:]:
-                eid = idmap.get(d)
-                m = _team_first_half_margin(fetch(league_key, eid), r["id"]) if eid else None
-                halves.append(m)
-                if m is None:
-                    missing += 1
-            r["halves"] = halves
-            streak = 0
-            for m in reversed(halves):
-                if m is not None and m >= DIVISION_HALF_MARGIN_MIN:
-                    streak += 1
-                else:
-                    break
-            r["streak"] = streak
-            known = [m for m in halves if m is not None]
-            r["led"] = sum(1 for m in known if m > 0)
-            r["known"] = len(known)
-        if rows:
-            out.append((div, rows))
-    if missing:
-        print(f"  [DIAG] division panel: {missing} first-half margin(s) unreadable "
-              f"(no event id/summary/linescores) -- shown as '–', break the streak")
-    return out
-
-
-def render_division_panel(leaders):
-    if not leaders:
-        return ""
-    if all(r["known"] == 0 for _, rows in leaders for r in rows):
-        return ""  # linescores unavailable -- better no panel than an empty one
-    body = ""
-    for div, rows in leaders:
-        body += f'<div style="font-size:11px;color:#ff9a2e;margin:10px 0 4px">{html_lib.escape(div)} Division</div>'
-        for i, r in enumerate(rows, 1):
-            chips = "".join(
-                (f'<span style="display:inline-block;min-width:26px;text-align:center;margin:1px;padding:1px 4px;border-radius:4px;'
-                 f'font-size:10px;background:{"#12301f" if m > 0 else "#3a1414"};color:{"#10b981" if m > 0 else "#f87171"}'
-                 f'{";border:1px solid #10b981" if m >= DIVISION_HALF_MARGIN_MIN else ""}">{m:+.0f}</span>')
-                if m is not None else
-                '<span style="display:inline-block;min-width:26px;text-align:center;margin:1px;font-size:10px;color:#776">–</span>'
-                for m in r["halves"])
-            badge = (f'<span style="color:#10b981;font-weight:bold">🔥 {r["streak"]} straight leading at half by {DIVISION_HALF_MARGIN_MIN}+</span>'
-                     if r["streak"] >= 2 else
-                     (f'<span style="color:#cbd5e1">{r["streak"]} leading at half by {DIVISION_HALF_MARGIN_MIN}+</span>'
-                      if r["streak"] else '<span style="color:#776">no current streak</span>'))
-            opp = (f' <span style="color:#998">· plays {html_lib.escape(r["opp"])} next</span>' if r["opp"] else "")
-            body += (f'<div style="background:#241a14;border-radius:8px;padding:8px 10px;margin:4px 0">'
-                     f'<div style="font-size:13px;font-weight:bold">{i}. {html_lib.escape(r["name"])} '
-                     f'<span style="color:#998;font-weight:normal;font-size:11px">{r["wins"]}-{r["losses"]} · led at half in {r["led"]}/{r["known"]}</span></div>'
-                     f'<div style="font-size:11px;margin:2px 0">{badge}{opp}</div>'
-                     f'<div>{chips}</div></div>')
-    return ('<div style="background:#1a1310;border:1px solid #3a2a20;border-radius:12px;padding:12px 14px;margin:12px 0">'
-            '<div style="font-weight:bold;color:#ff9a2e">🏆 Division Leaders — 1st Half Margin Streaks</div>'
-            f'<div style="font-size:10px;color:#998;margin:2px 0 4px">Top {DIVISION_TOP_N} per division by win % (our tally). '
-            f'Chips = 1st-half margin in last {DIVISION_CHIPS} games, oldest → newest; green outline = led at half by {DIVISION_HALF_MARGIN_MIN}+.</div>'
-            f'{body}</div>')
-
-
-def division_panel_html(predictions):
-    try:
-        teams = get_teams("nba")
-        return render_division_panel(build_division_leaders(teams, predictions))
-    except Exception as e:
-        print(f"  [!] division panel skipped: {e}")
-        return ""
-
-
 def render_volume_panel(ranked):
     if not ranked:
         return ""
@@ -3135,10 +3133,11 @@ def make_html(predictions):
     page = HTML_TEMPLATE.format(
         recent=RECENT_GAMES, generated=datetime.now().strftime('%d %b %H:%M'),
         builder=builder, streak_panel=streak_panel, season_panel=season_panel,
-        team_total_panel=team_total_panel, division_panel=division_panel_html(predictions), volume_panel=render_volume_panel(volume_ranked), cards=cards,
+        combo_streak_panel=render_combo_streak_panel(build_combo_streak_entries(predictions)),
+        team_total_panel=team_total_panel, volume_panel=render_volume_panel(volume_ranked), cards=cards,
     )
     # The calculator script is added after .format (it carries JS braces).
-    return page.replace("</body>", FIRST_HALF_SCRIPT + "</body>")
+    return page.replace("</body>", FIRST_HALF_SCRIPT + FIRST_HALF_SPREAD_SCRIPT + "</body>")
 
 
 def write_csv(predictions, path):
