@@ -2736,10 +2736,20 @@ def team_stats_html(p):
         hist_home = team_stat_history(p.get('league'), p.get('home_props'), key, stat_label)
         recent = ""
         if hist_away or hist_home:
+            shared = _half((ma + mh) / 2)  # ONE line for both teams so the rows compare like with like
+            gap = ""
+            if hist_away and hist_home:
+                avg_a, avg_h = sum(hist_away) / len(hist_away), sum(hist_home) / len(hist_home)
+                recent_lead = 'h' if avg_h > avg_a else ('a' if avg_a > avg_h else 't')
+                agrees = recent_lead == best
+                gap = (f'<div style="margin:2px 0 4px;color:{"#7ee09a" if agrees else "#ffb74d"}">'
+                       f'Recent average: {away_team} {avg_a:.1f} vs {home_team} {avg_h:.1f} '
+                       f'({home_team if avg_h >= avg_a else away_team} +{abs(avg_h - avg_a):.1f}) &mdash; '
+                       f'{"agrees with" if agrees else "differs from"} the model pick</div>')
             recent = ('<div style="color:#776;font-size:9px;text-transform:uppercase;margin:6px 0 3px">'
-                      "Last games · rotation total (absent players at their average) · oldest → latest · green = over this team's projection</div>"
-                      + _chips_row(f"{away_team} {label.lower()}", hist_away, _half(ma))
-                      + _chips_row(f"{home_team} {label.lower()}", hist_home, _half(mh)))
+                      f"Last games · rotation total (absent players at their average) · oldest → latest · green = over the shared line {_fmt_num(shared)} (same for both teams)</div>"
+                      + _chips_row(f"{away_team} {label.lower()}", hist_away, shared)
+                      + _chips_row(f"{home_team} {label.lower()}", hist_home, shared) + gap)
         warn = ""
         for tm, proj, hist in ((away_team, ma, hist_away), (home_team, mh, hist_home)):
             dp = _disagree_pct(proj, hist)
