@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bet Journal — SportsIQ</title>
+<style>
+  body{background:#0b0f14;color:#fff;font-family:Arial,sans-serif;padding:12px;max-width:640px;margin:auto}
+  h2{text-align:center;margin:6px 0 2px}
+  .sub{text-align:center;color:#888;font-size:11px;margin:0 0 12px}
+  .box{background:#1a1f26;border:1px solid #2a3038;border-radius:12px;padding:14px;margin:12px 0}
+  .box h3{margin:0 0 8px;font-size:14px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  label{font-size:11px;color:#aaa;display:block;margin-bottom:2px}
+  input,select{width:100%;box-sizing:border-box;background:#0f1318;border:1px solid #333;color:#fff;border-radius:6px;padding:8px;font-size:14px}
+  button{background:#f59e0b;border:none;color:#000;font-weight:bold;padding:9px 14px;border-radius:6px;font-size:13px;cursor:pointer}
+  button.sm{padding:4px 8px;font-size:11px;margin-left:4px}
+  button.g{background:#22c55e}button.r{background:#ef4444;color:#fff}button.x{background:#2a3038;color:#ccc}
+  .card{background:#0f1318;border-radius:8px;padding:10px;text-align:center}
+  .card .k{font-size:10px;color:#888}.card .v{font-size:18px;font-weight:bold;margin-top:2px}
+  .good{color:#22c55e}.bad{color:#ef4444}.warn{color:#f59e0b}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th,td{padding:6px 4px;text-align:right;border-bottom:1px solid #233040}
+  th:first-child,td:first-child{text-align:left}
+  th{color:#8b98a8;font-weight:normal}
+  .note{font-size:10px;color:#8b98a8;line-height:1.5}
+  .bet{border-bottom:1px solid #233040;padding:8px 0;font-size:12px}
+  .bet .t{display:flex;justify-content:space-between}
+  #warn{font-size:12px;margin-top:6px}
+</style></head><body>
+<h2>📒 Bet Journal</h2>
+<p class="sub">Your real bets, real odds, real profit — not just hit rates. Max 2 legs per bet.</p>
+
+<div class="box">
+  <h3>Add a bet</h3>
+  <div class="grid">
+    <div><label>Date</label><input id="date" type="date"></div>
+    <div><label>Source (which model)</label>
+      <select id="src"><option>Match IQ</option><option>Orange Line</option><option>Blue Line</option><option>EuroLeague IQ</option><option>Euro Ice</option><option>Cards &amp; Corners IQ</option><option>Under IQ</option><option>Other</option></select></div>
+    <div style="grid-column:1/3"><label>Bet (e.g. Leipzig Win &amp; BTTS + Molde O2.5)</label><input id="desc" type="text" maxlength="120"></div>
+    <div><label>Leg 1 odds (decimal)</label><input id="o1" type="number" step="0.01" min="1.01"></div>
+    <div><label>Leg 2 odds (optional)</label><input id="o2" type="number" step="0.01" min="1.01"></div>
+    <div><label>Stake (£)</label><input id="stake" type="number" step="0.01" min="0.01"></div>
+    <div><label>Combined odds</label><input id="comb" type="text" readonly></div>
+  </div>
+  <div style="margin-top:10px"><button onclick="addBet()">Add bet</button></div>
+  <div id="warn"></div>
+</div>
+
+<div class="box">
+  <h3>Your limits &amp; settings</h3>
+  <div class="grid">
+    <div><label>Daily stake limit (£)</label><input id="dlim" type="number" step="1" min="0"></div>
+    <div><label>Weekly stake limit (£)</label><input id="wlim" type="number" step="1" min="0"></div>
+    <div><label>Flat-stake comparison (£ per bet)</label><input id="flat" type="number" step="1" min="1" value="10"></div>
+    <div><label>Judge after (settled bets)</label><input id="judge" type="number" step="10" min="10" value="100"></div>
+  </div>
+  <div id="limits" class="note" style="margin-top:6px"></div>
+</div>
+
+<div class="box"><h3>Results</h3><div id="verdict" class="note" style="margin-bottom:8px"></div><div class="grid" id="cards"></div>
+  <svg id="spark" viewBox="0 0 300 70" style="width:100%;height:70px;margin-top:10px"></svg></div>
+
+<div class="box"><h3>By source</h3><div style="overflow-x:auto"><table id="bysrc"></table></div></div>
+
+<div class="box"><h3>Bets</h3><div id="list"></div></div>
+
+<div class="box">
+  <h3>Backup</h3>
+  <p class="note">Bets are saved in this browser on this device only — clearing browser data deletes them. Export a backup now and then.</p>
+  <button class="x" onclick="exportData()">Export backup</button>
+  <button class="x" onclick="document.getElementById('imp').click()">Import backup</button>
+  <input id="imp" type="file" accept=".json" style="display:none">
+</div>
+<p class="note">A journal of your own bets — it doesn't place bets or give advice. Gambling carries a risk of loss; only stake what you can afford to lose.
+Support: GamCare 0808 8020 133 · BeGambleAware.org</p>
+
+<script>
+var KEY = "sportsiq_bet_journal_v1";
+var bets = [];
+var cfg = {dlim:"", wlim:"", flat:10, judge:100};
+var $ = function(id){ return document.getElementById(id); };
+
+function load(){
+  try { var d = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (d) { bets = d.bets || []; cfg = Object.assign(cfg, d.cfg || {}); } } catch(e){}
+}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify({bets:bets, cfg:cfg})); } catch(e){} }
+function money(x){ var a = Math.abs(x); return (x < 0 ? "-£" : "£") + a.toFixed(2); }
+function today(){ var d = new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function weekStart(ds){ var d = new Date(ds+"T12:00:00"); var wd = (d.getDay()+6)%7; d.setDate(d.getDate()-wd);
+  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function combined(b){ return b.o1 * (b.o2 || 1); }
+function pl(b){ if (b.result === "won") return b.stake * (combined(b) - 1); if (b.result === "lost") return -b.stake; return 0; }
+
+function updComb(){ var o1 = parseFloat($("o1").value), o2 = parseFloat($("o2").value);
+  $("comb").value = o1 > 1 ? (o1 * (o2 > 1 ? o2 : 1)).toFixed(2) : ""; }
+
+function stakeSums(ds){
+  var wk = weekStart(ds), d = 0, w = 0;
+  bets.forEach(function(b){ if (b.date === ds) d += b.stake; if (weekStart(b.date) === wk) w += b.stake; });
+  return {d:d, w:w};
+}
+
+function addBet(){
+  var o1 = parseFloat($("o1").value), o2 = parseFloat($("o2").value), stake = parseFloat($("stake").value);
+  if (!(o1 > 1) || !(stake > 0)) { $("warn").innerHTML = '<span class="bad">Enter leg 1 odds (above 1.00) and a stake.</span>'; return; }
+  if ($("o2").value && !(o2 > 1)) { $("warn").innerHTML = '<span class="bad">Leg 2 odds must be above 1.00 (or leave blank).</span>'; return; }
+  var date = $("date").value || today();
+  var s = stakeSums(date), dl = parseFloat(cfg.dlim), wl = parseFloat(cfg.wlim);
+  var over = [];
+  if (dl > 0 && s.d + stake > dl) over.push("daily limit £" + dl);
+  if (wl > 0 && s.w + stake > wl) over.push("weekly limit £" + wl);
+  if (over.length && !confirm("This stake takes you over your " + over.join(" and ") + ". Place it anyway?")) return;
+  bets.push({id:Date.now()+Math.random(), date:date, src:$("src").value, desc:$("desc").value.trim() || "(no description)",
+             o1:o1, o2:o2 > 1 ? o2 : null, stake:stake, result:"pending"});
+  save(); ["desc","o1","o2","stake"].forEach(function(i){ $(i).value = ""; }); updComb();
+  $("warn").innerHTML = '<span class="good">Added.</span>'; render();
+}
+function setResult(id, r){ bets.forEach(function(b){ if (b.id === id) b.result = r; }); save(); render(); }
+function del(id){ if (!confirm("Delete this bet?")) return; bets = bets.filter(function(b){ return b.id !== id; }); save(); render(); }
+
+function stats(list, flat){
+  var settled = list.filter(function(b){ return b.result === "won" || b.result === "lost"; });
+  var wins = settled.filter(function(b){ return b.result === "won"; }).length;
+  var staked = settled.reduce(function(a,b){ return a + b.stake; }, 0);
+  var profit = settled.reduce(function(a,b){ return a + pl(b); }, 0);
+  var be = settled.length ? settled.reduce(function(a,b){ return a + 1/combined(b); }, 0) / settled.length : 0;
+  var flatP = settled.reduce(function(a,b){ return a + (b.result === "won" ? flat * (combined(b) - 1) : -flat); }, 0);
+  var avgOdds = settled.length ? settled.reduce(function(a,b){ return a + combined(b); }, 0) / settled.length : 0;
+  return {n:settled.length, wins:wins, staked:staked, profit:profit, roi:staked ? profit/staked : null,
+          strike:settled.length ? wins/settled.length : null, be:be, flat:flatP, avgOdds:avgOdds};
+}
+function card(k,v,c){ return '<div class="card"><div class="k">'+k+'</div><div class="v '+(c||"")+'">'+v+'</div></div>'; }
+function pct(x){ return x === null ? "—" : (x*100).toFixed(1) + "%"; }
+
+function render(){
+  cfg.dlim = $("dlim").value; cfg.wlim = $("wlim").value; cfg.flat = parseFloat($("flat").value) || 10; cfg.judge = parseInt($("judge").value) || 100;
+  save();
+  var st = stats(bets, cfg.flat);
+  var c = st.profit >= 0 ? "good" : "bad";
+  $("cards").innerHTML =
+    card("Settled bets", st.n) + card("Profit / loss", money(st.profit), c) +
+    card("ROI (profit ÷ staked)", pct(st.roi), c) + card("Strike rate", pct(st.strike)) +
+    card("Break-even strike rate", st.n ? pct(st.be) : "—") + card("Avg odds", st.n ? st.avgOdds.toFixed(2) : "—") +
+    card("Total staked", money(st.staked)) + card("If flat £"+cfg.flat+" each", money(st.flat), st.flat >= 0 ? "good" : "bad");
+  var v = "";
+  if (!st.n) v = "No settled bets yet. Add bets and mark them Won / Lost when they finish.";
+  else {
+    var left = cfg.judge - st.n;
+    v = left > 0 ? "<span class='warn'>" + st.n + "/" + cfg.judge + " settled bets — too few to judge. Short runs of wins or losses are mostly luck.</span> "
+                 : "<span class='good'>" + st.n + " settled bets — a more meaningful sample.</span> ";
+    v += st.strike !== null && st.strike < st.be ? "Your strike rate is below the break-even level for the odds you take — you are losing to the bookmaker's margin."
+        : "Your strike rate is above break-even for the odds you take.";
+  }
+  $("verdict").innerHTML = v;
+
+  // sparkline of cumulative P/L over settled bets (date order)
+  var seq = bets.filter(function(b){ return b.result === "won" || b.result === "lost"; })
+                .sort(function(a,b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : a.id - b.id; });
+  var cum = 0, pts = [0], peak = 0, dd = 0;
+  seq.forEach(function(b){ cum += pl(b); pts.push(cum); if (cum > peak) peak = cum; if (peak - cum > dd) dd = peak - cum; });
+  var svg = "";
+  if (pts.length > 1){
+    var mn = Math.min.apply(null, pts), mx = Math.max.apply(null, pts); if (mx === mn) { mx += 1; mn -= 1; }
+    var path = pts.map(function(y,i){ return (i/(pts.length-1)*296+2).toFixed(1)+","+(66-(y-mn)/(mx-mn)*62).toFixed(1); }).join(" ");
+    var zero = (66-(0-mn)/(mx-mn)*62).toFixed(1);
+    svg = '<line x1="0" x2="300" y1="'+zero+'" y2="'+zero+'" stroke="#444" stroke-dasharray="3"/><polyline fill="none" stroke="'+(cum>=0?"#22c55e":"#ef4444")+'" stroke-width="2" points="'+path+'"/>';
+  }
+  $("spark").innerHTML = svg;
+  if (seq.length) $("verdict").innerHTML += "<br>Largest drop from a peak so far: <b>" + money(-dd) + "</b>.";
+
+  var srcs = {}; bets.forEach(function(b){ (srcs[b.src] = srcs[b.src] || []).push(b); });
+  var t = "<tr><th>Source</th><th>Bets</th><th>Strike</th><th>Profit</th><th>ROI</th></tr>";
+  Object.keys(srcs).forEach(function(k){ var s = stats(srcs[k], cfg.flat);
+    t += "<tr><td></td><td>"+s.n+"</td><td>"+pct(s.strike)+'</td><td class="'+(s.profit>=0?"good":"bad")+'">'+money(s.profit)+"</td><td>"+pct(s.roi)+"</td></tr>"; });
+  $("bysrc").innerHTML = t;
+  var rows = $("bysrc").rows; Object.keys(srcs).forEach(function(k,i){ rows[i+1].cells[0].textContent = k; });
+
+  var s = stakeSums(today()), dl = parseFloat(cfg.dlim), wl = parseFloat(cfg.wlim);
+  $("limits").innerHTML = "Staked today: <b class='"+(dl>0&&s.d>dl?"bad":"")+"'>"+money(s.d)+"</b>"+(dl>0?" / £"+dl:"")+
+    " · This week: <b class='"+(wl>0&&s.w>wl?"bad":"")+"'>"+money(s.w)+"</b>"+(wl>0?" / £"+wl:"")+
+    (dl>0||wl>0 ? "" : " — set limits above and the journal will warn you before you pass them.");
+
+  var list = bets.slice().sort(function(a,b){ return a.date < b.date ? 1 : a.date > b.date ? -1 : b.id - a.id; });
+  $("list").innerHTML = list.length ? "" : '<div class="note">No bets yet.</div>';
+  list.forEach(function(b){
+    var div = document.createElement("div"); div.className = "bet";
+    var top = document.createElement("div"); top.className = "t";
+    var l = document.createElement("span"); l.textContent = b.date + " · " + b.src + " — " + b.desc;
+    var r = document.createElement("b"); var p = pl(b);
+    r.textContent = b.result === "pending" ? "pending" : b.result === "void" ? "void" : money(p);
+    r.className = b.result === "won" ? "good" : b.result === "lost" ? "bad" : "warn"; top.appendChild(l); top.appendChild(r);
+    var m = document.createElement("div"); m.className = "note";
+    m.textContent = "Odds " + combined(b).toFixed(2) + (b.o2 ? " (" + b.o1 + " × " + b.o2 + ")" : "") + " · stake £" + b.stake.toFixed(2);
+    var acts = document.createElement("div"); acts.style.marginTop = "4px";
+    [["Won","g","won"],["Lost","r","lost"],["Void","x","void"],["Pending","x","pending"]].forEach(function(a){
+      var bt = document.createElement("button"); bt.className = "sm " + a[1]; bt.textContent = a[0];
+      bt.onclick = function(){ setResult(b.id, a[2]); }; acts.appendChild(bt); });
+    var d = document.createElement("button"); d.className = "sm x"; d.textContent = "Delete"; d.onclick = function(){ del(b.id); }; acts.appendChild(d);
+    div.appendChild(top); div.appendChild(m); div.appendChild(acts); $("list").appendChild(div);
+  });
+}
+
+function exportData(){
+  var blob = new Blob([JSON.stringify({bets:bets, cfg:cfg}, null, 2)], {type:"application/json"});
+  var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "bet_journal_backup_" + today() + ".json"; a.click();
+}
+$("imp").addEventListener("change", function(e){
+  var f = e.target.files[0]; if (!f) return; var rd = new FileReader();
+  rd.onload = function(){ try { var d = JSON.parse(rd.result);
+      if (!Array.isArray(d.bets)) throw new Error("not a journal backup");
+      if (!confirm("Replace the current journal with this backup (" + d.bets.length + " bets)?")) return;
+      bets = d.bets; cfg = Object.assign(cfg, d.cfg || {}); save(); init(); } catch(err){ alert("Could not import: " + err.message); } };
+  rd.readAsText(f);
+});
+function init(){ $("date").value = today(); $("dlim").value = cfg.dlim; $("wlim").value = cfg.wlim; $("flat").value = cfg.flat; $("judge").value = cfg.judge; updComb(); render(); }
+["o1","o2"].forEach(function(i){ $(i).addEventListener("input", updComb); });
+["dlim","wlim","flat","judge"].forEach(function(i){ $(i).addEventListener("input", render); });
+load(); init();
+</script></body></html>
