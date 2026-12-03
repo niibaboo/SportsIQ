@@ -1,38 +1,5 @@
 {
-  "generated": "2026-12-01T03:05:32.389936+00:00",
-  "total_live": 1,
-  "games": [
-    {
-      "game_id": "401873094",
-      "home_id": "27",
-      "away_id": "29",
-      "home_team": "Tampa Bay Buccaneers",
-      "away_team": "Carolina Panthers",
-      "home_score": 14.0,
-      "away_score": 17.0,
-      "period": 3,
-      "display_clock": "13:58",
-      "status": "13:58 - 3rd",
-      "elapsed_minute": 31.0,
-      "minutes_remaining": 29.0,
-      "next_score": {
-        "home": 45,
-        "away": 55
-      },
-      "game_total_pace": {
-        "prob": 72,
-        "status": "On Pace: Over"
-      },
-      "model_signal": {
-        "label": "Game Total Over",
-        "prob": 72,
-        "qualifies": true
-      },
-      "pregame_projection": {
-        "exp_home": 26.7,
-        "exp_away": 22.4,
-        "exp_total": 49.1
-      }
-    }
-  ]
+  "generated": "2026-12-03T22:46:01.609915+00:00",
+  "total_live": 0,
+  "games": []
 }
