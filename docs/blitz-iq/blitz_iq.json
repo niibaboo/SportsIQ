@@ -3147,41 +3147,41 @@
     },
     "home_props": [
       {
-        "name": "Mack Hollins",
+        "name": "Romeo Doubs",
         "position": "WR",
         "label": "Receptions",
         "dist": "poisson",
         "std": null,
-        "projected": 3.8,
+        "projected": 2.9,
         "n_games": 5,
         "recent_values": [
-          3.0,
-          3.0,
+          1.0,
           6.0,
-          2.0,
-          4.0
+          3.0,
+          3.0,
+          0.0
         ],
-        "athlete_id": "2991662"
+        "athlete_id": "4361432"
       },
       {
-        "name": "Mack Hollins",
+        "name": "Romeo Doubs",
         "position": "WR",
         "label": "Anytime TD",
         "kind": "td",
         "dist": null,
         "std": null,
-        "projected": "18%",
-        "prob_any": 18,
-        "projected_rate": 0.2,
+        "projected": "27%",
+        "prob_any": 27,
+        "projected_rate": 0.31,
         "n_games": 5,
         "recent_values": [
-          1.0,
           0.0,
+          2.0,
           0.0,
           0.0,
           0.0
         ],
-        "athlete_id": "2991662"
+        "athlete_id": "4361432"
       },
       {
         "name": "Tommy DeVito",

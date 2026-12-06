@@ -19052,9 +19052,10 @@
     "athlete_id": "3046439",
     "stat_key": "TD",
     "logged_at": "2026-10-15T13:08:55.291038+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1.0,
+    "verified_at": "2026-12-06T16:52:26.488485+00:00"
   },
   {
     "id": "35b411efae7b34de",
@@ -19071,9 +19072,10 @@
     "athlete_id": "4569173",
     "stat_key": "YDS",
     "logged_at": "2026-10-15T13:08:55.291040+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 36.0,
+    "verified_at": "2026-12-06T16:52:26.488513+00:00"
   },
   {
     "id": "df637a3caec9f770",
@@ -19090,9 +19092,10 @@
     "athlete_id": "4569173",
     "stat_key": "TD",
     "logged_at": "2026-10-15T13:08:55.291043+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0.0,
+    "verified_at": "2026-12-06T16:52:26.488533+00:00"
   },
   {
     "id": "e5c7a2290337a7c3",
@@ -19109,9 +19112,10 @@
     "athlete_id": "4569618",
     "stat_key": "REC",
     "logged_at": "2026-10-15T13:08:55.291045+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4.0,
+    "verified_at": "2026-12-06T16:52:26.488539+00:00"
   },
   {
     "id": "6f50452deeef7f96",
@@ -19128,9 +19132,10 @@
     "athlete_id": "4569618",
     "stat_key": "TD",
     "logged_at": "2026-10-15T13:08:55.291048+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0.0,
+    "verified_at": "2026-12-06T16:52:26.488557+00:00"
   },
   {
     "id": "c2fd760cf883a607",
@@ -19147,9 +19152,10 @@
     "athlete_id": "15864",
     "stat_key": "YDS",
     "logged_at": "2026-10-15T13:08:55.291051+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 252.0,
+    "verified_at": "2026-12-06T16:52:26.488562+00:00"
   },
   {
     "id": "d6061eb12591b97d",
@@ -19166,9 +19172,10 @@
     "athlete_id": "5083315",
     "stat_key": "REC",
     "logged_at": "2026-10-15T13:08:55.291053+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1.0,
+    "verified_at": "2026-12-06T16:52:26.488567+00:00"
   },
   {
     "id": "8c53c4c9998dd588",
@@ -72419,5 +72426,45 @@
       1.0,
       2.0
     ]
+  },
+  {
+    "id": "ebc11b656bace051",
+    "scanner": "receptions",
+    "match": "Buffalo Bills @ New England Patriots",
+    "market": "Romeo Doubs Over 2.0 Receptions",
+    "value": 55,
+    "detail": "proj 2.9 (5gm)",
+    "line": 2.0,
+    "direction": "over",
+    "game_id": "401873105",
+    "game_date": "2026-12-06",
+    "date_key": "2026-12-06",
+    "is_home": true,
+    "athlete_id": "4361432",
+    "stat_key": "REC",
+    "logged_at": "2026-12-06T16:52:23.530515+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "6878ef772585c88d",
+    "scanner": "anytime_touchdown",
+    "match": "Buffalo Bills @ New England Patriots",
+    "market": "Romeo Doubs Anytime TD",
+    "value": 27,
+    "detail": "proj 0.31 (5gm)",
+    "line": 0.5,
+    "direction": "over",
+    "game_id": "401873105",
+    "game_date": "2026-12-06",
+    "date_key": "2026-12-06",
+    "is_home": true,
+    "athlete_id": "4361432",
+    "stat_key": "TD",
+    "logged_at": "2026-12-06T16:52:23.530535+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
   }
 ]
