@@ -19192,9 +19192,10 @@
     "athlete_id": "5083315",
     "stat_key": "TD",
     "logged_at": "2026-10-15T13:08:55.291055+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0.0,
+    "verified_at": "2026-12-07T21:22:28.494976+00:00"
   },
   {
     "id": "592b667bea5361f1",
@@ -19249,9 +19250,10 @@
     "athlete_id": null,
     "stat_key": null,
     "logged_at": "2026-10-15T13:08:55.291065+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 20.0,
+    "verified_at": "2026-12-07T21:22:28.671940+00:00"
   },
   {
     "id": "f118d4e16d30a8ff",
@@ -19268,9 +19270,10 @@
     "athlete_id": null,
     "stat_key": null,
     "logged_at": "2026-10-15T13:08:55.291067+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 26.0,
+    "verified_at": "2026-12-07T21:22:28.671965+00:00"
   },
   {
     "id": "066cbb21b06007c6",
@@ -19287,9 +19290,10 @@
     "athlete_id": null,
     "stat_key": null,
     "logged_at": "2026-10-15T13:08:55.291070+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 46.0,
+    "verified_at": "2026-12-07T21:22:28.671972+00:00"
   },
   {
     "id": "09c91948e32f0824",
@@ -19306,9 +19310,10 @@
     "athlete_id": "4688813",
     "stat_key": "REC",
     "logged_at": "2026-10-15T13:08:55.291072+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4.0,
+    "verified_at": "2026-12-07T21:22:28.671993+00:00"
   },
   {
     "id": "376a1af659cf2950",
@@ -72463,6 +72468,26 @@
     "athlete_id": "4361432",
     "stat_key": "TD",
     "logged_at": "2026-12-06T16:52:23.530535+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "9409c37d0b83f3a8",
+    "scanner": "game_total",
+    "match": "Dallas Cowboys @ Seattle Seahawks",
+    "market": "Game Over 52.5 Total Points",
+    "value": 50,
+    "detail": "proj 52.6 pts (5v5gm)",
+    "line": 52.5,
+    "direction": "over",
+    "game_id": "401873108",
+    "game_date": "2026-12-08",
+    "date_key": "2026-12-08",
+    "is_home": null,
+    "athlete_id": null,
+    "stat_key": null,
+    "logged_at": "2026-12-07T21:22:24.136708+00:00",
     "status": "pending",
     "result": null,
     "actual": null
