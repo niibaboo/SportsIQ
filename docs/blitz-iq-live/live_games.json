@@ -1,133 +1,37 @@
 {
-  "generated": "2026-12-06T21:38:37.098997+00:00",
-  "total_live": 4,
+  "generated": "2026-12-07T02:52:40.554158+00:00",
+  "total_live": 1,
   "games": [
     {
-      "game_id": "401873103",
-      "home_id": "7",
-      "away_id": "15",
-      "home_team": "Denver Broncos",
-      "away_team": "Miami Dolphins",
-      "home_score": 6.0,
+      "game_id": "401873107",
+      "home_id": "23",
+      "away_id": "34",
+      "home_team": "Pittsburgh Steelers",
+      "away_team": "Houston Texans",
+      "home_score": 7.0,
       "away_score": 3.0,
-      "period": 1,
-      "display_clock": "0:15",
-      "status": "0:15 - 1st",
-      "elapsed_minute": 14.8,
-      "minutes_remaining": 45.2,
+      "period": 2,
+      "display_clock": "0:00",
+      "status": "Halftime",
+      "elapsed_minute": 30.0,
+      "minutes_remaining": 30.0,
       "next_score": {
-        "home": 67,
-        "away": 33
+        "home": 58,
+        "away": 42
       },
       "game_total_pace": {
-        "prob": 47,
+        "prob": 16,
         "status": "On Pace: Under"
       },
       "model_signal": {
-        "label": "Home Next Score",
-        "prob": 67,
-        "qualifies": false
-      },
-      "pregame_projection": {
-        "exp_home": 23.2,
-        "exp_away": 17.2,
-        "exp_total": 40.4
-      }
-    },
-    {
-      "game_id": "401873104",
-      "home_id": "22",
-      "away_id": "21",
-      "home_team": "Arizona Cardinals",
-      "away_team": "Philadelphia Eagles",
-      "home_score": 7.0,
-      "away_score": 7.0,
-      "period": 1,
-      "display_clock": "1:27",
-      "status": "1:27 - 1st",
-      "elapsed_minute": 13.6,
-      "minutes_remaining": 46.5,
-      "next_score": {
-        "home": 50,
-        "away": 50
-      },
-      "game_total_pace": {
-        "prob": 62,
-        "status": "On Pace: Over"
-      },
-      "model_signal": {
-        "label": "Game Total Over",
-        "prob": 62,
-        "qualifies": false
-      },
-      "pregame_projection": {
-        "exp_home": 18.2,
-        "exp_away": 26.4,
-        "exp_total": 44.6
-      }
-    },
-    {
-      "game_id": "401873106",
-      "home_id": "16",
-      "away_id": "29",
-      "home_team": "Minnesota Vikings",
-      "away_team": "Carolina Panthers",
-      "home_score": 3.0,
-      "away_score": 0.0,
-      "period": 1,
-      "display_clock": "8:11",
-      "status": "8:11 - 1st",
-      "elapsed_minute": 6.8,
-      "minutes_remaining": 53.2,
-      "next_score": {
-        "home": 63,
-        "away": 37
-      },
-      "game_total_pace": {
-        "prob": 43,
-        "status": "On Pace: Under"
-      },
-      "model_signal": {
-        "label": "Home Next Score",
-        "prob": 63,
-        "qualifies": false
-      },
-      "pregame_projection": {
-        "exp_home": 21.4,
-        "exp_away": 24.9,
-        "exp_total": 46.2
-      }
-    },
-    {
-      "game_id": "401873105",
-      "home_id": "17",
-      "away_id": "2",
-      "home_team": "New England Patriots",
-      "away_team": "Buffalo Bills",
-      "home_score": 7.0,
-      "away_score": 0.0,
-      "period": 1,
-      "display_clock": "11:22",
-      "status": "11:22 - 1st",
-      "elapsed_minute": 3.6,
-      "minutes_remaining": 56.4,
-      "next_score": {
-        "home": 71,
-        "away": 29
-      },
-      "game_total_pace": {
-        "prob": 63,
-        "status": "On Pace: Over"
-      },
-      "model_signal": {
-        "label": "Home Next Score",
-        "prob": 71,
+        "label": "Game Total Under",
+        "prob": 84,
         "qualifies": true
       },
       "pregame_projection": {
-        "exp_home": 15.2,
-        "exp_away": 25.2,
-        "exp_total": 40.4
+        "exp_home": 19.6,
+        "exp_away": 20.4,
+        "exp_total": 40.0
       }
     }
   ]
