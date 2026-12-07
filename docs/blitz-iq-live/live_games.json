@@ -1,38 +1,5 @@
 {
-  "generated": "2026-12-07T02:52:40.554158+00:00",
-  "total_live": 1,
-  "games": [
-    {
-      "game_id": "401873107",
-      "home_id": "23",
-      "away_id": "34",
-      "home_team": "Pittsburgh Steelers",
-      "away_team": "Houston Texans",
-      "home_score": 7.0,
-      "away_score": 3.0,
-      "period": 2,
-      "display_clock": "0:00",
-      "status": "Halftime",
-      "elapsed_minute": 30.0,
-      "minutes_remaining": 30.0,
-      "next_score": {
-        "home": 58,
-        "away": 42
-      },
-      "game_total_pace": {
-        "prob": 16,
-        "status": "On Pace: Under"
-      },
-      "model_signal": {
-        "label": "Game Total Under",
-        "prob": 84,
-        "qualifies": true
-      },
-      "pregame_projection": {
-        "exp_home": 19.6,
-        "exp_away": 20.4,
-        "exp_total": 40.0
-      }
-    }
-  ]
+  "generated": "2026-12-07T12:21:36.334690+00:00",
+  "total_live": 0,
+  "games": []
 }
