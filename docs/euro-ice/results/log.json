@@ -49225,9 +49225,10 @@
     "match_date": "2026-12-03T18:00:00.000Z",
     "date_key": "2026-12-03",
     "logged_at": "2026-12-03T12:59:05.794875+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-10T01:10:16.079335+00:00"
   },
   {
     "id": "893d1ecd6ed03777",
@@ -49245,9 +49246,10 @@
     "match_date": "2026-12-03T18:30:00.000Z",
     "date_key": "2026-12-03",
     "logged_at": "2026-12-03T12:59:05.794887+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:16.365127+00:00"
   },
   {
     "id": "b24eef49b2d4c599",
@@ -49265,9 +49267,10 @@
     "match_date": "2026-12-03T18:45:00.000Z",
     "date_key": "2026-12-03",
     "logged_at": "2026-12-03T12:59:05.794889+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-10T01:10:16.616379+00:00"
   },
   {
     "id": "6893449914bdfced",
@@ -49291,9 +49294,10 @@
     "match_date": "2026-12-03T18:00:00.000Z",
     "date_key": "2026-12-03",
     "logged_at": "2026-12-03T12:59:05.794892+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-10T01:10:16.915921+00:00"
   },
   {
     "id": "1ef88f2284a12376",
@@ -49317,9 +49321,10 @@
     "match_date": "2026-12-03T18:00:00.000Z",
     "date_key": "2026-12-03",
     "logged_at": "2026-12-03T12:59:05.794895+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:17.193015+00:00"
   },
   {
     "id": "37d13d7acc60d99b",
@@ -49343,9 +49348,10 @@
     "match_date": "2026-12-03T18:00:00.000Z",
     "date_key": "2026-12-03",
     "logged_at": "2026-12-03T12:59:05.794898+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-10T01:10:17.515707+00:00"
   },
   {
     "id": "faa4f508bf22a3e9",
@@ -49369,9 +49375,10 @@
     "match_date": "2026-12-03T16:30:00.000Z",
     "date_key": "2026-12-03",
     "logged_at": "2026-12-03T12:59:05.794900+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-10T01:10:17.786202+00:00"
   },
   {
     "id": "4967320558c4acfb",
@@ -49393,9 +49400,10 @@
     "match_date": "2026-12-03T18:00:00.000Z",
     "date_key": "2026-12-03",
     "logged_at": "2026-12-03T12:59:05.794902+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 5,
+    "verified_at": "2026-12-10T01:10:18.073023+00:00"
   },
   {
     "id": "4504096057c2f744",
@@ -49417,9 +49425,10 @@
     "match_date": "2026-12-03T18:30:00.000Z",
     "date_key": "2026-12-03",
     "logged_at": "2026-12-03T12:59:05.794906+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-10T01:10:18.325545+00:00"
   },
   {
     "id": "68856c155260085b",
@@ -49437,9 +49446,10 @@
     "match_date": "2026-12-04T19:30:00.000Z",
     "date_key": "2026-12-04",
     "logged_at": "2026-12-04T19:29:41.731718+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-10T01:10:18.584390+00:00"
   },
   {
     "id": "7cf961846e706933",
@@ -49457,9 +49467,10 @@
     "match_date": "2026-12-04T19:30:00.000Z",
     "date_key": "2026-12-04",
     "logged_at": "2026-12-04T19:29:41.731739+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:18.860653+00:00"
   },
   {
     "id": "54b135f56e95be6f",
@@ -49477,9 +49488,10 @@
     "match_date": "2026-12-04T19:30:00.000Z",
     "date_key": "2026-12-04",
     "logged_at": "2026-12-04T19:29:41.731743+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-10T01:10:19.117686+00:00"
   },
   {
     "id": "587dde0fcb9f9532",
@@ -49497,9 +49509,10 @@
     "match_date": "2026-12-04T19:30:00.000Z",
     "date_key": "2026-12-04",
     "logged_at": "2026-12-04T19:29:41.731746+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:19.433748+00:00"
   },
   {
     "id": "8da3aa7e7b8990f4",
@@ -49522,9 +49535,10 @@
     "match_date": "2026-12-04T19:30:00.000Z",
     "date_key": "2026-12-04",
     "logged_at": "2026-12-04T19:29:41.731750+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:19.766404+00:00"
   },
   {
     "id": "c4dc890bbe6c3177",
@@ -49542,9 +49556,10 @@
     "match_date": "2026-12-08T16:00:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157661+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:20.061394+00:00"
   },
   {
     "id": "f396568d1e929d24",
@@ -49562,9 +49577,10 @@
     "match_date": "2026-12-08T16:00:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157687+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-10T01:10:20.329950+00:00"
   },
   {
     "id": "45fd4c75dd5d62f8",
@@ -49582,9 +49598,10 @@
     "match_date": "2026-12-08T16:00:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157695+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-10T01:10:20.608278+00:00"
   },
   {
     "id": "6c65830bfd791089",
@@ -49602,9 +49619,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157703+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:20.935431+00:00"
   },
   {
     "id": "6f7b4e350f34473b",
@@ -49622,9 +49640,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157710+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-10T01:10:21.219446+00:00"
   },
   {
     "id": "2276c9e25a365cd9",
@@ -49642,9 +49661,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157715+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-10T01:10:21.502115+00:00"
   },
   {
     "id": "62c4f83d8da25649",
@@ -49662,9 +49682,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157721+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-10T01:10:21.748670+00:00"
   },
   {
     "id": "18ab08bdc1505833",
@@ -49682,9 +49703,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157733+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:22.020333+00:00"
   },
   {
     "id": "2d492fe884fa6401",
@@ -49702,9 +49724,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157739+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-10T01:10:22.279889+00:00"
   },
   {
     "id": "169d12e9a6cc1feb",
@@ -49722,9 +49745,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157744+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-10T01:10:22.555517+00:00"
   },
   {
     "id": "15c0fb2ac63c111f",
@@ -49742,9 +49766,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157748+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-10T01:10:22.821842+00:00"
   },
   {
     "id": "c59207ecea00ba39",
@@ -49762,9 +49787,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157752+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-10T01:10:23.084422+00:00"
   },
   {
     "id": "b62864d217b7ab4a",
@@ -49782,9 +49808,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157758+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-10T01:10:23.357525+00:00"
   },
   {
     "id": "7cfadf62388abcb0",
@@ -49802,9 +49829,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157762+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-10T01:10:23.636303+00:00"
   },
   {
     "id": "0fde6f0a3d726919",
@@ -49822,9 +49850,10 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157767+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-10T01:10:23.903593+00:00"
   },
   {
     "id": "fe8682d38fa12ec6",
@@ -49842,9 +49871,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157771+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-10T01:10:24.189385+00:00"
   },
   {
     "id": "56736fed7623f255",
@@ -49862,9 +49892,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157777+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-10T01:10:24.448294+00:00"
   },
   {
     "id": "a0dcb76b417f0501",
@@ -49882,9 +49913,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157781+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-10T01:10:24.723648+00:00"
   },
   {
     "id": "39d7b7379908a9b2",
@@ -49902,9 +49934,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157785+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:25.247425+00:00"
   },
   {
     "id": "9081cd3a991d1d45",
@@ -49922,9 +49955,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157790+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-10T01:10:25.550501+00:00"
   },
   {
     "id": "0a1f87064d8c2906",
@@ -49942,9 +49976,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157794+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-10T01:10:25.837169+00:00"
   },
   {
     "id": "da2c8c032a909204",
@@ -49962,9 +49997,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157798+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-10T01:10:26.106804+00:00"
   },
   {
     "id": "5b07b888dd928cc9",
@@ -49982,9 +50018,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157802+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-10T01:10:26.347313+00:00"
   },
   {
     "id": "28fc798b291a8b84",
@@ -50002,9 +50039,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157806+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 8,
+    "verified_at": "2026-12-10T01:10:26.614336+00:00"
   },
   {
     "id": "40c215c807643378",
@@ -50022,9 +50060,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157811+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-10T01:10:26.881107+00:00"
   },
   {
     "id": "ee431d900745192f",
@@ -50042,9 +50081,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157817+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-10T01:10:27.164635+00:00"
   },
   {
     "id": "9f0192dc22982104",
@@ -50062,9 +50102,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157826+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-10T01:10:27.455039+00:00"
   },
   {
     "id": "e7887ac68119738a",
@@ -50082,9 +50123,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157831+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-10T01:10:27.739612+00:00"
   },
   {
     "id": "3aff587cb0a40803",
@@ -50106,9 +50148,10 @@
     "match_date": "2026-12-08T16:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157836+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-10T01:10:28.053287+00:00"
   },
   {
     "id": "aa3974e1c8042b62",
@@ -50132,6 +50175,151 @@
     "match_date": "2026-12-08T18:30:00.000Z",
     "date_key": "2026-12-08",
     "logged_at": "2026-12-08T00:07:09.157842+00:00",
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "verified_at": "2026-12-10T01:10:28.336143+00:00"
+  },
+  {
+    "id": "cfd2435a5b4f4cb4",
+    "scanner": "team_total",
+    "subject": "N\u00fcrnberg Ice Tigers",
+    "market": "N\u00fcrnberg Ice Tigers Over 1.5 Goals",
+    "value": 76,
+    "detail": "line=1.5",
+    "streak_games": null,
+    "is_home": true,
+    "league": "DEL",
+    "league_id": 16953,
+    "home_name": "N\u00fcrnberg Ice Tigers",
+    "away_name": "ERC Ingolstadt",
+    "match_date": "2026-12-10T18:30:00.000Z",
+    "date_key": "2026-12-10",
+    "logged_at": "2026-12-10T01:10:11.094642+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "f1fa75b1d5399543",
+    "scanner": "team_total",
+    "subject": "ERC Ingolstadt",
+    "market": "ERC Ingolstadt Over 2.0 Goals",
+    "value": 59,
+    "detail": "line=2.0",
+    "streak_games": null,
+    "is_home": false,
+    "league": "DEL",
+    "league_id": 16953,
+    "home_name": "N\u00fcrnberg Ice Tigers",
+    "away_name": "ERC Ingolstadt",
+    "match_date": "2026-12-10T18:30:00.000Z",
+    "date_key": "2026-12-10",
+    "logged_at": "2026-12-10T01:10:11.094662+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "9ce81450005b4375",
+    "scanner": "game_total",
+    "subject": "N\u00fcrnberg Ice Tigers vs ERC Ingolstadt",
+    "market": "Game Over 4.0 Total Goals",
+    "value": 69,
+    "detail": "line=4.0",
+    "streak_games": null,
+    "is_home": null,
+    "league": "DEL",
+    "league_id": 16953,
+    "home_name": "N\u00fcrnberg Ice Tigers",
+    "away_name": "ERC Ingolstadt",
+    "match_date": "2026-12-10T18:30:00.000Z",
+    "date_key": "2026-12-10",
+    "logged_at": "2026-12-10T01:10:11.094669+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "92ba198860edf227",
+    "scanner": "team_total",
+    "subject": "Salzburg",
+    "market": "Salzburg Over 2.0 Goals",
+    "value": 66,
+    "detail": "line=2.0",
+    "streak_games": null,
+    "is_home": true,
+    "league": "ICE Hockey League",
+    "league_id": 60354,
+    "home_name": "Salzburg",
+    "away_name": "HK Olimpija",
+    "match_date": "2026-12-10T18:15:00.000Z",
+    "date_key": "2026-12-10",
+    "logged_at": "2026-12-10T01:10:11.094675+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "1f270a362daa7309",
+    "scanner": "team_total",
+    "subject": "HK Olimpija",
+    "market": "HK Olimpija Over 2.0 Goals",
+    "value": 58,
+    "detail": "line=2.0",
+    "streak_games": null,
+    "is_home": false,
+    "league": "ICE Hockey League",
+    "league_id": 60354,
+    "home_name": "Salzburg",
+    "away_name": "HK Olimpija",
+    "match_date": "2026-12-10T18:15:00.000Z",
+    "date_key": "2026-12-10",
+    "logged_at": "2026-12-10T01:10:11.094679+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "2c0a9a0a98e42520",
+    "scanner": "game_total",
+    "subject": "Salzburg vs HK Olimpija",
+    "market": "Game Over 4.5 Total Goals",
+    "value": 77,
+    "detail": "line=4.5",
+    "streak_games": null,
+    "is_home": null,
+    "league": "ICE Hockey League",
+    "league_id": 60354,
+    "home_name": "Salzburg",
+    "away_name": "HK Olimpija",
+    "match_date": "2026-12-10T18:15:00.000Z",
+    "date_key": "2026-12-10",
+    "logged_at": "2026-12-10T01:10:11.094684+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "34d24fe60ff25f0a",
+    "scanner": "real_streak",
+    "subject": "Salzburg",
+    "market": "Real Streak vs HK Olimpija",
+    "value": 3,
+    "detail": null,
+    "streak_games": [
+      3,
+      5,
+      5
+    ],
+    "is_home": true,
+    "league": "ICE Hockey League",
+    "league_id": 60354,
+    "home_name": "Salzburg",
+    "away_name": "HK Olimpija",
+    "match_date": "2026-12-10T18:15:00.000Z",
+    "date_key": "2026-12-10",
+    "logged_at": "2026-12-10T01:10:11.094693+00:00",
     "status": "pending",
     "result": null,
     "actual": null
