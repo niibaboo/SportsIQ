@@ -1,38 +1,5 @@
 {
-  "generated": "2026-12-08T02:24:40.890368+00:00",
-  "total_live": 1,
-  "games": [
-    {
-      "game_id": "401873108",
-      "home_id": "26",
-      "away_id": "6",
-      "home_team": "Seattle Seahawks",
-      "away_team": "Dallas Cowboys",
-      "home_score": 27.0,
-      "away_score": 10.0,
-      "period": 2,
-      "display_clock": "4:09",
-      "status": "4:09 - 2nd",
-      "elapsed_minute": 25.9,
-      "minutes_remaining": 34.1,
-      "next_score": {
-        "home": 70,
-        "away": 30
-      },
-      "game_total_pace": {
-        "prob": 91,
-        "status": "On Pace: Over"
-      },
-      "model_signal": {
-        "label": "Game Total Over",
-        "prob": 91,
-        "qualifies": true
-      },
-      "pregame_projection": {
-        "exp_home": 26.6,
-        "exp_away": 26.0,
-        "exp_total": 52.6
-      }
-    }
-  ]
+  "generated": "2026-12-10T11:59:01.176153+00:00",
+  "total_live": 0,
+  "games": []
 }
