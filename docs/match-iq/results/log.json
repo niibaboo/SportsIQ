@@ -18654,9 +18654,11 @@
     "home_team": "RB Leipzig",
     "away_team": "SV 07 Elversberg",
     "logged_at": "2026-10-19T12:32:41.269489+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "4-0",
+    "last_check_at": "2026-12-11T23:19:30.380077+00:00",
+    "verified_at": "2026-12-11T23:19:33.173085+00:00"
   },
   {
     "id": "2e9933ceafef8460",
@@ -18672,9 +18674,11 @@
     "home_team": "Blackburn Rovers",
     "away_team": "Wrexham",
     "logged_at": "2026-10-19T12:32:41.269548+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "2-0",
+    "last_check_at": "2026-12-11T23:19:33.173103+00:00",
+    "verified_at": "2026-12-11T23:19:38.481304+00:00"
   },
   {
     "id": "c94054a9beb203d8",
@@ -18690,9 +18694,11 @@
     "home_team": "Stoke City",
     "away_team": "Bristol City",
     "logged_at": "2026-10-19T12:32:41.269615+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 11,
+    "last_check_at": "2026-12-11T23:19:38.481323+00:00",
+    "verified_at": "2026-12-11T23:19:45.054547+00:00"
   },
   {
     "id": "be102824c5bed0b5",
@@ -18708,9 +18714,11 @@
     "home_team": "Preston North End",
     "away_team": "West Bromwich Albion",
     "logged_at": "2026-10-19T12:32:41.269624+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "1-1",
+    "last_check_at": "2026-12-11T23:19:45.054566+00:00",
+    "verified_at": "2026-12-11T23:19:46.645039+00:00"
   },
   {
     "id": "a839eaba84f15efb",
@@ -18726,9 +18734,11 @@
     "home_team": "Barcelona",
     "away_team": "Real Madrid",
     "logged_at": "2026-10-19T12:32:41.269665+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "last_check_at": "2026-12-11T23:19:46.645060+00:00",
+    "verified_at": "2026-12-11T23:19:47.744425+00:00"
   },
   {
     "id": "11c928a8b1922c10",
@@ -18744,9 +18754,11 @@
     "home_team": "PSV Eindhoven",
     "away_team": "Feyenoord",
     "logged_at": "2026-10-19T12:32:41.269678+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:19:47.744443+00:00",
+    "verified_at": "2026-12-11T23:19:49.054859+00:00"
   },
   {
     "id": "d2970378ef4f7e7d",
@@ -18762,9 +18774,11 @@
     "home_team": "San Diego FC",
     "away_team": "Seattle Sounders FC",
     "logged_at": "2026-10-19T12:32:41.269699+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-2",
+    "last_check_at": "2026-12-11T23:19:49.054877+00:00",
+    "verified_at": "2026-12-11T23:19:50.340583+00:00"
   },
   {
     "id": "19af143f3438af3f",
@@ -18780,9 +18794,11 @@
     "home_team": "Real Sociedad",
     "away_team": "Levante UD",
     "logged_at": "2026-10-19T12:32:41.269731+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 5,
+    "last_check_at": "2026-12-11T23:19:50.340605+00:00",
+    "verified_at": "2026-12-11T23:19:52.522681+00:00"
   },
   {
     "id": "621bbd19f5b2493b",
@@ -18798,9 +18814,11 @@
     "home_team": "Real Sociedad",
     "away_team": "Levante UD",
     "logged_at": "2026-10-19T12:32:41.269738+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-1",
+    "last_check_at": "2026-12-11T23:19:52.522699+00:00",
+    "verified_at": "2026-12-11T23:19:52.522715+00:00"
   },
   {
     "id": "89a7ff23503dd1fa",
@@ -18816,9 +18834,11 @@
     "home_team": "Molde FK",
     "away_team": "Fredrikstad FK",
     "logged_at": "2026-10-19T12:32:41.269765+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "last_check_at": "2026-12-11T23:19:52.522717+00:00",
+    "verified_at": "2026-12-11T23:19:54.048963+00:00"
   },
   {
     "id": "edb9d1ed7db70e9d",
@@ -18834,9 +18854,11 @@
     "home_team": "Molde FK",
     "away_team": "Fredrikstad FK",
     "logged_at": "2026-10-19T12:32:41.269768+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "5-1",
+    "last_check_at": "2026-12-11T23:19:54.048981+00:00",
+    "verified_at": "2026-12-11T23:19:54.048995+00:00"
   },
   {
     "id": "583e68eb2473b606",
@@ -18852,9 +18874,11 @@
     "home_team": "Molde FK",
     "away_team": "Fredrikstad FK",
     "logged_at": "2026-10-19T12:32:41.269775+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "5-1",
+    "last_check_at": "2026-12-11T23:19:54.048996+00:00",
+    "verified_at": "2026-12-11T23:19:54.049001+00:00"
   },
   {
     "id": "920853a8406f0e81",
@@ -18870,9 +18894,11 @@
     "home_team": "Silkeborg IF",
     "away_team": "FC Nordsj\u00e6lland",
     "logged_at": "2026-10-19T12:32:41.269794+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:19:54.049003+00:00",
+    "verified_at": "2026-12-11T23:19:55.466986+00:00"
   },
   {
     "id": "651cc0742bfcb1f7",
@@ -18888,9 +18914,11 @@
     "home_team": "Silkeborg IF",
     "away_team": "FC Nordsj\u00e6lland",
     "logged_at": "2026-10-19T12:32:41.269798+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "1-1",
+    "last_check_at": "2026-12-11T23:19:55.467004+00:00",
+    "verified_at": "2026-12-11T23:19:55.467017+00:00"
   },
   {
     "id": "cd63887b3bd3b591",
@@ -18906,9 +18934,11 @@
     "home_team": "Kristiansund BK",
     "away_team": "KFUM Oslo",
     "logged_at": "2026-10-19T12:32:41.269807+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "last_check_at": "2026-12-11T23:19:55.467019+00:00",
+    "verified_at": "2026-12-11T23:19:56.732827+00:00"
   },
   {
     "id": "2ce9fb3ec9027839",
@@ -18924,9 +18954,11 @@
     "home_team": "Real Salt Lake",
     "away_team": "St.Louis City",
     "logged_at": "2026-10-19T12:32:41.269823+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "last_check_at": "2026-12-11T23:19:56.732845+00:00",
+    "verified_at": "2026-12-11T23:19:57.816406+00:00"
   },
   {
     "id": "a42b3996ae7ef8ae",
@@ -18942,9 +18974,11 @@
     "home_team": "Udinese",
     "away_team": "Milan",
     "logged_at": "2026-10-19T12:32:41.269830+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:19:57.816424+00:00",
+    "verified_at": "2026-12-11T23:19:58.929975+00:00"
   },
   {
     "id": "acecf8aca13945db",
@@ -18960,9 +18994,11 @@
     "home_team": "FC Midtjylland",
     "away_team": "Lyngby",
     "logged_at": "2026-10-19T12:32:41.269841+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "3-2",
+    "last_check_at": "2026-12-11T23:19:58.929992+00:00",
+    "verified_at": "2026-12-11T23:20:00.131109+00:00"
   },
   {
     "id": "e3b369db34178b37",
@@ -18978,9 +19014,11 @@
     "home_team": "Sevilla",
     "away_team": "Osasuna",
     "logged_at": "2026-10-19T12:32:41.269893+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "2-0",
+    "last_check_at": "2026-12-11T23:20:00.131128+00:00",
+    "verified_at": "2026-12-11T23:20:01.197053+00:00"
   },
   {
     "id": "52d86d3afe68e8fb",
@@ -18996,9 +19034,11 @@
     "home_team": "Sassuolo",
     "away_team": "Lazio",
     "logged_at": "2026-10-19T12:32:41.269900+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-6",
+    "last_check_at": "2026-12-11T23:20:01.197071+00:00",
+    "verified_at": "2026-12-11T23:20:02.773510+00:00"
   },
   {
     "id": "1e531566fcc0d446",
@@ -19014,9 +19054,11 @@
     "home_team": "Torino",
     "away_team": "Como",
     "logged_at": "2026-10-19T12:32:41.269905+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "1-3",
+    "last_check_at": "2026-12-11T23:20:02.773528+00:00",
+    "verified_at": "2026-12-11T23:20:04.350588+00:00"
   },
   {
     "id": "5650a681d48ec7cf",
@@ -19032,9 +19074,11 @@
     "home_team": "Venezia",
     "away_team": "Inter",
     "logged_at": "2026-10-19T12:32:41.269911+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:20:04.350606+00:00",
+    "verified_at": "2026-12-11T23:20:06.243664+00:00"
   },
   {
     "id": "41648a45e9af2530",
@@ -19050,9 +19094,11 @@
     "home_team": "Venezia",
     "away_team": "Inter",
     "logged_at": "2026-10-19T12:32:41.269916+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "0-2",
+    "last_check_at": "2026-12-11T23:20:06.243682+00:00",
+    "verified_at": "2026-12-11T23:20:06.243697+00:00"
   },
   {
     "id": "388689016ca98828",
@@ -19068,9 +19114,11 @@
     "home_team": "Inter Miami CF",
     "away_team": "FC Cincinnati",
     "logged_at": "2026-10-19T12:32:41.269920+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "last_check_at": "2026-12-11T23:20:06.243698+00:00",
+    "verified_at": "2026-12-11T23:20:07.526894+00:00"
   },
   {
     "id": "e171f76670d04a9f",
@@ -19086,9 +19134,11 @@
     "home_team": "Inter Miami CF",
     "away_team": "FC Cincinnati",
     "logged_at": "2026-10-19T12:32:41.269928+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-2",
+    "last_check_at": "2026-12-11T23:20:07.526918+00:00",
+    "verified_at": "2026-12-11T23:20:07.526937+00:00"
   },
   {
     "id": "ccc4087f2e56a6f8",
@@ -19104,9 +19154,11 @@
     "home_team": "Toronto FC",
     "away_team": "DC United",
     "logged_at": "2026-10-19T12:32:41.269936+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-1",
+    "last_check_at": "2026-12-11T23:20:07.526939+00:00",
+    "verified_at": "2026-12-11T23:20:08.689045+00:00"
   },
   {
     "id": "18356d65c9818c7c",
@@ -19122,9 +19174,11 @@
     "home_team": "Monza",
     "away_team": "Napoli",
     "logged_at": "2026-10-19T12:32:41.269941+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "1-4",
+    "last_check_at": "2026-12-11T23:20:08.689065+00:00",
+    "verified_at": "2026-12-11T23:20:09.791976+00:00"
   },
   {
     "id": "16f6c4c503403ab7",
@@ -19140,9 +19194,11 @@
     "home_team": "Charlotte FC",
     "away_team": "CF Montr\u00e9al",
     "logged_at": "2026-10-19T12:32:41.269947+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 14,
+    "last_check_at": "2026-12-11T23:20:09.791994+00:00",
+    "verified_at": "2026-12-11T23:20:12.291656+00:00"
   },
   {
     "id": "6566214b9d02494a",
@@ -19158,9 +19214,11 @@
     "home_team": "New England Revolution",
     "away_team": "New York Red Bulls",
     "logged_at": "2026-10-19T12:32:41.269952+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 8,
+    "last_check_at": "2026-12-11T23:20:12.291674+00:00",
+    "verified_at": "2026-12-11T23:20:14.482560+00:00"
   },
   {
     "id": "6e9529dc74423017",
@@ -19176,9 +19234,11 @@
     "home_team": "Parma",
     "away_team": "Udinese",
     "logged_at": "2026-10-19T12:32:41.269957+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "0-0",
+    "last_check_at": "2026-12-11T23:20:14.482578+00:00",
+    "verified_at": "2026-12-11T23:20:15.590819+00:00"
   },
   {
     "id": "6e17c099fc1f2a00",
@@ -19194,9 +19254,11 @@
     "home_team": "Genoa",
     "away_team": "Juventus",
     "logged_at": "2026-10-19T12:32:41.269964+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "2-0",
+    "last_check_at": "2026-12-11T23:20:15.590836+00:00",
+    "verified_at": "2026-12-11T23:20:16.973189+00:00"
   },
   {
     "id": "ba4bf6771a8fd3dc",
@@ -19212,9 +19274,11 @@
     "home_team": "Minnesota United",
     "away_team": "Sporting Kansas City",
     "logged_at": "2026-10-19T12:32:41.269969+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "last_check_at": "2026-12-11T23:20:16.973207+00:00",
+    "verified_at": "2026-12-11T23:20:18.057094+00:00"
   },
   {
     "id": "2f576cb9dfa9cc10",
@@ -19230,9 +19294,11 @@
     "home_team": "Minnesota United",
     "away_team": "Sporting Kansas City",
     "logged_at": "2026-10-19T12:32:41.269972+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "3-1",
+    "last_check_at": "2026-12-11T23:20:18.057113+00:00",
+    "verified_at": "2026-12-11T23:20:18.057127+00:00"
   },
   {
     "id": "d45297fbafa71ade",
@@ -19248,9 +19314,11 @@
     "home_team": "Minnesota United",
     "away_team": "Sporting Kansas City",
     "logged_at": "2026-10-19T12:32:41.269978+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 12,
+    "last_check_at": "2026-12-11T23:20:18.057129+00:00",
+    "verified_at": "2026-12-11T23:20:19.221462+00:00"
   },
   {
     "id": "28f65ed38a498b5c",
@@ -19266,9 +19334,11 @@
     "home_team": "Minnesota United",
     "away_team": "Sporting Kansas City",
     "logged_at": "2026-10-19T12:32:41.269984+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "last_check_at": "2026-12-11T23:20:19.221488+00:00",
+    "verified_at": "2026-12-11T23:20:19.221505+00:00"
   },
   {
     "id": "860417e50046681a",
@@ -19284,9 +19354,11 @@
     "home_team": "Minnesota United",
     "away_team": "Sporting Kansas City",
     "logged_at": "2026-10-19T12:32:41.269989+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "3-1",
+    "last_check_at": "2026-12-11T23:20:19.221507+00:00",
+    "verified_at": "2026-12-11T23:20:19.221517+00:00"
   },
   {
     "id": "a049f7d13529ba5a",
@@ -19302,9 +19374,11 @@
     "home_team": "Minnesota United",
     "away_team": "Sporting Kansas City",
     "logged_at": "2026-10-19T12:32:41.269993+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "3-1",
+    "last_check_at": "2026-12-11T23:20:19.221519+00:00",
+    "verified_at": "2026-12-11T23:20:19.221525+00:00"
   },
   {
     "id": "bde85d4e569369bc",
@@ -19320,9 +19394,11 @@
     "home_team": "Vancouver Whitecaps",
     "away_team": "San Diego FC",
     "logged_at": "2026-10-19T12:32:41.269998+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "last_check_at": "2026-12-11T23:20:19.221527+00:00",
+    "verified_at": "2026-12-11T23:20:20.346030+00:00"
   },
   {
     "id": "e177122823e42a37",
@@ -19338,9 +19414,11 @@
     "home_team": "Vancouver Whitecaps",
     "away_team": "San Diego FC",
     "logged_at": "2026-10-19T12:32:41.270001+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "4-1",
+    "last_check_at": "2026-12-11T23:20:20.346049+00:00",
+    "verified_at": "2026-12-11T23:20:20.346066+00:00"
   },
   {
     "id": "90b71fefef793318",
@@ -19356,9 +19434,11 @@
     "home_team": "Vancouver Whitecaps",
     "away_team": "San Diego FC",
     "logged_at": "2026-10-19T12:32:41.270006+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "4-1",
+    "last_check_at": "2026-12-11T23:20:20.346067+00:00",
+    "verified_at": "2026-12-11T23:20:20.346072+00:00"
   },
   {
     "id": "1710eb04fefcd428",
@@ -19374,9 +19454,11 @@
     "home_team": "Vancouver Whitecaps",
     "away_team": "San Diego FC",
     "logged_at": "2026-10-19T12:32:41.270010+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "4-1",
+    "last_check_at": "2026-12-11T23:20:20.346073+00:00",
+    "verified_at": "2026-12-11T23:20:20.346077+00:00"
   },
   {
     "id": "91c57182bde05679",
@@ -19392,9 +19474,11 @@
     "home_team": "Chicago Fire",
     "away_team": "Orlando City SC",
     "logged_at": "2026-10-19T12:32:41.270015+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "last_check_at": "2026-12-11T23:20:20.346078+00:00",
+    "verified_at": "2026-12-11T23:20:21.455277+00:00"
   },
   {
     "id": "322f81d186aed479",
@@ -19410,9 +19494,11 @@
     "home_team": "Chicago Fire",
     "away_team": "Orlando City SC",
     "logged_at": "2026-10-19T12:32:41.270018+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-2",
+    "last_check_at": "2026-12-11T23:20:21.455296+00:00",
+    "verified_at": "2026-12-11T23:20:21.455309+00:00"
   },
   {
     "id": "aa18caa44168ef49",
@@ -19428,9 +19514,11 @@
     "home_team": "Chicago Fire",
     "away_team": "Orlando City SC",
     "logged_at": "2026-10-19T12:32:41.270022+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-2",
+    "last_check_at": "2026-12-11T23:20:21.455311+00:00",
+    "verified_at": "2026-12-11T23:20:21.455316+00:00"
   },
   {
     "id": "8098cdd11ec14692",
@@ -19446,9 +19534,11 @@
     "home_team": "Nashville SC",
     "away_team": "Philadelphia Union",
     "logged_at": "2026-10-19T12:32:41.270029+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "last_check_at": "2026-12-11T23:20:21.455317+00:00",
+    "verified_at": "2026-12-11T23:20:22.569224+00:00"
   },
   {
     "id": "477dd279663e96b8",
@@ -19464,9 +19554,11 @@
     "home_team": "Nashville SC",
     "away_team": "Philadelphia Union",
     "logged_at": "2026-10-19T12:32:41.270033+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "0-0",
+    "last_check_at": "2026-12-11T23:20:22.569243+00:00",
+    "verified_at": "2026-12-11T23:20:22.569259+00:00"
   },
   {
     "id": "d5ffecdee4b82a02",
@@ -19482,9 +19574,11 @@
     "home_team": "Nashville SC",
     "away_team": "Philadelphia Union",
     "logged_at": "2026-10-19T12:32:41.270037+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "0-0",
+    "last_check_at": "2026-12-11T23:20:22.569261+00:00",
+    "verified_at": "2026-12-11T23:20:22.569265+00:00"
   },
   {
     "id": "f3180df29c9deff7",
@@ -19500,9 +19594,11 @@
     "home_team": "St.Louis City",
     "away_team": "Portland Timbers",
     "logged_at": "2026-10-19T12:32:41.270042+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "last_check_at": "2026-12-11T23:20:22.569267+00:00",
+    "verified_at": "2026-12-11T23:20:23.666661+00:00"
   },
   {
     "id": "4c5ab8a3d388ae92",
@@ -19518,9 +19614,11 @@
     "home_team": "St.Louis City",
     "away_team": "Portland Timbers",
     "logged_at": "2026-10-19T12:32:41.270047+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-3",
+    "last_check_at": "2026-12-11T23:20:23.666680+00:00",
+    "verified_at": "2026-12-11T23:20:23.666695+00:00"
   },
   {
     "id": "c8ada848b33bad41",
@@ -19536,9 +19634,11 @@
     "home_team": "Fiorentina",
     "away_team": "Atalanta",
     "logged_at": "2026-10-19T12:32:41.270054+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-2",
+    "last_check_at": "2026-12-11T23:20:23.666697+00:00",
+    "verified_at": "2026-12-11T23:20:24.770232+00:00"
   },
   {
     "id": "74bf4cc107036fe2",
@@ -19554,9 +19654,11 @@
     "home_team": "Austin FC",
     "away_team": "Real Salt Lake",
     "logged_at": "2026-10-19T12:32:41.270061+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "1-2",
+    "last_check_at": "2026-12-11T23:20:24.770251+00:00",
+    "verified_at": "2026-12-11T23:20:25.879509+00:00"
   },
   {
     "id": "e685774e333e9bd2",
@@ -19574,7 +19676,8 @@
     "logged_at": "2026-10-19T12:32:41.270103+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:25.879527+00:00"
   },
   {
     "id": "0541382bc4968121",
@@ -19592,7 +19695,8 @@
     "logged_at": "2026-10-19T12:32:41.270110+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:28.019805+00:00"
   },
   {
     "id": "c67c3022a0535c84",
@@ -19610,7 +19714,8 @@
     "logged_at": "2026-10-19T12:32:41.270116+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:28.019837+00:00"
   },
   {
     "id": "e47b9f5c2883496c",
@@ -19628,7 +19733,8 @@
     "logged_at": "2026-10-19T12:32:41.270137+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:28.019846+00:00"
   },
   {
     "id": "843b31201ecd5414",
@@ -19644,9 +19750,11 @@
     "home_team": "Barcelona",
     "away_team": "Real Madrid",
     "logged_at": "2026-10-19T12:32:41.270142+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:20:30.618014+00:00",
+    "verified_at": "2026-12-11T23:20:30.618050+00:00"
   },
   {
     "id": "769e95b4447314ba",
@@ -19664,7 +19772,8 @@
     "logged_at": "2026-10-19T12:32:41.270154+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:30.618052+00:00"
   },
   {
     "id": "18319bb13f71fcb9",
@@ -19682,7 +19791,8 @@
     "logged_at": "2026-10-19T12:32:41.270157+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:30.618060+00:00"
   },
   {
     "id": "7cb687cb0d950d21",
@@ -19700,7 +19810,8 @@
     "logged_at": "2026-10-19T12:32:41.270161+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:30.618066+00:00"
   },
   {
     "id": "7301afd392371871",
@@ -19716,9 +19827,11 @@
     "home_team": "Udinese",
     "away_team": "Milan",
     "logged_at": "2026-10-19T12:32:41.270172+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:20:30.618076+00:00",
+    "verified_at": "2026-12-11T23:20:30.618083+00:00"
   },
   {
     "id": "673d384142d20cef",
@@ -19736,7 +19849,8 @@
     "logged_at": "2026-10-19T12:32:41.270178+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:30.618084+00:00"
   },
   {
     "id": "ad60ec4f43027d57",
@@ -19752,9 +19866,11 @@
     "home_team": "Santa Clara",
     "away_team": "Benfica",
     "logged_at": "2026-10-19T12:32:41.270181+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:20:30.618090+00:00",
+    "verified_at": "2026-12-11T23:20:33.229459+00:00"
   },
   {
     "id": "13485419d74d1b85",
@@ -19772,7 +19888,8 @@
     "logged_at": "2026-10-19T12:32:41.270190+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:33.229476+00:00"
   },
   {
     "id": "6d3be35bfb04d0c3",
@@ -19790,7 +19907,8 @@
     "logged_at": "2026-10-19T12:32:41.270193+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:38.386972+00:00"
   },
   {
     "id": "2a77d220aff0c8f2",
@@ -19806,9 +19924,11 @@
     "home_team": "Inter Miami CF",
     "away_team": "FC Cincinnati",
     "logged_at": "2026-10-19T12:32:41.270198+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:20:43.201234+00:00",
+    "verified_at": "2026-12-11T23:20:43.201270+00:00"
   },
   {
     "id": "1d07d1629ff486e9",
@@ -19826,7 +19946,8 @@
     "logged_at": "2026-10-19T12:32:41.270202+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:43.201272+00:00"
   },
   {
     "id": "779fc1f41935d2e4",
@@ -19844,7 +19965,8 @@
     "logged_at": "2026-10-19T12:32:41.270206+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:43.201280+00:00"
   },
   {
     "id": "6d7cd164d3581216",
@@ -19862,7 +19984,8 @@
     "logged_at": "2026-10-19T12:32:41.270209+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184477+00:00"
   },
   {
     "id": "67818104aa4972f1",
@@ -19880,7 +20003,8 @@
     "logged_at": "2026-10-19T12:32:41.270212+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184509+00:00"
   },
   {
     "id": "c3bb6730e5ac7e3a",
@@ -19898,7 +20022,8 @@
     "logged_at": "2026-10-19T12:32:41.270216+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184517+00:00"
   },
   {
     "id": "323e54924264e35a",
@@ -19916,7 +20041,8 @@
     "logged_at": "2026-10-19T12:32:41.270219+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184523+00:00"
   },
   {
     "id": "24912bdc5a3f8069",
@@ -19934,7 +20060,8 @@
     "logged_at": "2026-10-19T12:32:41.270223+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184529+00:00"
   },
   {
     "id": "b2f5824359fea1c2",
@@ -19952,7 +20079,8 @@
     "logged_at": "2026-10-19T12:32:41.270227+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184535+00:00"
   },
   {
     "id": "2ada2911bb338cf5",
@@ -19970,7 +20098,8 @@
     "logged_at": "2026-10-19T12:32:41.270230+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184540+00:00"
   },
   {
     "id": "ddbee157e4dcb5a1",
@@ -19988,7 +20117,8 @@
     "logged_at": "2026-10-19T12:32:41.270245+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184546+00:00"
   },
   {
     "id": "90a1925613e6b1c1",
@@ -20006,7 +20136,8 @@
     "logged_at": "2026-10-19T12:32:41.270249+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184574+00:00"
   },
   {
     "id": "6fd9a9c445bbfbb0",
@@ -20024,7 +20155,8 @@
     "logged_at": "2026-10-19T12:32:41.270267+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184580+00:00"
   },
   {
     "id": "40652d1e4ba29e96",
@@ -20042,7 +20174,8 @@
     "logged_at": "2026-10-19T12:32:41.270271+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184610+00:00"
   },
   {
     "id": "1612c718d43e9b52",
@@ -20060,7 +20193,8 @@
     "logged_at": "2026-10-19T12:32:41.270274+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184615+00:00"
   },
   {
     "id": "dcbeb279b5d59109",
@@ -20078,7 +20212,8 @@
     "logged_at": "2026-10-19T12:32:41.270282+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184621+00:00"
   },
   {
     "id": "57a41f158cb59ccf",
@@ -20096,7 +20231,8 @@
     "logged_at": "2026-10-19T12:32:41.270286+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184649+00:00"
   },
   {
     "id": "3f77c41733f16621",
@@ -20112,9 +20248,11 @@
     "home_team": "Inter Miami CF",
     "away_team": "FC Cincinnati",
     "logged_at": "2026-10-19T12:32:41.270289+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:20:47.184676+00:00",
+    "verified_at": "2026-12-11T23:20:47.184685+00:00"
   },
   {
     "id": "c05dc4bbed9db02f",
@@ -20130,9 +20268,11 @@
     "home_team": "Toronto FC",
     "away_team": "DC United",
     "logged_at": "2026-10-19T12:32:41.270295+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:20:47.184686+00:00",
+    "verified_at": "2026-12-11T23:20:47.184691+00:00"
   },
   {
     "id": "194c5377c0713c4e",
@@ -20150,7 +20290,8 @@
     "logged_at": "2026-10-19T12:32:41.270299+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184692+00:00"
   },
   {
     "id": "d18a07f6fc72e963",
@@ -20168,7 +20309,8 @@
     "logged_at": "2026-10-19T12:32:41.270304+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184698+00:00"
   },
   {
     "id": "7bcd1cf9ecaa771a",
@@ -20186,7 +20328,8 @@
     "logged_at": "2026-10-19T12:32:41.270308+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184703+00:00"
   },
   {
     "id": "e197374156f1bc7a",
@@ -20204,7 +20347,8 @@
     "logged_at": "2026-10-19T12:32:41.270312+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184708+00:00"
   },
   {
     "id": "89754d7d43720520",
@@ -20222,7 +20366,8 @@
     "logged_at": "2026-10-19T12:32:41.270315+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:47.184714+00:00"
   },
   {
     "id": "6ef9805c47f804f5",
@@ -20239,9 +20384,11 @@
     "home_team": "Rayo Vallecano",
     "away_team": "Elche",
     "logged_at": "2026-10-20T11:59:09.390144+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 6,
+    "last_check_at": "2026-12-11T23:20:47.184719+00:00",
+    "verified_at": "2026-12-11T23:20:49.672052+00:00"
   },
   {
     "id": "3d30afe2181aa885",
@@ -20258,9 +20405,11 @@
     "home_team": "Coventry City",
     "away_team": "Fulham",
     "logged_at": "2026-10-20T11:59:09.390255+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "0-1",
+    "last_check_at": "2026-12-11T23:20:49.672070+00:00",
+    "verified_at": "2026-12-11T23:20:50.773439+00:00"
   },
   {
     "id": "74088741ea6e5165",
@@ -20277,9 +20426,11 @@
     "home_team": "FC Midtjylland",
     "away_team": "Lyngby",
     "logged_at": "2026-10-20T11:59:09.390419+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "last_check_at": "2026-12-11T23:20:50.773456+00:00",
+    "verified_at": "2026-12-11T23:20:50.773470+00:00"
   },
   {
     "id": "93af68419b81f264",
@@ -20296,9 +20447,11 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-20T11:59:09.390582+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "last_check_at": "2026-12-11T23:20:50.773472+00:00",
+    "verified_at": "2026-12-11T23:20:51.884137+00:00"
   },
   {
     "id": "65d9766a6b60763e",
@@ -20315,9 +20468,11 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-20T11:59:09.390587+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "4-1",
+    "last_check_at": "2026-12-11T23:20:51.884173+00:00",
+    "verified_at": "2026-12-11T23:20:51.884189+00:00"
   },
   {
     "id": "b933d3e1ecbb0d01",
@@ -20334,9 +20489,11 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-20T11:59:09.390591+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "4-1",
+    "last_check_at": "2026-12-11T23:20:51.884191+00:00",
+    "verified_at": "2026-12-11T23:20:51.884195+00:00"
   },
   {
     "id": "ec932cc7bedd3102",
@@ -20353,9 +20510,11 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-20T11:59:09.390599+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "last_check_at": "2026-12-11T23:20:51.884197+00:00",
+    "verified_at": "2026-12-11T23:20:53.059916+00:00"
   },
   {
     "id": "8ea2266a0f9aca92",
@@ -20372,9 +20531,11 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-20T11:59:09.390603+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "3-2",
+    "last_check_at": "2026-12-11T23:20:53.059935+00:00",
+    "verified_at": "2026-12-11T23:20:53.059949+00:00"
   },
   {
     "id": "f5ad00fdc535d9cb",
@@ -20391,9 +20552,11 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-20T11:59:09.390608+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 8,
+    "last_check_at": "2026-12-11T23:20:53.059951+00:00",
+    "verified_at": "2026-12-11T23:20:54.220328+00:00"
   },
   {
     "id": "d504bbd47630401e",
@@ -20410,9 +20573,11 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-20T11:59:09.390612+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "3-2",
+    "last_check_at": "2026-12-11T23:20:54.220347+00:00",
+    "verified_at": "2026-12-11T23:20:54.220363+00:00"
   },
   {
     "id": "e8ef9d5edf6cf27c",
@@ -20429,9 +20594,11 @@
     "home_team": "Lyngby",
     "away_team": "Randers FC",
     "logged_at": "2026-10-20T11:59:09.390617+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "2-1",
+    "last_check_at": "2026-12-11T23:20:54.220364+00:00",
+    "verified_at": "2026-12-11T23:20:55.463007+00:00"
   },
   {
     "id": "c1f02b7fe87ceced",
@@ -20448,9 +20615,11 @@
     "home_team": "Torino",
     "away_team": "Monza",
     "logged_at": "2026-10-20T11:59:09.390630+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "last_check_at": "2026-12-11T23:20:55.463025+00:00",
+    "verified_at": "2026-12-11T23:20:58.670433+00:00"
   },
   {
     "id": "50249c6c5d02ecd9",
@@ -20467,9 +20636,11 @@
     "home_team": "Monza",
     "away_team": "Napoli",
     "logged_at": "2026-10-20T11:59:09.390718+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "last_check_at": "2026-12-11T23:20:58.670451+00:00",
+    "verified_at": "2026-12-11T23:20:58.670489+00:00"
   },
   {
     "id": "f83b8dfd7aba9cb8",
@@ -20488,7 +20659,8 @@
     "logged_at": "2026-10-20T11:59:09.390735+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:20:58.670491+00:00"
   },
   {
     "id": "0edd8f597c21a936",
@@ -20505,9 +20677,11 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-20T11:59:09.390738+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "last_check_at": "2026-12-11T23:21:01.586492+00:00",
+    "verified_at": "2026-12-11T23:21:01.586528+00:00"
   },
   {
     "id": "2d71c0c7acc22340",
@@ -20526,7 +20700,8 @@
     "logged_at": "2026-10-20T11:59:09.390742+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:21:01.586530+00:00"
   },
   {
     "id": "a7ec720f5de4da71",
@@ -20550,7 +20725,8 @@
     "logged_at": "2026-10-20T11:59:09.390794+00:00",
     "status": "pending",
     "result": null,
-    "actual": null
+    "actual": null,
+    "last_check_at": "2026-12-11T23:21:01.586538+00:00"
   },
   {
     "id": "dfc0bd5b0f49cbea",
@@ -20567,9 +20743,11 @@
     "home_team": "St.Louis City",
     "away_team": "San Diego FC",
     "logged_at": "2026-10-21T11:36:54.130628+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "last_check_at": "2026-12-11T23:21:01.586544+00:00",
+    "verified_at": "2026-12-11T23:21:02.736838+00:00"
   },
   {
     "id": "0edb9951aeee69a0",
@@ -20586,9 +20764,11 @@
     "home_team": "St.Louis City",
     "away_team": "San Diego FC",
     "logged_at": "2026-10-21T11:36:54.130643+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "0-1",
+    "last_check_at": "2026-12-11T23:21:02.736857+00:00",
+    "verified_at": "2026-12-11T23:21:02.736870+00:00"
   },
   {
     "id": "507091410ef7c567",
@@ -20605,9 +20785,11 @@
     "home_team": "St.Louis City",
     "away_team": "San Diego FC",
     "logged_at": "2026-10-21T11:36:54.130649+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "last_check_at": "2026-12-11T23:21:02.736872+00:00",
+    "verified_at": "2026-12-11T23:21:02.736876+00:00"
   },
   {
     "id": "8dd5a58a042dfd2c",
@@ -20624,9 +20806,11 @@
     "home_team": "St.Louis City",
     "away_team": "San Diego FC",
     "logged_at": "2026-10-21T11:36:54.130654+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "0-1",
+    "last_check_at": "2026-12-11T23:21:02.736877+00:00",
+    "verified_at": "2026-12-11T23:21:02.736881+00:00"
   },
   {
     "id": "212ba44fe42779fb",
@@ -20643,9 +20827,11 @@
     "home_team": "St.Louis City",
     "away_team": "San Diego FC",
     "logged_at": "2026-10-21T11:36:54.130659+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "0-1",
+    "last_check_at": "2026-12-11T23:21:02.736882+00:00",
+    "verified_at": "2026-12-11T23:21:02.736888+00:00"
   },
   {
     "id": "c814fb644e2a55cd",
@@ -20662,9 +20848,11 @@
     "home_team": "FC Cincinnati",
     "away_team": "Philadelphia Union",
     "logged_at": "2026-10-21T11:36:54.130664+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "last_check_at": "2026-12-11T23:21:02.736889+00:00",
+    "verified_at": "2026-12-11T23:21:03.850710+00:00"
   },
   {
     "id": "1b49ca4207bc399e",
@@ -20681,9 +20869,11 @@
     "home_team": "FC Cincinnati",
     "away_team": "Philadelphia Union",
     "logged_at": "2026-10-21T11:36:54.130668+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "1-0",
+    "last_check_at": "2026-12-11T23:21:03.850729+00:00",
+    "verified_at": "2026-12-11T23:21:03.850743+00:00"
   },
   {
     "id": "a0d48e77a04be597",
@@ -20700,9 +20890,11 @@
     "home_team": "FC Cincinnati",
     "away_team": "Philadelphia Union",
     "logged_at": "2026-10-21T11:36:54.130672+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "last_check_at": "2026-12-11T23:21:03.850744+00:00",
+    "verified_at": "2026-12-11T23:21:03.850748+00:00"
   },
   {
     "id": "571eb377cc310cfb",
@@ -20719,9 +20911,11 @@
     "home_team": "FC Cincinnati",
     "away_team": "Philadelphia Union",
     "logged_at": "2026-10-21T11:36:54.130677+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "1-0",
+    "last_check_at": "2026-12-11T23:21:03.850749+00:00",
+    "verified_at": "2026-12-11T23:21:03.850753+00:00"
   },
   {
     "id": "6e61e802868f5422",
@@ -20738,9 +20932,11 @@
     "home_team": "Charlotte FC",
     "away_team": "Orlando City SC",
     "logged_at": "2026-10-21T11:36:54.130685+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "last_check_at": "2026-12-11T23:21:03.850754+00:00",
+    "verified_at": "2026-12-11T23:21:05.097990+00:00"
   },
   {
     "id": "ee01b724a8363cb1",
@@ -20757,9 +20953,11 @@
     "home_team": "Charlotte FC",
     "away_team": "Orlando City SC",
     "logged_at": "2026-10-21T11:36:54.130689+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "4-0",
+    "last_check_at": "2026-12-11T23:21:05.098009+00:00",
+    "verified_at": "2026-12-11T23:21:05.098023+00:00"
   },
   {
     "id": "48b0b68816607ae3",
@@ -20776,9 +20974,11 @@
     "home_team": "Charlotte FC",
     "away_team": "Orlando City SC",
     "logged_at": "2026-10-21T11:36:54.130693+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 8,
+    "last_check_at": "2026-12-11T23:21:05.098024+00:00",
+    "verified_at": "2026-12-11T23:21:06.207089+00:00"
   },
   {
     "id": "6b0a3e7142d6aea4",
@@ -20795,9 +20995,11 @@
     "home_team": "Charlotte FC",
     "away_team": "Orlando City SC",
     "logged_at": "2026-10-21T11:36:54.130698+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "last_check_at": "2026-12-11T23:21:06.207107+00:00",
+    "verified_at": "2026-12-11T23:21:06.207120+00:00"
   },
   {
     "id": "2a907050dc7ac6d8",
@@ -20814,9 +21016,11 @@
     "home_team": "Charlotte FC",
     "away_team": "Orlando City SC",
     "logged_at": "2026-10-21T11:36:54.130702+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": "4-0",
+    "last_check_at": "2026-12-11T23:21:06.207122+00:00",
+    "verified_at": "2026-12-11T23:21:06.207128+00:00"
   },
   {
     "id": "95d76d81d82b6f92",
@@ -20833,9 +21037,11 @@
     "home_team": "Charlotte FC",
     "away_team": "Orlando City SC",
     "logged_at": "2026-10-21T11:36:54.130709+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": "4-0",
+    "last_check_at": "2026-12-11T23:21:06.207129+00:00",
+    "verified_at": "2026-12-11T23:21:06.207132+00:00"
   },
   {
     "id": "9f9036e4b804186f",
@@ -67147,6 +67353,1475 @@
     "home_team": "Derby County",
     "away_team": "Lincoln City",
     "logged_at": "2026-12-09T20:22:44.812980+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "c71ebbeb01298cb9",
+    "scanner": "over25",
+    "subject": "SV 07 Elversberg vs Hamburger SV",
+    "market": "Over 2.5 Goals",
+    "value": 71,
+    "detail": "exp 3.66 goals",
+    "streak_games": null,
+    "match_id": "mt_155198566",
+    "match_date": "2026-12-19T14:30:00.000Z",
+    "date_key": "2026-12-19",
+    "league": "Bundesliga",
+    "home_team": "SV 07 Elversberg",
+    "away_team": "Hamburger SV",
+    "logged_at": "2026-12-11T23:18:30.378982+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "cc3e96d59e990790",
+    "scanner": "btts",
+    "subject": "SV 07 Elversberg vs Hamburger SV",
+    "market": "BTTS",
+    "value": 70,
+    "detail": null,
+    "streak_games": null,
+    "match_id": "mt_155198566",
+    "match_date": "2026-12-19T14:30:00.000Z",
+    "date_key": "2026-12-19",
+    "league": "Bundesliga",
+    "home_team": "SV 07 Elversberg",
+    "away_team": "Hamburger SV",
+    "logged_at": "2026-12-11T23:18:30.378999+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "ba3477c3d2671241",
+    "scanner": "over25",
+    "subject": "SC Cambuur vs FC Groningen",
+    "market": "Over 2.5 Goals",
+    "value": 88,
+    "detail": "exp 5.0 goals",
+    "streak_games": null,
+    "match_id": "mt_733044151",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "SC Cambuur",
+    "away_team": "FC Groningen",
+    "logged_at": "2026-12-11T23:18:30.379061+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "a593debd50b4a9f6",
+    "scanner": "btts",
+    "subject": "SC Cambuur vs FC Groningen",
+    "market": "BTTS",
+    "value": 78,
+    "detail": null,
+    "streak_games": null,
+    "match_id": "mt_733044151",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "SC Cambuur",
+    "away_team": "FC Groningen",
+    "logged_at": "2026-12-11T23:18:30.379070+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "0c7cec597eb8d860",
+    "scanner": "over45",
+    "subject": "SC Cambuur vs FC Groningen",
+    "market": "Over 4.5 Goals",
+    "value": 56,
+    "detail": "exp 5.0 goals",
+    "streak_games": null,
+    "match_id": "mt_733044151",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "SC Cambuur",
+    "away_team": "FC Groningen",
+    "logged_at": "2026-12-11T23:18:30.379074+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "9e1aca8c992bfc10",
+    "scanner": "away_to_score",
+    "subject": "SC Cambuur vs FC Groningen",
+    "market": "FC Groningen to Score (Over 0.5)",
+    "value": 81,
+    "detail": "exp 1.65 goals",
+    "streak_games": null,
+    "match_id": "mt_733044151",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "SC Cambuur",
+    "away_team": "FC Groningen",
+    "logged_at": "2026-12-11T23:18:30.379080+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "6eabd619effbfcbc",
+    "scanner": "home_over15",
+    "subject": "SC Cambuur vs FC Groningen",
+    "market": "SC Cambuur Over 1.5 Goals",
+    "value": 85,
+    "detail": "exp 3.35 goals",
+    "streak_games": null,
+    "match_id": "mt_733044151",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "SC Cambuur",
+    "away_team": "FC Groningen",
+    "logged_at": "2026-12-11T23:18:30.379083+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "3221676719903447",
+    "scanner": "over25",
+    "subject": "Feyenoord vs FC Twente",
+    "market": "Over 2.5 Goals",
+    "value": 76,
+    "detail": "exp 3.97 goals",
+    "streak_games": null,
+    "match_id": "mt_644522835",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "Feyenoord",
+    "away_team": "FC Twente",
+    "logged_at": "2026-12-11T23:18:30.379087+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "cbf99816e72ed8db",
+    "scanner": "away_to_score",
+    "subject": "Feyenoord vs FC Twente",
+    "market": "FC Twente to Score (Over 0.5)",
+    "value": 93,
+    "detail": "exp 2.7 goals",
+    "streak_games": null,
+    "match_id": "mt_644522835",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "Feyenoord",
+    "away_team": "FC Twente",
+    "logged_at": "2026-12-11T23:18:30.379090+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "037b775d014676c0",
+    "scanner": "over25",
+    "subject": "Go Ahead Eagles vs AFC Ajax",
+    "market": "Over 2.5 Goals",
+    "value": 71,
+    "detail": "exp 3.68 goals",
+    "streak_games": null,
+    "match_id": "mt_022911744",
+    "match_date": "2026-12-20T15:45:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "Go Ahead Eagles",
+    "away_team": "AFC Ajax",
+    "logged_at": "2026-12-11T23:18:30.379094+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "3ea35715762449c7",
+    "scanner": "away_to_score",
+    "subject": "Go Ahead Eagles vs AFC Ajax",
+    "market": "AFC Ajax to Score (Over 0.5)",
+    "value": 94,
+    "detail": "exp 2.84 goals",
+    "streak_games": null,
+    "match_id": "mt_022911744",
+    "match_date": "2026-12-20T15:45:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "Go Ahead Eagles",
+    "away_team": "AFC Ajax",
+    "logged_at": "2026-12-11T23:18:30.379099+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "f6b1851f068f79ed",
+    "scanner": "away_to_score",
+    "subject": "NEC Nijmegen vs ADO Den Haag",
+    "market": "ADO Den Haag to Score (Over 0.5)",
+    "value": 81,
+    "detail": "exp 1.65 goals",
+    "streak_games": null,
+    "match_id": "mt_377266584",
+    "match_date": "2026-12-20T11:15:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "NEC Nijmegen",
+    "away_team": "ADO Den Haag",
+    "logged_at": "2026-12-11T23:18:30.379104+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "43d157f7a22db3ac",
+    "scanner": "away_to_score",
+    "subject": "FC Vaduz vs FC Lugano",
+    "market": "FC Lugano to Score (Over 0.5)",
+    "value": 86,
+    "detail": "exp 1.98 goals",
+    "streak_games": null,
+    "match_id": "mt_982064394",
+    "match_date": "2026-12-20T13:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Swiss Super League",
+    "home_team": "FC Vaduz",
+    "away_team": "FC Lugano",
+    "logged_at": "2026-12-11T23:18:30.379108+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "de28eee7c195e856",
+    "scanner": "corners",
+    "subject": "Atalanta vs Napoli",
+    "market": "Over 10.5 Corners",
+    "value": 73,
+    "detail": "exp 12.79 corners",
+    "streak_games": null,
+    "match_id": "mt_377145331",
+    "match_date": "2026-12-20T19:45:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Serie A",
+    "home_team": "Atalanta",
+    "away_team": "Napoli",
+    "logged_at": "2026-12-11T23:18:30.379114+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "fd0016521fbb29e2",
+    "scanner": "away_to_score",
+    "subject": "Atalanta vs Napoli",
+    "market": "Napoli to Score (Over 0.5)",
+    "value": 84,
+    "detail": "exp 1.83 goals",
+    "streak_games": null,
+    "match_id": "mt_377145331",
+    "match_date": "2026-12-20T19:45:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Serie A",
+    "home_team": "Atalanta",
+    "away_team": "Napoli",
+    "logged_at": "2026-12-11T23:18:30.379117+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "3828b464b2666f95",
+    "scanner": "corners",
+    "subject": "Arsenal vs Manchester United",
+    "market": "Over 10.5 Corners",
+    "value": 63,
+    "detail": "exp 11.81 corners",
+    "streak_games": null,
+    "match_id": "mt_200193155",
+    "match_date": "2026-12-20T16:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Premier League",
+    "home_team": "Arsenal",
+    "away_team": "Manchester United",
+    "logged_at": "2026-12-11T23:18:30.379124+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "bd822338fbf46c56",
+    "scanner": "home_over15",
+    "subject": "Arsenal vs Manchester United",
+    "market": "Arsenal Over 1.5 Goals",
+    "value": 71,
+    "detail": "exp 2.47 goals",
+    "streak_games": null,
+    "match_id": "mt_200193155",
+    "match_date": "2026-12-20T16:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Premier League",
+    "home_team": "Arsenal",
+    "away_team": "Manchester United",
+    "logged_at": "2026-12-11T23:18:30.379127+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "f983aa174e700271",
+    "scanner": "away_to_score",
+    "subject": "Celta Vigo vs Atl\u00e9tico Madrid",
+    "market": "Atl\u00e9tico Madrid to Score (Over 0.5)",
+    "value": 89,
+    "detail": "exp 2.24 goals",
+    "streak_games": null,
+    "match_id": "mt_511597114",
+    "match_date": "2026-12-20T15:15:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Celta Vigo",
+    "away_team": "Atl\u00e9tico Madrid",
+    "logged_at": "2026-12-11T23:18:30.379131+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "bf92323b3590be3c",
+    "scanner": "away_to_score",
+    "subject": "Rayo Vallecano vs M\u00e1laga",
+    "market": "M\u00e1laga to Score (Over 0.5)",
+    "value": 75,
+    "detail": "exp 1.39 goals",
+    "streak_games": null,
+    "match_id": "mt_899874903",
+    "match_date": "2026-12-20T13:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Rayo Vallecano",
+    "away_team": "M\u00e1laga",
+    "logged_at": "2026-12-11T23:18:30.379137+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "4cd326fc82d522a7",
+    "scanner": "corners",
+    "subject": "Deportivo La Coru\u00f1a vs Real Madrid",
+    "market": "Over 10.5 Corners",
+    "value": 68,
+    "detail": "exp 12.31 corners",
+    "streak_games": null,
+    "match_id": "mt_644601446",
+    "match_date": "2026-12-20T20:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Deportivo La Coru\u00f1a",
+    "away_team": "Real Madrid",
+    "logged_at": "2026-12-11T23:18:30.379141+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "69174018df4340d1",
+    "scanner": "away_to_score",
+    "subject": "Deportivo La Coru\u00f1a vs Real Madrid",
+    "market": "Real Madrid to Score (Over 0.5)",
+    "value": 89,
+    "detail": "exp 2.24 goals",
+    "streak_games": null,
+    "match_id": "mt_644601446",
+    "match_date": "2026-12-20T20:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Deportivo La Coru\u00f1a",
+    "away_team": "Real Madrid",
+    "logged_at": "2026-12-11T23:18:30.379154+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "dc08b6dead2baf43",
+    "scanner": "away_to_score",
+    "subject": "Fiorentina vs Bologna",
+    "market": "Bologna to Score (Over 0.5)",
+    "value": 85,
+    "detail": "exp 1.9 goals",
+    "streak_games": null,
+    "match_id": "mt_899072886",
+    "match_date": "2026-12-20T11:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Serie A",
+    "home_team": "Fiorentina",
+    "away_team": "Bologna",
+    "logged_at": "2026-12-11T23:18:30.379160+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "47ea599fabdb41e5",
+    "scanner": "away_to_score",
+    "subject": "FC Schalke 04 vs Borussia M'gladbach",
+    "market": "Borussia M'gladbach to Score (Over 0.5)",
+    "value": 79,
+    "detail": "exp 1.58 goals",
+    "streak_games": null,
+    "match_id": "mt_200251078",
+    "match_date": "2026-12-20T18:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Bundesliga",
+    "home_team": "FC Schalke 04",
+    "away_team": "Borussia M'gladbach",
+    "logged_at": "2026-12-11T23:18:30.379166+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "65477e690effa02c",
+    "scanner": "away_to_score",
+    "subject": "CD Nacional vs Moreirense",
+    "market": "Moreirense to Score (Over 0.5)",
+    "value": 78,
+    "detail": "exp 1.51 goals",
+    "streak_games": null,
+    "match_id": "mt_200270657",
+    "match_date": "2026-12-20T15:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Liga Portugal Betclic",
+    "home_team": "CD Nacional",
+    "away_team": "Moreirense",
+    "logged_at": "2026-12-11T23:18:30.379170+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "258503052a490c39",
+    "scanner": "away_to_score",
+    "subject": "1. FC Union Berlin vs TSG Hoffenheim",
+    "market": "TSG Hoffenheim to Score (Over 0.5)",
+    "value": 75,
+    "detail": "exp 1.39 goals",
+    "streak_games": null,
+    "match_id": "mt_511589145",
+    "match_date": "2026-12-20T16:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Bundesliga",
+    "home_team": "1. FC Union Berlin",
+    "away_team": "TSG Hoffenheim",
+    "logged_at": "2026-12-11T23:18:30.379179+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "df3637f1441d7f8b",
+    "scanner": "away_to_score",
+    "subject": "Getafe vs Levante UD",
+    "market": "Levante UD to Score (Over 0.5)",
+    "value": 75,
+    "detail": "exp 1.4 goals",
+    "streak_games": null,
+    "match_id": "mt_988936812",
+    "match_date": "2026-12-20T19:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Getafe",
+    "away_team": "Levante UD",
+    "logged_at": "2026-12-11T23:18:30.379186+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "d04cb27ff46d7f05",
+    "scanner": "over25",
+    "subject": "Athletic Club vs Real Betis",
+    "market": "Over 2.5 Goals",
+    "value": 73,
+    "detail": "exp 3.81 goals",
+    "streak_games": null,
+    "match_id": "mt_155183559",
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "LaLiga",
+    "home_team": "Athletic Club",
+    "away_team": "Real Betis",
+    "logged_at": "2026-12-11T23:18:30.379192+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "4992216f1635f96e",
+    "scanner": "home_over15",
+    "subject": "Athletic Club vs Real Betis",
+    "market": "Athletic Club Over 1.5 Goals",
+    "value": 71,
+    "detail": "exp 2.48 goals",
+    "streak_games": null,
+    "match_id": "mt_155183559",
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "LaLiga",
+    "home_team": "Athletic Club",
+    "away_team": "Real Betis",
+    "logged_at": "2026-12-11T23:18:30.379195+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "5718e41fd54e9728",
+    "scanner": "over25",
+    "subject": "Chelsea vs Aston Villa",
+    "market": "Over 2.5 Goals",
+    "value": 70,
+    "detail": "exp 3.64 goals",
+    "streak_games": null,
+    "match_id": "mt_644018020",
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Premier League",
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "logged_at": "2026-12-11T23:18:30.379201+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "6eff999a8c39c669",
+    "scanner": "btts",
+    "subject": "Chelsea vs Aston Villa",
+    "market": "BTTS",
+    "value": 70,
+    "detail": null,
+    "streak_games": null,
+    "match_id": "mt_644018020",
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Premier League",
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "logged_at": "2026-12-11T23:18:30.379204+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e1a2721a8487c66e",
+    "scanner": "corners",
+    "subject": "Chelsea vs Aston Villa",
+    "market": "Over 10.5 Corners",
+    "value": 65,
+    "detail": "exp 11.96 corners",
+    "streak_games": null,
+    "match_id": "mt_644018020",
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Premier League",
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "logged_at": "2026-12-11T23:18:30.379207+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "cc7ffbf2bd9ea484",
+    "scanner": "away_to_score",
+    "subject": "Chelsea vs Aston Villa",
+    "market": "Aston Villa to Score (Over 0.5)",
+    "value": 86,
+    "detail": "exp 1.99 goals",
+    "streak_games": null,
+    "match_id": "mt_644018020",
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Premier League",
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "logged_at": "2026-12-11T23:18:30.379210+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "209b027184d7f42e",
+    "scanner": "away_to_score",
+    "subject": "Famalic\u00e3o vs FC Porto",
+    "market": "FC Porto to Score (Over 0.5)",
+    "value": 91,
+    "detail": "exp 2.37 goals",
+    "streak_games": null,
+    "match_id": "mt_155165090",
+    "match_date": "2026-12-21T20:45:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Famalic\u00e3o",
+    "away_team": "FC Porto",
+    "logged_at": "2026-12-11T23:18:30.379216+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "8eadbc8c5119eaa6",
+    "scanner": "away_to_score",
+    "subject": "Rio Ave vs Benfica",
+    "market": "Benfica to Score (Over 0.5)",
+    "value": 92,
+    "detail": "exp 2.48 goals",
+    "streak_games": null,
+    "match_id": "mt_988928174",
+    "match_date": "2026-12-21T18:45:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Rio Ave",
+    "away_team": "Benfica",
+    "logged_at": "2026-12-11T23:18:30.379221+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "8d37aa584f2f8b9e",
+    "scanner": "win_btts",
+    "subject": "Bristol City vs Cardiff City",
+    "market": "Cardiff City Win & BTTS",
+    "value": 42.0,
+    "detail": "side=away",
+    "streak_games": null,
+    "match_id": "mt_466280145",
+    "match_date": "2026-12-19T12:30:00.000Z",
+    "date_key": "2026-12-19",
+    "league": "Championship",
+    "home_team": "Bristol City",
+    "away_team": "Cardiff City",
+    "logged_at": "2026-12-11T23:18:30.379251+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "f037846edb3f5838",
+    "scanner": "win_btts",
+    "subject": "SC Cambuur vs FC Groningen",
+    "market": "SC Cambuur Win & BTTS",
+    "value": 51.7,
+    "detail": "side=home",
+    "streak_games": null,
+    "match_id": "mt_733044151",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "SC Cambuur",
+    "away_team": "FC Groningen",
+    "logged_at": "2026-12-11T23:18:30.379261+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "7dbab30677ae1fde",
+    "scanner": "win_btts",
+    "subject": "Feyenoord vs FC Twente",
+    "market": "FC Twente Win & BTTS",
+    "value": 41.5,
+    "detail": "side=away",
+    "streak_games": null,
+    "match_id": "mt_644522835",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "Feyenoord",
+    "away_team": "FC Twente",
+    "logged_at": "2026-12-11T23:18:30.379264+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "946215b3d0e7dca4",
+    "scanner": "hot_form",
+    "subject": "PSV Eindhoven",
+    "market": "Hot Form vs PEC Zwolle",
+    "value": 4.4,
+    "detail": "is_home=True",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-20T19:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "PSV Eindhoven",
+    "away_team": "PEC Zwolle",
+    "logged_at": "2026-12-11T23:18:30.379359+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "7a1f5f086eac7b50",
+    "scanner": "hot_form",
+    "subject": "SC Cambuur",
+    "market": "Hot Form vs FC Groningen",
+    "value": 3.4,
+    "detail": "is_home=True",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "SC Cambuur",
+    "away_team": "FC Groningen",
+    "logged_at": "2026-12-11T23:18:30.379363+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "da3947802580b544",
+    "scanner": "hot_form",
+    "subject": "FC Twente",
+    "market": "Hot Form vs Feyenoord",
+    "value": 3.2,
+    "detail": "is_home=False",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "Feyenoord",
+    "away_team": "FC Twente",
+    "logged_at": "2026-12-11T23:18:30.379365+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "ae810e5c8b3738cd",
+    "scanner": "hot_form",
+    "subject": "Atl\u00e9tico Madrid",
+    "market": "Hot Form vs Celta Vigo",
+    "value": 2.6,
+    "detail": "is_home=False",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-20T15:15:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Celta Vigo",
+    "away_team": "Atl\u00e9tico Madrid",
+    "logged_at": "2026-12-11T23:18:30.379368+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "b2ea4f5129cdcf77",
+    "scanner": "hot_form",
+    "subject": "AFC Ajax",
+    "market": "Hot Form vs Go Ahead Eagles",
+    "value": 2.2,
+    "detail": "is_home=False",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-20T15:45:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "Go Ahead Eagles",
+    "away_team": "AFC Ajax",
+    "logged_at": "2026-12-11T23:18:30.379371+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "0b5e206a8508dcf7",
+    "scanner": "hot_form",
+    "subject": "Real Madrid",
+    "market": "Hot Form vs Deportivo La Coru\u00f1a",
+    "value": 2.2,
+    "detail": "is_home=False",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-20T20:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Deportivo La Coru\u00f1a",
+    "away_team": "Real Madrid",
+    "logged_at": "2026-12-11T23:18:30.379374+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "bd2255995267953a",
+    "scanner": "hot_form",
+    "subject": "Young Boys",
+    "market": "Hot Form vs Servette FC",
+    "value": 2.2,
+    "detail": "is_home=False",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-20T15:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Swiss Super League",
+    "home_team": "Servette FC",
+    "away_team": "Young Boys",
+    "logged_at": "2026-12-11T23:18:30.379376+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "5d02b2b73187e4a6",
+    "scanner": "hot_form",
+    "subject": "Benfica",
+    "market": "Hot Form vs Rio Ave",
+    "value": 2.8,
+    "detail": "is_home=False",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-21T18:45:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Rio Ave",
+    "away_team": "Benfica",
+    "logged_at": "2026-12-11T23:18:30.379379+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "2bd44cec977a0f57",
+    "scanner": "hot_form",
+    "subject": "Athletic Club",
+    "market": "Hot Form vs Real Betis",
+    "value": 2.2,
+    "detail": "is_home=True",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "LaLiga",
+    "home_team": "Athletic Club",
+    "away_team": "Real Betis",
+    "logged_at": "2026-12-11T23:18:30.379384+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "09a78e6e92452193",
+    "scanner": "hot_form",
+    "subject": "Real Betis",
+    "market": "Hot Form vs Athletic Club",
+    "value": 2.2,
+    "detail": "is_home=False",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "LaLiga",
+    "home_team": "Athletic Club",
+    "away_team": "Real Betis",
+    "logged_at": "2026-12-11T23:18:30.379386+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "1602c1fe7029cf41",
+    "scanner": "hot_form",
+    "subject": "Aston Villa",
+    "market": "Hot Form vs Chelsea",
+    "value": 2.2,
+    "detail": "is_home=False",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Premier League",
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "logged_at": "2026-12-11T23:18:30.379389+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "f1ff2656cd6e601d",
+    "scanner": "hot_form",
+    "subject": "FC Porto",
+    "market": "Hot Form vs Famalic\u00e3o",
+    "value": 2.2,
+    "detail": "is_home=False",
+    "streak_games": null,
+    "match_id": null,
+    "match_date": "2026-12-21T20:45:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Famalic\u00e3o",
+    "away_team": "FC Porto",
+    "logged_at": "2026-12-11T23:18:30.379392+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "dc8a3f2c3772e2f7",
+    "scanner": "real_streak",
+    "subject": "Frosinone",
+    "market": "Real Streak vs Lazio",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      3,
+      4,
+      3
+    ],
+    "match_id": null,
+    "match_date": "2026-12-18T17:30:00.000Z",
+    "date_key": "2026-12-18",
+    "league": "Serie A",
+    "home_team": "Frosinone",
+    "away_team": "Lazio",
+    "logged_at": "2026-12-11T23:18:30.379426+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "9697b795a6dbbc9b",
+    "scanner": "real_streak",
+    "subject": "SC Cambuur",
+    "market": "Real Streak vs FC Groningen",
+    "value": 6,
+    "detail": "is_home=True",
+    "streak_games": [
+      2,
+      6,
+      4,
+      2,
+      3,
+      2
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "SC Cambuur",
+    "away_team": "FC Groningen",
+    "logged_at": "2026-12-11T23:18:30.379438+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "15029ab9ac161d3b",
+    "scanner": "real_streak",
+    "subject": "PSV Eindhoven",
+    "market": "Real Streak vs PEC Zwolle",
+    "value": 5,
+    "detail": "is_home=True",
+    "streak_games": [
+      7,
+      5,
+      4,
+      4,
+      2
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T19:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Eredivisie",
+    "home_team": "PSV Eindhoven",
+    "away_team": "PEC Zwolle",
+    "logged_at": "2026-12-11T23:18:30.379441+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "465947e7efd5a9f9",
+    "scanner": "real_streak",
+    "subject": "Atalanta",
+    "market": "Real Streak vs Napoli",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      4,
+      2,
+      2
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T19:45:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Serie A",
+    "home_team": "Atalanta",
+    "away_team": "Napoli",
+    "logged_at": "2026-12-11T23:18:30.379444+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "9b31cffecc9cec6e",
+    "scanner": "real_streak",
+    "subject": "Deportivo Alav\u00e9s",
+    "market": "Real Streak vs Elche",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      3,
+      2,
+      2
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T17:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Deportivo Alav\u00e9s",
+    "away_team": "Elche",
+    "logged_at": "2026-12-11T23:18:30.379448+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "b064b0d8b3ae5c78",
+    "scanner": "real_streak",
+    "subject": "FC Porto",
+    "market": "Real Streak vs Famalic\u00e3o",
+    "value": 4,
+    "detail": "is_home=False",
+    "streak_games": [
+      4,
+      2,
+      2,
+      2
+    ],
+    "match_id": null,
+    "match_date": "2026-12-21T20:45:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Famalic\u00e3o",
+    "away_team": "FC Porto",
+    "logged_at": "2026-12-11T23:18:30.379451+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "83862639d1a02b88",
+    "scanner": "real_streak",
+    "subject": "Chelsea",
+    "market": "Real Streak vs Aston Villa",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      2,
+      2,
+      3
+    ],
+    "match_id": null,
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Premier League",
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "logged_at": "2026-12-11T23:18:30.379456+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "7aa644558c17436e",
+    "scanner": "real_streak",
+    "subject": "Aston Villa",
+    "market": "Real Streak vs Chelsea",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      2,
+      2,
+      3
+    ],
+    "match_id": null,
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Premier League",
+    "home_team": "Chelsea",
+    "away_team": "Aston Villa",
+    "logged_at": "2026-12-11T23:18:30.379458+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "86e4ee2e17c2b7c4",
+    "scanner": "real_streak",
+    "subject": "Benfica",
+    "market": "Real Streak vs Rio Ave",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      3,
+      4,
+      4
+    ],
+    "match_id": null,
+    "match_date": "2026-12-21T18:45:00.000Z",
+    "date_key": "2026-12-21",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Rio Ave",
+    "away_team": "Benfica",
+    "logged_at": "2026-12-11T23:18:30.379461+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "77eaf79d7567f14a",
+    "scanner": "under_streak",
+    "subject": "Burnley",
+    "market": "Under Streak vs Sheffield United",
+    "value": 4,
+    "detail": "is_home=False",
+    "streak_games": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "match_id": null,
+    "match_date": "2026-12-12T15:00:00.000Z",
+    "date_key": "2026-12-12",
+    "league": "Championship",
+    "home_team": "Sheffield United",
+    "away_team": "Burnley",
+    "logged_at": "2026-12-11T23:18:30.379473+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "aa74726c6ec2c58a",
+    "scanner": "under_streak",
+    "subject": "Burnley",
+    "market": "Under Streak vs Stoke City",
+    "value": 4,
+    "detail": "is_home=True",
+    "streak_games": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "match_id": null,
+    "match_date": "2026-12-19T15:00:00.000Z",
+    "date_key": "2026-12-19",
+    "league": "Championship",
+    "home_team": "Burnley",
+    "away_team": "Stoke City",
+    "logged_at": "2026-12-11T23:18:30.379494+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "c3668b18ca91e049",
+    "scanner": "under_streak",
+    "subject": "Sunderland",
+    "market": "Under Streak vs Crystal Palace",
+    "value": 7,
+    "detail": "is_home=True",
+    "streak_games": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T14:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Premier League",
+    "home_team": "Sunderland",
+    "away_team": "Crystal Palace",
+    "logged_at": "2026-12-11T23:18:30.379497+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "04fa4a52f4b59872",
+    "scanner": "under_streak",
+    "subject": "1. FC Union Berlin",
+    "market": "Under Streak vs TSG Hoffenheim",
+    "value": 7,
+    "detail": "is_home=True",
+    "streak_games": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T16:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Bundesliga",
+    "home_team": "1. FC Union Berlin",
+    "away_team": "TSG Hoffenheim",
+    "logged_at": "2026-12-11T23:18:30.379500+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "74edef6d94603369",
+    "scanner": "under_streak",
+    "subject": "Celta Vigo",
+    "market": "Under Streak vs Atl\u00e9tico Madrid",
+    "value": 6,
+    "detail": "is_home=True",
+    "streak_games": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T15:15:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Celta Vigo",
+    "away_team": "Atl\u00e9tico Madrid",
+    "logged_at": "2026-12-11T23:18:30.379503+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "c2f38aaa0732d85c",
+    "scanner": "under_streak",
+    "subject": "Levante UD",
+    "market": "Under Streak vs Getafe",
+    "value": 6,
+    "detail": "is_home=False",
+    "streak_games": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T19:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Getafe",
+    "away_team": "Levante UD",
+    "logged_at": "2026-12-11T23:18:30.379505+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e7ede00b0e82f02c",
+    "scanner": "under_streak",
+    "subject": "Napoli",
+    "market": "Under Streak vs Atalanta",
+    "value": 5,
+    "detail": "is_home=False",
+    "streak_games": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T19:45:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Serie A",
+    "home_team": "Atalanta",
+    "away_team": "Napoli",
+    "logged_at": "2026-12-11T23:18:30.379510+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "831522ccf7fe7b51",
+    "scanner": "under_streak",
+    "subject": "Cagliari",
+    "market": "Under Streak vs Torino",
+    "value": 5,
+    "detail": "is_home=False",
+    "streak_games": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T14:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Serie A",
+    "home_team": "Torino",
+    "away_team": "Cagliari",
+    "logged_at": "2026-12-11T23:18:30.379514+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "58688d6eb8c569c3",
+    "scanner": "under_streak",
+    "subject": "Servette FC",
+    "market": "Under Streak vs Young Boys",
+    "value": 5,
+    "detail": "is_home=True",
+    "streak_games": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T15:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Swiss Super League",
+    "home_team": "Servette FC",
+    "away_team": "Young Boys",
+    "logged_at": "2026-12-11T23:18:30.379517+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e63d4672b9a31525",
+    "scanner": "under_streak",
+    "subject": "Acad\u00e9mico Viseu FC",
+    "market": "Under Streak vs Sporting Braga",
+    "value": 4,
+    "detail": "is_home=False",
+    "streak_games": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T11:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Sporting Braga",
+    "away_team": "Acad\u00e9mico Viseu FC",
+    "logged_at": "2026-12-11T23:18:30.379520+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "ffff599da67981c2",
+    "scanner": "under_streak",
+    "subject": "Getafe",
+    "market": "Under Streak vs Levante UD",
+    "value": 4,
+    "detail": "is_home=True",
+    "streak_games": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T19:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "LaLiga",
+    "home_team": "Getafe",
+    "away_team": "Levante UD",
+    "logged_at": "2026-12-11T23:18:30.379523+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "870aa59a63eb0e63",
+    "scanner": "under_streak",
+    "subject": "Vit\u00f3ria SC",
+    "market": "Under Streak vs Santa Clara",
+    "value": 4,
+    "detail": "is_home=False",
+    "streak_games": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T20:30:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Liga Portugal Betclic",
+    "home_team": "Santa Clara",
+    "away_team": "Vit\u00f3ria SC",
+    "logged_at": "2026-12-11T23:18:30.379526+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "c221b4c88db5ee57",
+    "scanner": "under_streak",
+    "subject": "Brighton & Hove Albion",
+    "market": "Under Streak vs Ipswich Town",
+    "value": 4,
+    "detail": "is_home=True",
+    "streak_games": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "match_id": null,
+    "match_date": "2026-12-20T14:00:00.000Z",
+    "date_key": "2026-12-20",
+    "league": "Premier League",
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Ipswich Town",
+    "logged_at": "2026-12-11T23:18:30.379529+00:00",
     "status": "pending",
     "result": null,
     "actual": null
