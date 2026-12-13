@@ -19428,9 +19428,10 @@
     "athlete_id": "4242335",
     "stat_key": "TD",
     "logged_at": "2026-10-15T13:08:55.291089+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1.0,
+    "verified_at": "2026-12-13T23:29:59.997875+00:00"
   },
   {
     "id": "26d730d969b0b9e2",
@@ -19447,9 +19448,10 @@
     "athlete_id": "4871023",
     "stat_key": "REC",
     "logged_at": "2026-10-15T13:08:55.291092+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6.0,
+    "verified_at": "2026-12-13T23:29:59.997898+00:00"
   },
   {
     "id": "d4324edfcc346da1",
@@ -19466,9 +19468,10 @@
     "athlete_id": "4871023",
     "stat_key": "TD",
     "logged_at": "2026-10-15T13:08:55.291094+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1.0,
+    "verified_at": "2026-12-13T23:29:59.997936+00:00"
   },
   {
     "id": "261bdb290dc4ff86",
