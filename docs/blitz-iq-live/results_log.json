@@ -1557,5 +1557,22 @@
     "status": "miss",
     "final_home_score": 36.0,
     "final_away_score": 10.0
+  },
+  "401873122_Game_Total_Over": {
+    "id": "401873122_Game_Total_Over",
+    "game_id": "401873122",
+    "home_id": "9",
+    "away_id": "2",
+    "home_team": "Green Bay Packers",
+    "away_team": "Buffalo Bills",
+    "label": "Game Total Over",
+    "prob": 70,
+    "logged_at": "2026-12-14T02:13:20.011557+00:00",
+    "logged_period": 2,
+    "logged_clock": "14:51",
+    "logged_home_score": 10.0,
+    "logged_away_score": 7.0,
+    "pregame_total": 42.1,
+    "status": "pending"
   }
 }

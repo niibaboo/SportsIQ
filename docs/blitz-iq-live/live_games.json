@@ -1,5 +1,38 @@
 {
-  "generated": "2026-12-13T10:44:08.943816+00:00",
-  "total_live": 0,
-  "games": []
+  "generated": "2026-12-14T02:13:20.008974+00:00",
+  "total_live": 1,
+  "games": [
+    {
+      "game_id": "401873122",
+      "home_id": "9",
+      "away_id": "2",
+      "home_team": "Green Bay Packers",
+      "away_team": "Buffalo Bills",
+      "home_score": 10.0,
+      "away_score": 7.0,
+      "period": 2,
+      "display_clock": "14:51",
+      "status": "14:51 - 2nd",
+      "elapsed_minute": 15.2,
+      "minutes_remaining": 44.9,
+      "next_score": {
+        "home": 57,
+        "away": 43
+      },
+      "game_total_pace": {
+        "prob": 70,
+        "status": "On Pace: Over"
+      },
+      "model_signal": {
+        "label": "Game Total Over",
+        "prob": 70,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 18.7,
+        "exp_away": 23.4,
+        "exp_total": 42.1
+      }
+    }
+  ]
 }
