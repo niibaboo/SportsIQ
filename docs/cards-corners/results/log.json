@@ -40784,9 +40784,10 @@
     "match_date": "2026-10-29T00:30:00.000Z",
     "date_key": "2026-10-29",
     "logged_at": "2026-10-21T08:49:26.946541+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-15T03:42:07.146053+00:00"
   },
   {
     "id": "95e5ef3671df2bae",
@@ -40812,9 +40813,10 @@
     "match_date": "2026-10-29T00:30:00.000Z",
     "date_key": "2026-10-29",
     "logged_at": "2026-10-21T08:49:26.946545+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:08.216041+00:00"
   },
   {
     "id": "c4d01797289b91ba",
@@ -40840,9 +40842,10 @@
     "match_date": "2026-10-31T14:30:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946551+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-15T03:42:09.260071+00:00"
   },
   {
     "id": "dced67d97ec5709c",
@@ -40868,9 +40871,10 @@
     "match_date": "2026-10-24T13:30:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946555+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 8,
+    "verified_at": "2026-12-15T03:42:10.293091+00:00"
   },
   {
     "id": "41a9f794aaf726d8",
@@ -40896,9 +40900,10 @@
     "match_date": "2026-10-24T14:00:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946560+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:11.894400+00:00"
   },
   {
     "id": "6698e114c88f5e4b",
@@ -40924,9 +40929,10 @@
     "match_date": "2026-10-24T14:00:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946564+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-15T03:42:12.923937+00:00"
   },
   {
     "id": "ba219da80aa0ef79",
@@ -40952,9 +40958,10 @@
     "match_date": "2026-10-24T16:00:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946568+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-15T03:42:13.983675+00:00"
   },
   {
     "id": "aff05d120061ad3c",
@@ -40980,9 +40987,10 @@
     "match_date": "2026-10-25T13:00:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946572+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-15T03:42:15.013932+00:00"
   },
   {
     "id": "db218128d42d9241",
@@ -41008,9 +41016,10 @@
     "match_date": "2026-10-31T12:30:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946576+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-15T03:42:16.091548+00:00"
   },
   {
     "id": "db6fc9302487a5e4",
@@ -41036,9 +41045,10 @@
     "match_date": "2026-10-31T15:00:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946579+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-15T03:42:17.153539+00:00"
   },
   {
     "id": "b9ec9bfbed6a5bbe",
@@ -41064,9 +41074,10 @@
     "match_date": "2026-10-31T20:00:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946583+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:18.186840+00:00"
   },
   {
     "id": "2cb0844af26aa71c",
@@ -41091,9 +41102,10 @@
     "match_date": "2026-10-29T00:30:00.000Z",
     "date_key": "2026-10-29",
     "logged_at": "2026-10-21T08:49:26.946587+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:19.256301+00:00"
   },
   {
     "id": "791e7a4573318d6f",
@@ -41118,9 +41130,10 @@
     "match_date": "2026-10-25T16:00:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946593+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-15T03:42:20.304938+00:00"
   },
   {
     "id": "a3fd2ebc3ccc99af",
@@ -41145,9 +41158,10 @@
     "match_date": "2026-10-25T17:00:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946597+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:21.346917+00:00"
   },
   {
     "id": "886bef1884e58138",
@@ -41172,9 +41186,10 @@
     "match_date": "2026-10-29T00:30:00.000Z",
     "date_key": "2026-10-29",
     "logged_at": "2026-10-21T08:49:26.946601+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-15T03:42:21.346935+00:00"
   },
   {
     "id": "f14c96aae2562ada",
@@ -41199,9 +41214,10 @@
     "match_date": "2026-10-29T02:30:00.000Z",
     "date_key": "2026-10-29",
     "logged_at": "2026-10-21T08:49:26.946604+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-15T03:42:22.377245+00:00"
   },
   {
     "id": "dc79ca2b24201d8d",
@@ -41226,9 +41242,10 @@
     "match_date": "2026-10-31T19:00:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946609+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-15T03:42:23.412161+00:00"
   },
   {
     "id": "eeb695c5130beed0",
@@ -41253,9 +41270,10 @@
     "match_date": "2026-10-31T21:00:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946614+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:24.452699+00:00"
   },
   {
     "id": "3229bc46a3c5cb0c",
@@ -41280,9 +41298,10 @@
     "match_date": "2026-10-31T21:00:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946618+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-15T03:42:25.452082+00:00"
   },
   {
     "id": "0ea22cfa056d8b25",
@@ -41306,9 +41325,10 @@
     "match_date": "2026-10-24T13:30:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946622+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-15T03:42:26.473397+00:00"
   },
   {
     "id": "6ac48f8aa862aefb",
@@ -41332,9 +41352,10 @@
     "match_date": "2026-10-24T17:00:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946626+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-15T03:42:27.490733+00:00"
   },
   {
     "id": "2207009eb667e6e7",
@@ -41358,9 +41379,10 @@
     "match_date": "2026-10-25T15:00:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946630+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-15T03:42:28.547788+00:00"
   },
   {
     "id": "a36ccd8a722059c0",
@@ -41384,9 +41406,10 @@
     "match_date": "2026-10-25T16:00:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946638+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-15T03:42:30.026085+00:00"
   },
   {
     "id": "9e6f4464b0f2cc45",
@@ -41410,9 +41433,10 @@
     "match_date": "2026-10-25T17:30:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946642+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:31.028900+00:00"
   },
   {
     "id": "205a78c4bdaa9f74",
@@ -41436,9 +41460,10 @@
     "match_date": "2026-10-28T23:30:00.000Z",
     "date_key": "2026-10-28",
     "logged_at": "2026-10-21T08:49:26.946645+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-15T03:42:32.080635+00:00"
   },
   {
     "id": "23fcf3c9ed151040",
@@ -41462,9 +41487,10 @@
     "match_date": "2026-10-31T15:00:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946649+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-15T03:42:33.137712+00:00"
   },
   {
     "id": "f032dd6c1c68d9f6",
@@ -41488,9 +41514,10 @@
     "match_date": "2026-10-31T15:00:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946653+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-15T03:42:34.201991+00:00"
   },
   {
     "id": "5daa164eb5239486",
@@ -41514,9 +41541,10 @@
     "match_date": "2026-10-23T19:00:00.000Z",
     "date_key": "2026-10-23",
     "logged_at": "2026-10-21T08:49:26.946657+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:35.255225+00:00"
   },
   {
     "id": "f3a16f02c9c9ba3b",
@@ -41540,9 +41568,10 @@
     "match_date": "2026-10-24T11:30:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946660+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-15T03:42:36.309297+00:00"
   },
   {
     "id": "861e8dfe1362e218",
@@ -41566,9 +41595,10 @@
     "match_date": "2026-10-24T14:00:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946664+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-15T03:42:37.359715+00:00"
   },
   {
     "id": "00dc54df94cd010e",
@@ -41592,9 +41622,10 @@
     "match_date": "2026-10-24T14:00:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946668+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-15T03:42:38.389392+00:00"
   },
   {
     "id": "5e6c3cde862e83f4",
@@ -41618,9 +41649,10 @@
     "match_date": "2026-10-24T19:00:00.000Z",
     "date_key": "2026-10-24",
     "logged_at": "2026-10-21T08:49:26.946672+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:39.414264+00:00"
   },
   {
     "id": "8606fbd5d90d8381",
@@ -41644,9 +41676,10 @@
     "match_date": "2026-10-25T13:30:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946679+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:40.473540+00:00"
   },
   {
     "id": "3abcfd2db05a7241",
@@ -41670,9 +41703,10 @@
     "match_date": "2026-10-25T15:00:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946683+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-15T03:42:40.473561+00:00"
   },
   {
     "id": "742fe8876e39373a",
@@ -41696,9 +41730,10 @@
     "match_date": "2026-10-25T15:30:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946687+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:41.485006+00:00"
   },
   {
     "id": "7ef4e90ec2c12cd7",
@@ -41722,9 +41757,10 @@
     "match_date": "2026-10-25T16:00:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946691+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-15T03:42:42.549441+00:00"
   },
   {
     "id": "49c8eb7c5ff8298b",
@@ -41748,9 +41784,10 @@
     "match_date": "2026-10-25T20:30:00.000Z",
     "date_key": "2026-10-25",
     "logged_at": "2026-10-21T08:49:26.946695+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:43.600399+00:00"
   },
   {
     "id": "1c7dae3288c0c297",
@@ -41774,9 +41811,10 @@
     "match_date": "2026-10-29T00:30:00.000Z",
     "date_key": "2026-10-29",
     "logged_at": "2026-10-21T08:49:26.946698+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:43.600440+00:00"
   },
   {
     "id": "0e7901e3eb3d4a98",
@@ -41800,9 +41838,10 @@
     "match_date": "2026-10-31T12:30:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946702+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:44.652127+00:00"
   },
   {
     "id": "322a253b333f99aa",
@@ -41826,9 +41865,10 @@
     "match_date": "2026-10-31T14:30:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946708+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-15T03:42:45.666789+00:00"
   },
   {
     "id": "8067ac43c0b2b11c",
@@ -41852,9 +41892,10 @@
     "match_date": "2026-10-31T17:00:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946712+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 8,
+    "verified_at": "2026-12-15T03:42:46.673554+00:00"
   },
   {
     "id": "85d159729b6c09e8",
@@ -41878,9 +41919,10 @@
     "match_date": "2026-10-31T17:30:00.000Z",
     "date_key": "2026-10-31",
     "logged_at": "2026-10-21T08:49:26.946716+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:48.134471+00:00"
   },
   {
     "id": "0cc2d1791f460261",
@@ -41896,9 +41938,10 @@
     "home_team": "Lyngby",
     "away_team": "Randers FC",
     "logged_at": "2026-10-21T08:49:26.947825+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:49.167039+00:00"
   },
   {
     "id": "542fa5e9c2ed5205",
@@ -41914,9 +41957,10 @@
     "home_team": "Lyngby",
     "away_team": "Randers FC",
     "logged_at": "2026-10-21T08:49:26.947832+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-15T03:42:49.167059+00:00"
   },
   {
     "id": "60cdbb1c769eb5b1",
@@ -41932,9 +41976,10 @@
     "home_team": "Lyngby",
     "away_team": "Randers FC",
     "logged_at": "2026-10-21T08:49:26.947836+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-15T03:42:49.167063+00:00"
   },
   {
     "id": "296a6694ca2318c2",
@@ -41950,9 +41995,10 @@
     "home_team": "Lyngby",
     "away_team": "Randers FC",
     "logged_at": "2026-10-21T08:49:26.947840+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:49.167066+00:00"
   },
   {
     "id": "fcef18af4c7322fc",
@@ -41968,9 +42014,10 @@
     "home_team": "Lyngby",
     "away_team": "Randers FC",
     "logged_at": "2026-10-21T08:49:26.947844+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 8,
+    "verified_at": "2026-12-15T03:42:49.167069+00:00"
   },
   {
     "id": "c0cb5608e5edf534",
@@ -41986,9 +42033,10 @@
     "home_team": "Lyngby",
     "away_team": "Randers FC",
     "logged_at": "2026-10-21T08:49:26.947848+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-15T03:42:49.167072+00:00"
   },
   {
     "id": "46f0fb5502a00e0f",
@@ -42004,9 +42052,10 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-21T08:49:26.947852+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:50.723184+00:00"
   },
   {
     "id": "3bc14109252d15d2",
@@ -42022,9 +42071,10 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-21T08:49:26.947856+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:50.723203+00:00"
   },
   {
     "id": "02f0eb24ae0a4b23",
@@ -42040,9 +42090,10 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-21T08:49:26.947860+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-15T03:42:50.723207+00:00"
   },
   {
     "id": "96fb513eb256519d",
@@ -42058,9 +42109,10 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-21T08:49:26.947863+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:50.723210+00:00"
   },
   {
     "id": "f53e1a7337c9402b",
@@ -42076,9 +42128,10 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-21T08:49:26.947869+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-15T03:42:50.723213+00:00"
   },
   {
     "id": "43ae36d159713779",
@@ -42094,9 +42147,10 @@
     "home_team": "Bod\u00f8/Glimt",
     "away_team": "Viking FK",
     "logged_at": "2026-10-21T08:49:26.947873+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:50.723215+00:00"
   },
   {
     "id": "8238d5e2d2545052",
@@ -42112,9 +42166,10 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-21T08:49:26.947877+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:51.729696+00:00"
   },
   {
     "id": "c5f7cc8f188d1a2e",
@@ -42130,9 +42185,10 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-21T08:49:26.947881+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 11,
+    "verified_at": "2026-12-15T03:42:51.729716+00:00"
   },
   {
     "id": "10fef13e9831f01e",
@@ -42148,9 +42204,10 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-21T08:49:26.947899+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-15T03:42:51.729719+00:00"
   },
   {
     "id": "67c42ad3b5c6a51c",
@@ -42166,9 +42223,10 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-21T08:49:26.947904+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-15T03:42:51.729722+00:00"
   },
   {
     "id": "3cd11d46a995cede",
@@ -42184,9 +42242,10 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-21T08:49:26.947908+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-15T03:42:51.729725+00:00"
   },
   {
     "id": "52fed06594eb800b",
@@ -42202,9 +42261,10 @@
     "home_team": "SV 07 Elversberg",
     "away_team": "1. FSV Mainz 05",
     "logged_at": "2026-10-21T08:49:26.947911+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-15T03:42:51.729728+00:00"
   },
   {
     "id": "ba944fec6e2f3ec3",
@@ -42220,9 +42280,10 @@
     "home_team": "Sheffield United",
     "away_team": "Wrexham",
     "logged_at": "2026-10-21T08:49:26.947918+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-15T03:42:52.783661+00:00"
   },
   {
     "id": "9d2b2961230a29be",
@@ -42238,9 +42299,10 @@
     "home_team": "Sheffield United",
     "away_team": "Wrexham",
     "logged_at": "2026-10-21T08:49:26.947921+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-15T03:42:52.783681+00:00"
   },
   {
     "id": "aa3253efed6aea6e",
@@ -42256,9 +42318,10 @@
     "home_team": "Sheffield United",
     "away_team": "Wrexham",
     "logged_at": "2026-10-21T08:49:26.947927+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-15T03:42:52.783685+00:00"
   },
   {
     "id": "80ffa1d32d49725a",
@@ -154674,6 +154737,1320 @@
     "home_team": "Sporting",
     "away_team": "Estoril Praia",
     "logged_at": "2026-12-12T00:48:50.334407+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "51915d93abc042ee",
+    "scanner": "corners_real_streak",
+    "subject": "Vancouver Whitecaps",
+    "team": "Vancouver Whitecaps",
+    "opponent": "New England Revolution",
+    "is_home": true,
+    "match": "Vancouver Whitecaps vs New England Revolution",
+    "match_id": "mt_896234555",
+    "market": "Real Streak vs New England Revolution",
+    "value": 5,
+    "detail": "is_home=True",
+    "streak_games": [
+      5,
+      7,
+      6,
+      6,
+      5
+    ],
+    "threshold": 5,
+    "league": "MLS",
+    "match_date": "2026-12-19T02:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672743+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "700de6768359eb7c",
+    "scanner": "corners_real_streak",
+    "subject": "FC Thun",
+    "team": "FC Thun",
+    "opponent": "FC Sion",
+    "is_home": true,
+    "match": "FC Thun vs FC Sion",
+    "match_id": "mt_514673959",
+    "market": "Real Streak vs FC Sion",
+    "value": 4,
+    "detail": "is_home=True",
+    "streak_games": [
+      5,
+      7,
+      6,
+      5
+    ],
+    "threshold": 5,
+    "league": "Swiss Super League",
+    "match_date": "2026-12-20T15:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672780+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "61f70ab20e54f74b",
+    "scanner": "corners_real_streak",
+    "subject": "1. FSV Mainz 05",
+    "team": "1. FSV Mainz 05",
+    "opponent": "1. FC K\u00f6ln",
+    "is_home": true,
+    "match": "1. FSV Mainz 05 vs 1. FC K\u00f6ln",
+    "match_id": "mt_733746359",
+    "market": "Real Streak vs 1. FC K\u00f6ln",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      6,
+      6,
+      6
+    ],
+    "threshold": 5,
+    "league": "Bundesliga",
+    "match_date": "2026-12-19T14:30:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672790+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "ab2db89744450976",
+    "scanner": "corners_real_streak",
+    "subject": "PSV Eindhoven",
+    "team": "PSV Eindhoven",
+    "opponent": "PEC Zwolle",
+    "is_home": true,
+    "match": "PSV Eindhoven vs PEC Zwolle",
+    "match_id": "mt_899633258",
+    "market": "Real Streak vs PEC Zwolle",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      6,
+      5,
+      7
+    ],
+    "threshold": 5,
+    "league": "Eredivisie",
+    "match_date": "2026-12-20T19:00:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672794+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "aaf5a4e2a0d34f3a",
+    "scanner": "corners_real_streak",
+    "subject": "Santa Clara",
+    "team": "Santa Clara",
+    "opponent": "Vit\u00f3ria SC",
+    "is_home": true,
+    "match": "Santa Clara vs Vit\u00f3ria SC",
+    "match_id": "mt_511541289",
+    "market": "Real Streak vs Vit\u00f3ria SC",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      6,
+      5,
+      10
+    ],
+    "threshold": 5,
+    "league": "Liga Portugal Betclic",
+    "match_date": "2026-12-20T20:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672798+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "05827b0fcf898f0a",
+    "scanner": "corners_real_streak",
+    "subject": "Chelsea",
+    "team": "Chelsea",
+    "opponent": "Aston Villa",
+    "is_home": true,
+    "match": "Chelsea vs Aston Villa",
+    "match_id": "mt_644018020",
+    "market": "Real Streak vs Aston Villa",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      12,
+      7,
+      5
+    ],
+    "threshold": 5,
+    "league": "Premier League",
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "logged_at": "2026-12-15T03:42:04.672801+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e846b35fa34c28de",
+    "scanner": "corners_real_streak",
+    "subject": "Preston North End",
+    "team": "Preston North End",
+    "opponent": "Swansea City",
+    "is_home": false,
+    "match": "Swansea City vs Preston North End",
+    "match_id": "mt_733654626",
+    "market": "Real Streak vs Swansea City",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      5,
+      8,
+      10
+    ],
+    "threshold": 5,
+    "league": "Championship",
+    "match_date": "2026-12-19T12:30:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672804+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "b2fec87d04ed7c11",
+    "scanner": "corners_real_streak",
+    "subject": "Young Boys",
+    "team": "Young Boys",
+    "opponent": "Servette FC",
+    "is_home": false,
+    "match": "Servette FC vs Young Boys",
+    "match_id": "mt_023789500",
+    "market": "Real Streak vs Servette FC",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      6,
+      9,
+      5
+    ],
+    "threshold": 5,
+    "league": "Swiss Super League",
+    "match_date": "2026-12-20T15:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672807+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "843aa2176c87cba4",
+    "scanner": "corners_real_streak",
+    "subject": "Elche",
+    "team": "Elche",
+    "opponent": "Deportivo Alav\u00e9s",
+    "is_home": false,
+    "match": "Deportivo Alav\u00e9s vs Elche",
+    "match_id": "mt_377340763",
+    "market": "Real Streak vs Deportivo Alav\u00e9s",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      5,
+      11,
+      6
+    ],
+    "threshold": 5,
+    "league": "LaLiga",
+    "match_date": "2026-12-20T17:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672811+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "b3cdfcad692c1fbb",
+    "scanner": "corners_real_streak",
+    "subject": "Vit\u00f3ria SC",
+    "team": "Vit\u00f3ria SC",
+    "opponent": "Santa Clara",
+    "is_home": false,
+    "match": "Santa Clara vs Vit\u00f3ria SC",
+    "match_id": "mt_511541289",
+    "market": "Real Streak vs Santa Clara",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      8,
+      7,
+      5
+    ],
+    "threshold": 5,
+    "league": "Liga Portugal Betclic",
+    "match_date": "2026-12-20T20:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672818+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "67e9bc9aacaf8243",
+    "scanner": "corners_real_streak",
+    "subject": "Estoril Praia",
+    "team": "Estoril Praia",
+    "opponent": "Sporting",
+    "is_home": false,
+    "match": "Sporting vs Estoril Praia",
+    "match_id": "mt_022032410",
+    "market": "Real Streak vs Sporting",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      6,
+      5,
+      7
+    ],
+    "threshold": 5,
+    "league": "Liga Portugal Betclic",
+    "match_date": "2026-12-22T20:45:00.000Z",
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-15T03:42:04.672823+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "f11c7882dfcfcc21",
+    "scanner": "cards_real_streak",
+    "subject": "Acad\u00e9mico Viseu FC",
+    "team": "Acad\u00e9mico Viseu FC",
+    "opponent": "Sporting Braga",
+    "is_home": false,
+    "match": "Sporting Braga vs Acad\u00e9mico Viseu FC",
+    "match_id": "mt_733753943",
+    "market": "Real Streak vs Sporting Braga",
+    "value": 4,
+    "detail": "is_home=False",
+    "streak_games": [
+      4,
+      2,
+      3,
+      3
+    ],
+    "threshold": 2,
+    "league": "Liga Portugal Betclic",
+    "match_date": "2026-12-22T18:45:00.000Z",
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-15T03:42:04.672853+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "80df6853220bd0aa",
+    "scanner": "cards_real_streak",
+    "subject": "FC Augsburg",
+    "team": "FC Augsburg",
+    "opponent": "SC Paderborn 07",
+    "is_home": true,
+    "match": "FC Augsburg vs SC Paderborn 07",
+    "match_id": "mt_899837909",
+    "market": "Real Streak vs SC Paderborn 07",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      2,
+      2,
+      2
+    ],
+    "threshold": 2,
+    "league": "Bundesliga",
+    "match_date": "2026-12-19T14:30:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672856+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "a19ac20b6e2e6c58",
+    "scanner": "cards_real_streak",
+    "subject": "Servette FC",
+    "team": "Servette FC",
+    "opponent": "Young Boys",
+    "is_home": true,
+    "match": "Servette FC vs Young Boys",
+    "match_id": "mt_023789500",
+    "market": "Real Streak vs Young Boys",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      4,
+      2,
+      6
+    ],
+    "threshold": 2,
+    "league": "Swiss Super League",
+    "match_date": "2026-12-20T15:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672860+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "fe8de4a1e2b38c4c",
+    "scanner": "cards_real_streak",
+    "subject": "FC Thun",
+    "team": "FC Thun",
+    "opponent": "FC Sion",
+    "is_home": true,
+    "match": "FC Thun vs FC Sion",
+    "match_id": "mt_514673959",
+    "market": "Real Streak vs FC Sion",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      3,
+      3,
+      3
+    ],
+    "threshold": 2,
+    "league": "Swiss Super League",
+    "match_date": "2026-12-20T15:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672863+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "ddb0ce1d9eddd834",
+    "scanner": "cards_real_streak",
+    "subject": "FC Schalke 04",
+    "team": "FC Schalke 04",
+    "opponent": "Borussia M'gladbach",
+    "is_home": true,
+    "match": "FC Schalke 04 vs Borussia M'gladbach",
+    "match_id": "mt_200251078",
+    "market": "Real Streak vs Borussia M'gladbach",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      2,
+      3,
+      2
+    ],
+    "threshold": 2,
+    "league": "Bundesliga",
+    "match_date": "2026-12-20T18:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672866+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "46c71974473561e1",
+    "scanner": "cards_real_streak",
+    "subject": "Portsmouth",
+    "team": "Portsmouth",
+    "opponent": "Middlesbrough",
+    "is_home": false,
+    "match": "Middlesbrough vs Portsmouth",
+    "match_id": "mt_466280290",
+    "market": "Real Streak vs Middlesbrough",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      5,
+      3,
+      2
+    ],
+    "threshold": 2,
+    "league": "Championship",
+    "match_date": "2026-12-19T15:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672869+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "17f9453e204d6527",
+    "scanner": "cards_real_streak",
+    "subject": "Casa Pia",
+    "team": "Casa Pia",
+    "opponent": "FC Arouca",
+    "is_home": false,
+    "match": "FC Arouca vs Casa Pia",
+    "match_id": "mt_899809533",
+    "market": "Real Streak vs FC Arouca",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      3,
+      2,
+      2
+    ],
+    "threshold": 2,
+    "league": "Liga Portugal Betclic",
+    "match_date": "2026-12-19T20:30:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672872+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "a7f4e6e08484f4c3",
+    "scanner": "cards_real_streak",
+    "subject": "Crystal Palace",
+    "team": "Crystal Palace",
+    "opponent": "Sunderland",
+    "is_home": false,
+    "match": "Sunderland vs Crystal Palace",
+    "match_id": "mt_200193100",
+    "market": "Real Streak vs Sunderland",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      4,
+      5,
+      2
+    ],
+    "threshold": 2,
+    "league": "Premier League",
+    "match_date": "2026-12-20T14:00:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672876+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "43c76e8f17748c8b",
+    "scanner": "cards_real_streak",
+    "subject": "Moreirense",
+    "team": "Moreirense",
+    "opponent": "CD Nacional",
+    "is_home": false,
+    "match": "CD Nacional vs Moreirense",
+    "match_id": "mt_200270657",
+    "market": "Real Streak vs CD Nacional",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      3,
+      3,
+      5
+    ],
+    "threshold": 2,
+    "league": "Liga Portugal Betclic",
+    "match_date": "2026-12-20T15:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672880+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "2df88c37d1ec44d7",
+    "scanner": "sot_real_streak",
+    "subject": "Vancouver Whitecaps",
+    "team": "Vancouver Whitecaps",
+    "opponent": "New England Revolution",
+    "is_home": true,
+    "match": "Vancouver Whitecaps vs New England Revolution",
+    "match_id": "mt_896234555",
+    "market": "Real Streak vs New England Revolution",
+    "value": 7,
+    "detail": "is_home=True",
+    "streak_games": [
+      10,
+      8,
+      8,
+      6,
+      5,
+      7,
+      5
+    ],
+    "threshold": 4,
+    "league": "MLS",
+    "match_date": "2026-12-19T02:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672884+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "84daae0aa89f80b5",
+    "scanner": "sot_real_streak",
+    "subject": "SV 07 Elversberg",
+    "team": "SV 07 Elversberg",
+    "opponent": "Hamburger SV",
+    "is_home": true,
+    "match": "SV 07 Elversberg vs Hamburger SV",
+    "match_id": "mt_155198566",
+    "market": "Real Streak vs Hamburger SV",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      6,
+      11,
+      9
+    ],
+    "threshold": 4,
+    "league": "Bundesliga",
+    "match_date": "2026-12-19T14:30:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672909+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "2900714b572552ee",
+    "scanner": "sot_real_streak",
+    "subject": "Derby County",
+    "team": "Derby County",
+    "opponent": "Lincoln City",
+    "is_home": true,
+    "match": "Derby County vs Lincoln City",
+    "match_id": "mt_511948966",
+    "market": "Real Streak vs Lincoln City",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      4,
+      7,
+      4
+    ],
+    "threshold": 4,
+    "league": "Championship",
+    "match_date": "2026-12-19T15:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672912+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "153f93cad30a5a53",
+    "scanner": "sot_real_streak",
+    "subject": "Excelsior",
+    "team": "Excelsior",
+    "opponent": "AZ Alkmaar",
+    "is_home": true,
+    "match": "Excelsior vs AZ Alkmaar",
+    "match_id": "mt_466100978",
+    "market": "Real Streak vs AZ Alkmaar",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      5,
+      4,
+      12
+    ],
+    "threshold": 4,
+    "league": "Eredivisie",
+    "match_date": "2026-12-19T15:30:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672916+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "cdeb7275ac603d1e",
+    "scanner": "sot_real_streak",
+    "subject": "Grasshopper Club Z\u00fcrich",
+    "team": "Grasshopper Club Z\u00fcrich",
+    "opponent": "FC Luzern",
+    "is_home": true,
+    "match": "Grasshopper Club Z\u00fcrich vs FC Luzern",
+    "match_id": "mt_733764466",
+    "market": "Real Streak vs FC Luzern",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      5,
+      4,
+      7
+    ],
+    "threshold": 4,
+    "league": "Swiss Super League",
+    "match_date": "2026-12-19T17:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672919+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "6705c0879cf969fb",
+    "scanner": "sot_real_streak",
+    "subject": "SC Cambuur",
+    "team": "SC Cambuur",
+    "opponent": "FC Groningen",
+    "is_home": true,
+    "match": "SC Cambuur vs FC Groningen",
+    "match_id": "mt_733044151",
+    "market": "Real Streak vs FC Groningen",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      8,
+      4,
+      7
+    ],
+    "threshold": 4,
+    "league": "Eredivisie",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672922+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "fdf264c6b4d08f12",
+    "scanner": "sot_real_streak",
+    "subject": "Feyenoord",
+    "team": "Feyenoord",
+    "opponent": "FC Twente",
+    "is_home": true,
+    "match": "Feyenoord vs FC Twente",
+    "match_id": "mt_644522835",
+    "market": "Real Streak vs FC Twente",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      4,
+      5,
+      12
+    ],
+    "threshold": 4,
+    "league": "Eredivisie",
+    "match_date": "2026-12-20T13:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672925+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "3f252ae7fd518373",
+    "scanner": "sot_real_streak",
+    "subject": "Sporting Braga",
+    "team": "Sporting Braga",
+    "opponent": "Acad\u00e9mico Viseu FC",
+    "is_home": true,
+    "match": "Sporting Braga vs Acad\u00e9mico Viseu FC",
+    "match_id": "mt_733753943",
+    "market": "Real Streak vs Acad\u00e9mico Viseu FC",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      4,
+      6,
+      5
+    ],
+    "threshold": 4,
+    "league": "Liga Portugal Betclic",
+    "match_date": "2026-12-22T18:45:00.000Z",
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-15T03:42:04.672928+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "89d3097464d8ae54",
+    "scanner": "sot_real_streak",
+    "subject": "SC Paderborn 07",
+    "team": "SC Paderborn 07",
+    "opponent": "FC Augsburg",
+    "is_home": false,
+    "match": "FC Augsburg vs SC Paderborn 07",
+    "match_id": "mt_899837909",
+    "market": "Real Streak vs FC Augsburg",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      11,
+      6,
+      4
+    ],
+    "threshold": 4,
+    "league": "Bundesliga",
+    "match_date": "2026-12-19T14:30:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672931+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e62a87bd69c51041",
+    "scanner": "sot_real_streak",
+    "subject": "Fulham",
+    "team": "Fulham",
+    "opponent": "Leeds United",
+    "is_home": false,
+    "match": "Leeds United vs Fulham",
+    "match_id": "mt_377405463",
+    "market": "Real Streak vs Leeds United",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      4,
+      6,
+      7
+    ],
+    "threshold": 4,
+    "league": "Premier League",
+    "match_date": "2026-12-19T15:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672936+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "9dae64170b1555bd",
+    "scanner": "sot_real_streak",
+    "subject": "Queens Park Rangers",
+    "team": "Queens Park Rangers",
+    "opponent": "Wrexham",
+    "is_home": false,
+    "match": "Wrexham vs Queens Park Rangers",
+    "match_id": "mt_733654647",
+    "market": "Real Streak vs Wrexham",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      4,
+      4,
+      4
+    ],
+    "threshold": 4,
+    "league": "Championship",
+    "match_date": "2026-12-19T15:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672939+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "2932f3d61a0acc39",
+    "scanner": "sot_real_streak",
+    "subject": "Borussia M'gladbach",
+    "team": "Borussia M'gladbach",
+    "opponent": "FC Schalke 04",
+    "is_home": false,
+    "match": "FC Schalke 04 vs Borussia M'gladbach",
+    "match_id": "mt_200251078",
+    "market": "Real Streak vs FC Schalke 04",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      6,
+      5,
+      4
+    ],
+    "threshold": 4,
+    "league": "Bundesliga",
+    "match_date": "2026-12-20T18:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672944+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e7f09fe3c08643ea",
+    "scanner": "sot_real_streak",
+    "subject": "Real Betis",
+    "team": "Real Betis",
+    "opponent": "Athletic Club",
+    "is_home": false,
+    "match": "Athletic Club vs Real Betis",
+    "match_id": "mt_155183559",
+    "market": "Real Streak vs Athletic Club",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      5,
+      9,
+      6
+    ],
+    "threshold": 4,
+    "league": "LaLiga",
+    "match_date": "2026-12-21T20:00:00.000Z",
+    "date_key": "2026-12-21",
+    "logged_at": "2026-12-15T03:42:04.672947+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "4a3414a78382e633",
+    "scanner": "corners_under_streak",
+    "subject": "New England Revolution",
+    "team": "New England Revolution",
+    "opponent": "Vancouver Whitecaps",
+    "is_home": false,
+    "match": "Vancouver Whitecaps vs New England Revolution",
+    "match_id": "mt_896234555",
+    "market": "Under Streak vs Vancouver Whitecaps",
+    "value": 4,
+    "detail": "is_home=False",
+    "streak_games": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "threshold": 4,
+    "league": "MLS",
+    "match_date": "2026-12-19T02:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672963+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e35c8e0a014e1c6b",
+    "scanner": "corners_under_streak",
+    "subject": "SC Telstar",
+    "team": "SC Telstar",
+    "opponent": "Willem II Tilburg",
+    "is_home": true,
+    "match": "SC Telstar vs Willem II Tilburg",
+    "match_id": "mt_155799463",
+    "market": "Under Streak vs Willem II Tilburg",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      4,
+      3,
+      2
+    ],
+    "threshold": 4,
+    "league": "Eredivisie",
+    "match_date": "2026-12-18T19:00:00.000Z",
+    "date_key": "2026-12-18",
+    "logged_at": "2026-12-15T03:42:04.672966+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "70f0ece431e00d60",
+    "scanner": "corners_under_streak",
+    "subject": "Norwich City",
+    "team": "Norwich City",
+    "opponent": "Wolverhampton",
+    "is_home": true,
+    "match": "Norwich City vs Wolverhampton",
+    "match_id": "mt_511948977",
+    "market": "Under Streak vs Wolverhampton",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      3,
+      1,
+      2
+    ],
+    "threshold": 4,
+    "league": "Championship",
+    "match_date": "2026-12-19T15:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672969+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "077825907a521acd",
+    "scanner": "corners_under_streak",
+    "subject": "Middlesbrough",
+    "team": "Middlesbrough",
+    "opponent": "Portsmouth",
+    "is_home": true,
+    "match": "Middlesbrough vs Portsmouth",
+    "match_id": "mt_466280290",
+    "market": "Under Streak vs Portsmouth",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      4,
+      2,
+      4
+    ],
+    "threshold": 4,
+    "league": "Championship",
+    "match_date": "2026-12-19T15:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672972+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "a1cfabbd31c591fb",
+    "scanner": "corners_under_streak",
+    "subject": "FC Alverca",
+    "team": "FC Alverca",
+    "opponent": "Gil Vicente",
+    "is_home": true,
+    "match": "FC Alverca vs Gil Vicente",
+    "match_id": "mt_644694328",
+    "market": "Under Streak vs Gil Vicente",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      3,
+      0,
+      3
+    ],
+    "threshold": 4,
+    "league": "Liga Portugal Betclic",
+    "match_date": "2026-12-19T18:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.672975+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "0e7f9abaa5b37791",
+    "scanner": "corners_under_streak",
+    "subject": "Crystal Palace",
+    "team": "Crystal Palace",
+    "opponent": "Sunderland",
+    "is_home": false,
+    "match": "Sunderland vs Crystal Palace",
+    "match_id": "mt_200193100",
+    "market": "Under Streak vs Sunderland",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      1,
+      0,
+      0
+    ],
+    "threshold": 4,
+    "league": "Premier League",
+    "match_date": "2026-12-20T14:00:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672978+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "661f2b94b80d0130",
+    "scanner": "corners_under_streak",
+    "subject": "Borussia M'gladbach",
+    "team": "Borussia M'gladbach",
+    "opponent": "FC Schalke 04",
+    "is_home": false,
+    "match": "FC Schalke 04 vs Borussia M'gladbach",
+    "match_id": "mt_200251078",
+    "market": "Under Streak vs FC Schalke 04",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      4,
+      2,
+      2
+    ],
+    "threshold": 4,
+    "league": "Bundesliga",
+    "match_date": "2026-12-20T18:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.672983+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "7f3612ad67e250d8",
+    "scanner": "cards_under_streak",
+    "subject": "West Bromwich Albion",
+    "team": "West Bromwich Albion",
+    "opponent": "Sheffield United",
+    "is_home": true,
+    "match": "West Bromwich Albion vs Sheffield United",
+    "match_id": "mt_644092029",
+    "market": "Under Streak vs Sheffield United",
+    "value": 4,
+    "detail": "is_home=True",
+    "streak_games": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "threshold": 1,
+    "league": "Championship",
+    "match_date": "2026-12-18T20:00:00.000Z",
+    "date_key": "2026-12-18",
+    "logged_at": "2026-12-15T03:42:04.672989+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "18412828b23f29a9",
+    "scanner": "sot_under_streak",
+    "subject": "SC Telstar",
+    "team": "SC Telstar",
+    "opponent": "Willem II Tilburg",
+    "is_home": true,
+    "match": "SC Telstar vs Willem II Tilburg",
+    "match_id": "mt_155799463",
+    "market": "Under Streak vs Willem II Tilburg",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      2,
+      3,
+      2
+    ],
+    "threshold": 3,
+    "league": "Eredivisie",
+    "match_date": "2026-12-18T19:00:00.000Z",
+    "date_key": "2026-12-18",
+    "logged_at": "2026-12-15T03:42:04.672998+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "6b35b92cbc9628b5",
+    "scanner": "sot_under_streak",
+    "subject": "Leeds United",
+    "team": "Leeds United",
+    "opponent": "Fulham",
+    "is_home": true,
+    "match": "Leeds United vs Fulham",
+    "match_id": "mt_377405463",
+    "market": "Under Streak vs Fulham",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      1,
+      3,
+      1
+    ],
+    "threshold": 3,
+    "league": "Premier League",
+    "match_date": "2026-12-19T15:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.673001+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "760363c8fa57d6a3",
+    "scanner": "sot_under_streak",
+    "subject": "FC Schalke 04",
+    "team": "FC Schalke 04",
+    "opponent": "Borussia M'gladbach",
+    "is_home": true,
+    "match": "FC Schalke 04 vs Borussia M'gladbach",
+    "match_id": "mt_200251078",
+    "market": "Under Streak vs Borussia M'gladbach",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      3,
+      3,
+      3
+    ],
+    "threshold": 3,
+    "league": "Bundesliga",
+    "match_date": "2026-12-20T18:30:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.673004+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "629bc3159674cd71",
+    "scanner": "sot_under_streak",
+    "subject": "Portsmouth",
+    "team": "Portsmouth",
+    "opponent": "Middlesbrough",
+    "is_home": false,
+    "match": "Middlesbrough vs Portsmouth",
+    "match_id": "mt_466280290",
+    "market": "Under Streak vs Middlesbrough",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      2,
+      3,
+      2
+    ],
+    "threshold": 3,
+    "league": "Championship",
+    "match_date": "2026-12-19T15:00:00.000Z",
+    "date_key": "2026-12-19",
+    "logged_at": "2026-12-15T03:42:04.673007+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "54b208222f56226a",
+    "scanner": "sot_under_streak",
+    "subject": "Ipswich Town",
+    "team": "Ipswich Town",
+    "opponent": "Brighton & Hove Albion",
+    "is_home": false,
+    "match": "Brighton & Hove Albion vs Ipswich Town",
+    "match_id": "mt_022587513",
+    "market": "Under Streak vs Brighton & Hove Albion",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      2,
+      1,
+      2
+    ],
+    "threshold": 3,
+    "league": "Premier League",
+    "match_date": "2026-12-20T14:00:00.000Z",
+    "date_key": "2026-12-20",
+    "logged_at": "2026-12-15T03:42:04.673010+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "64dbdd113eca6f14",
+    "category": "Team Corners",
+    "match_id": "mt_896234555",
+    "team": "Vancouver Whitecaps",
+    "is_home": true,
+    "line": 3.5,
+    "projected": 5.49,
+    "league": "MLS",
+    "match_date": "2026-12-19T02:00:00.000Z",
+    "date_key": "2026-12-19",
+    "home_team": "Vancouver Whitecaps",
+    "away_team": "New England Revolution",
+    "logged_at": "2026-12-15T03:42:04.673049+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "1e60d0ee56191c2f",
+    "category": "Team Corners",
+    "match_id": "mt_896234555",
+    "team": "New England Revolution",
+    "is_home": false,
+    "line": 2.5,
+    "projected": 3.91,
+    "league": "MLS",
+    "match_date": "2026-12-19T02:00:00.000Z",
+    "date_key": "2026-12-19",
+    "home_team": "Vancouver Whitecaps",
+    "away_team": "New England Revolution",
+    "logged_at": "2026-12-15T03:42:04.673053+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "d530ce79e357a47d",
+    "category": "Team Cards",
+    "match_id": "mt_896234555",
+    "team": "Vancouver Whitecaps",
+    "is_home": true,
+    "line": 1.5,
+    "projected": 2.14,
+    "league": "MLS",
+    "match_date": "2026-12-19T02:00:00.000Z",
+    "date_key": "2026-12-19",
+    "home_team": "Vancouver Whitecaps",
+    "away_team": "New England Revolution",
+    "logged_at": "2026-12-15T03:42:04.673057+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "78be1c6d97648ed6",
+    "category": "Team Cards",
+    "match_id": "mt_896234555",
+    "team": "New England Revolution",
+    "is_home": false,
+    "line": 1.0,
+    "projected": 1.84,
+    "league": "MLS",
+    "match_date": "2026-12-19T02:00:00.000Z",
+    "date_key": "2026-12-19",
+    "home_team": "Vancouver Whitecaps",
+    "away_team": "New England Revolution",
+    "logged_at": "2026-12-15T03:42:04.673061+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "a69d3719c3f16910",
+    "category": "Team Shots on Target",
+    "match_id": "mt_896234555",
+    "team": "Vancouver Whitecaps",
+    "is_home": true,
+    "line": 4.5,
+    "projected": 6.65,
+    "league": "MLS",
+    "match_date": "2026-12-19T02:00:00.000Z",
+    "date_key": "2026-12-19",
+    "home_team": "Vancouver Whitecaps",
+    "away_team": "New England Revolution",
+    "logged_at": "2026-12-15T03:42:04.673064+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "972c03e9bafc66b9",
+    "category": "Team Shots on Target",
+    "match_id": "mt_896234555",
+    "team": "New England Revolution",
+    "is_home": false,
+    "line": 2.0,
+    "projected": 3.44,
+    "league": "MLS",
+    "match_date": "2026-12-19T02:00:00.000Z",
+    "date_key": "2026-12-19",
+    "home_team": "Vancouver Whitecaps",
+    "away_team": "New England Revolution",
+    "logged_at": "2026-12-15T03:42:04.673067+00:00",
     "status": "pending",
     "result": null,
     "actual": null
