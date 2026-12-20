@@ -1,5 +1,38 @@
 {
-  "generated": "2026-12-18T00:00:32.107159+00:00",
-  "total_live": 0,
-  "games": []
+  "generated": "2026-12-20T02:46:55.846656+00:00",
+  "total_live": 1,
+  "games": [
+    {
+      "game_id": "401873126",
+      "home_id": "2",
+      "away_id": "3",
+      "home_team": "Buffalo Bills",
+      "away_team": "Chicago Bears",
+      "home_score": 9.0,
+      "away_score": 14.0,
+      "period": 2,
+      "display_clock": "0:04",
+      "status": "0:04 - 2nd",
+      "elapsed_minute": 29.9,
+      "minutes_remaining": 30.1,
+      "next_score": {
+        "home": 39,
+        "away": 61
+      },
+      "game_total_pace": {
+        "prob": 42,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Away Next Score",
+        "prob": 61,
+        "qualifies": false
+      },
+      "pregame_projection": {
+        "exp_home": 24.0,
+        "exp_away": 25.9,
+        "exp_total": 49.9
+      }
+    }
+  ]
 }
