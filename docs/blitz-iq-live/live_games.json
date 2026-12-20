@@ -1,5 +1,262 @@
 {
-  "generated": "2026-12-20T14:53:26.730266+00:00",
-  "total_live": 0,
-  "games": []
+  "generated": "2026-12-20T18:58:47.345331+00:00",
+  "total_live": 8,
+  "games": [
+    {
+      "game_id": "401873133",
+      "home_id": "9",
+      "away_id": "15",
+      "home_team": "Green Bay Packers",
+      "away_team": "Miami Dolphins",
+      "home_score": 7.0,
+      "away_score": 7.0,
+      "period": 2,
+      "display_clock": "9:18",
+      "status": "9:18 - 2nd",
+      "elapsed_minute": 20.7,
+      "minutes_remaining": 39.3,
+      "next_score": {
+        "home": 50,
+        "away": 50
+      },
+      "game_total_pace": {
+        "prob": 37,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Game Total Under",
+        "prob": 63,
+        "qualifies": false
+      },
+      "pregame_projection": {
+        "exp_home": 30.6,
+        "exp_away": 21.2,
+        "exp_total": 51.9
+      }
+    },
+    {
+      "game_id": "401873131",
+      "home_id": "10",
+      "away_id": "11",
+      "home_team": "Tennessee Titans",
+      "away_team": "Indianapolis Colts",
+      "home_score": 17.0,
+      "away_score": 0.0,
+      "period": 2,
+      "display_clock": "14:27",
+      "status": "14:27 - 2nd",
+      "elapsed_minute": 15.6,
+      "minutes_remaining": 44.5,
+      "next_score": {
+        "home": 75,
+        "away": 25
+      },
+      "game_total_pace": {
+        "prob": 63,
+        "status": "On Pace: Over"
+      },
+      "model_signal": {
+        "label": "Home Next Score",
+        "prob": 75,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 21.2,
+        "exp_away": 28.2,
+        "exp_total": 49.5
+      }
+    },
+    {
+      "game_id": "401873130",
+      "home_id": "19",
+      "away_id": "5",
+      "home_team": "New York Giants",
+      "away_team": "Cleveland Browns",
+      "home_score": 0.0,
+      "away_score": 10.0,
+      "period": 2,
+      "display_clock": "8:33",
+      "status": "8:33 - 2nd",
+      "elapsed_minute": 21.4,
+      "minutes_remaining": 38.5,
+      "next_score": {
+        "home": 23,
+        "away": 77
+      },
+      "game_total_pace": {
+        "prob": 30,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Away Next Score",
+        "prob": 77,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 16.9,
+        "exp_away": 27.9,
+        "exp_total": 44.8
+      }
+    },
+    {
+      "game_id": "401873128",
+      "home_id": "23",
+      "away_id": "33",
+      "home_team": "Pittsburgh Steelers",
+      "away_team": "Baltimore Ravens",
+      "home_score": 0.0,
+      "away_score": 0.0,
+      "period": 2,
+      "display_clock": "11:50",
+      "status": "11:50 - 2nd",
+      "elapsed_minute": 18.2,
+      "minutes_remaining": 41.8,
+      "next_score": {
+        "home": 50,
+        "away": 50
+      },
+      "game_total_pace": {
+        "prob": 14,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Game Total Under",
+        "prob": 86,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 21.3,
+        "exp_away": 21.5,
+        "exp_total": 42.8
+      }
+    },
+    {
+      "game_id": "401873134",
+      "home_id": "27",
+      "away_id": "18",
+      "home_team": "Tampa Bay Buccaneers",
+      "away_team": "New Orleans Saints",
+      "home_score": 7.0,
+      "away_score": 3.0,
+      "period": 2,
+      "display_clock": "7:17",
+      "status": "7:17 - 2nd",
+      "elapsed_minute": 22.7,
+      "minutes_remaining": 37.3,
+      "next_score": {
+        "home": 61,
+        "away": 39
+      },
+      "game_total_pace": {
+        "prob": 17,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Game Total Under",
+        "prob": 83,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 30.0,
+        "exp_away": 24.1,
+        "exp_total": 54.1
+      }
+    },
+    {
+      "game_id": "401873127",
+      "home_id": "28",
+      "away_id": "1",
+      "home_team": "Washington Commanders",
+      "away_team": "Atlanta Falcons",
+      "home_score": 7.0,
+      "away_score": 0.0,
+      "period": 2,
+      "display_clock": "5:07",
+      "status": "5:07 - 2nd",
+      "elapsed_minute": 24.9,
+      "minutes_remaining": 35.1,
+      "next_score": {
+        "home": 68,
+        "away": 32
+      },
+      "game_total_pace": {
+        "prob": 18,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Game Total Under",
+        "prob": 82,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 24.9,
+        "exp_away": 15.7,
+        "exp_total": 40.7
+      }
+    },
+    {
+      "game_id": "401873129",
+      "home_id": "29",
+      "away_id": "4",
+      "home_team": "Carolina Panthers",
+      "away_team": "Cincinnati Bengals",
+      "home_score": 17.0,
+      "away_score": 10.0,
+      "period": 2,
+      "display_clock": "11:03",
+      "status": "11:03 - 2nd",
+      "elapsed_minute": 18.9,
+      "minutes_remaining": 41.0,
+      "next_score": {
+        "home": 63,
+        "away": 37
+      },
+      "game_total_pace": {
+        "prob": 81,
+        "status": "On Pace: Over"
+      },
+      "model_signal": {
+        "label": "Game Total Over",
+        "prob": 81,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 27.1,
+        "exp_away": 25.6,
+        "exp_total": 52.8
+      }
+    },
+    {
+      "game_id": "401873132",
+      "home_id": "34",
+      "away_id": "30",
+      "home_team": "Houston Texans",
+      "away_team": "Jacksonville Jaguars",
+      "home_score": 0.0,
+      "away_score": 3.0,
+      "period": 2,
+      "display_clock": "11:59",
+      "status": "11:59 - 2nd",
+      "elapsed_minute": 18.0,
+      "minutes_remaining": 42.0,
+      "next_score": {
+        "home": 47,
+        "away": 53
+      },
+      "game_total_pace": {
+        "prob": 23,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Game Total Under",
+        "prob": 77,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 18.3,
+        "exp_away": 20.3,
+        "exp_total": 38.5
+      }
+    }
+  ]
 }
