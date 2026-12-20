@@ -305,9 +305,9 @@
         "athlete_id": "4239996"
       }
     ],
-    "exp_home": 30.2,
-    "exp_away": 24.3,
-    "exp_total": 54.5,
+    "exp_home": 30.0,
+    "exp_away": 24.1,
+    "exp_total": 54.1,
     "total_std": 14.1
   },
   {
@@ -616,9 +616,9 @@
         "athlete_id": "4362238"
       }
     ],
-    "exp_home": 27.3,
-    "exp_away": 25.8,
-    "exp_total": 53.1,
+    "exp_home": 27.1,
+    "exp_away": 25.6,
+    "exp_total": 52.8,
     "total_std": 14.1
   },
   {
@@ -836,21 +836,21 @@
         "athlete_id": "4869645"
       },
       {
-        "name": "Kyle McCord",
+        "name": "Malik Willis",
         "position": "QB",
         "label": "Passing Yards",
         "dist": "normal",
         "std": 55,
-        "projected": 206.7,
+        "projected": 203.1,
         "n_games": 5,
         "recent_values": [
-          315.0,
-          162.0,
-          218.0,
-          102.0,
-          209.0
+          137.0,
+          85.0,
+          210.0,
+          197.0,
+          220.0
         ],
-        "athlete_id": "4433971"
+        "athlete_id": "4242512"
       },
       {
         "name": "Greg Dulcich",
@@ -927,320 +927,9 @@
         "athlete_id": "4711533"
       }
     ],
-    "exp_home": 30.8,
-    "exp_away": 21.4,
-    "exp_total": 52.2,
-    "total_std": 14.1
-  },
-  {
-    "date": "2026-12-20T01:20Z",
-    "game_id": "401873126",
-    "match": "Chicago Bears @ Buffalo Bills",
-    "home_team": "Buffalo Bills",
-    "away_team": "Chicago Bears",
-    "home_form": {
-      "avg_scored": 26.8,
-      "avg_allowed": 18.8,
-      "n_games": 5,
-      "source": "current",
-      "scored_list": [
-        31.0,
-        26.0,
-        13.0,
-        24.0,
-        40.0
-      ],
-      "allowed_list": [
-        12.0,
-        9.0,
-        10.0,
-        26.0,
-        37.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 28.6,
-      "avg_allowed": 20.8,
-      "n_games": 5,
-      "source": "current",
-      "scored_list": [
-        27.0,
-        21.0,
-        39.0,
-        27.0,
-        29.0
-      ],
-      "allowed_list": [
-        24.0,
-        13.0,
-        35.0,
-        9.0,
-        23.0
-      ]
-    },
-    "home_props": [
-      {
-        "name": "DJ Moore",
-        "position": "WR",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.6,
-        "n_games": 5,
-        "recent_values": [
-          4.0,
-          1.0,
-          6.0,
-          0.0,
-          5.0
-        ],
-        "athlete_id": "3915416"
-      },
-      {
-        "name": "DJ Moore",
-        "position": "WR",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "33%",
-        "prob_any": 33,
-        "projected_rate": 0.4,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "athlete_id": "3915416"
-      },
-      {
-        "name": "Josh Allen",
-        "position": "QB",
-        "label": "Passing Yards",
-        "dist": "normal",
-        "std": 55,
-        "projected": 252.8,
-        "n_games": 5,
-        "recent_values": [
-          210.0,
-          253.0,
-          204.0,
-          248.0,
-          334.0
-        ],
-        "athlete_id": "3918298"
-      },
-      {
-        "name": "Dalton Kincaid",
-        "position": "TE",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.8,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          1.0,
-          2.0,
-          7.0,
-          5.0
-        ],
-        "athlete_id": "4385690"
-      },
-      {
-        "name": "Dalton Kincaid",
-        "position": "TE",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "23%",
-        "prob_any": 23,
-        "projected_rate": 0.26,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          0.0,
-          1.0,
-          0.0
-        ],
-        "athlete_id": "4385690"
-      },
-      {
-        "name": "James Cook III",
-        "position": "RB",
-        "label": "Rushing Yards",
-        "dist": "normal",
-        "std": 28,
-        "projected": 86.6,
-        "n_games": 5,
-        "recent_values": [
-          111.0,
-          75.0,
-          154.0,
-          135.0,
-          57.0
-        ],
-        "athlete_id": "4379399"
-      },
-      {
-        "name": "James Cook III",
-        "position": "RB",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "49%",
-        "prob_any": 49,
-        "projected_rate": 0.67,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          1.0,
-          1.0,
-          1.0,
-          0.0
-        ],
-        "athlete_id": "4379399"
-      }
-    ],
-    "away_props": [
-      {
-        "name": "Rome Odunze",
-        "position": "WR",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.4,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          6.0,
-          3.0,
-          3.0,
-          2.0
-        ],
-        "athlete_id": "4431299"
-      },
-      {
-        "name": "Rome Odunze",
-        "position": "WR",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "12%",
-        "prob_any": 12,
-        "projected_rate": 0.13,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "athlete_id": "4431299"
-      },
-      {
-        "name": "Caleb Williams",
-        "position": "QB",
-        "label": "Passing Yards",
-        "dist": "normal",
-        "std": 55,
-        "projected": 242.5,
-        "n_games": 5,
-        "recent_values": [
-          247.0,
-          308.0,
-          305.0,
-          138.0,
-          269.0
-        ],
-        "athlete_id": "4431611"
-      },
-      {
-        "name": "Colston Loveland",
-        "position": "TE",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.6,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          6.0,
-          4.0,
-          1.0,
-          0.0
-        ],
-        "athlete_id": "4723086"
-      },
-      {
-        "name": "Colston Loveland",
-        "position": "TE",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "11%",
-        "prob_any": 11,
-        "projected_rate": 0.11,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "athlete_id": "4723086"
-      },
-      {
-        "name": "D'Andre Swift",
-        "position": "RB",
-        "label": "Rushing Yards",
-        "dist": "normal",
-        "std": 28,
-        "projected": 71.8,
-        "n_games": 5,
-        "recent_values": [
-          43.0,
-          58.0,
-          84.0,
-          45.0,
-          124.0
-        ],
-        "athlete_id": "4259545"
-      },
-      {
-        "name": "D'Andre Swift",
-        "position": "RB",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "56%",
-        "prob_any": 56,
-        "projected_rate": 0.83,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          3.0
-        ],
-        "athlete_id": "4259545"
-      }
-    ],
-    "exp_home": 24.0,
-    "exp_away": 26.0,
-    "exp_total": 50.0,
+    "exp_home": 30.6,
+    "exp_away": 21.2,
+    "exp_total": 51.9,
     "total_std": 14.1
   },
   {
@@ -1549,9 +1238,9 @@
         "athlete_id": "4242335"
       }
     ],
-    "exp_home": 21.3,
-    "exp_away": 28.4,
-    "exp_total": 49.8,
+    "exp_home": 21.2,
+    "exp_away": 28.2,
+    "exp_total": 49.5,
     "total_std": 14.1
   },
   {
@@ -1860,9 +1549,9 @@
         "athlete_id": "4361579"
       }
     ],
-    "exp_home": 26.4,
-    "exp_away": 23.2,
-    "exp_total": 49.6,
+    "exp_home": 26.2,
+    "exp_away": 23.1,
+    "exp_total": 49.3,
     "total_std": 14.1
   },
   {
@@ -2171,320 +1860,9 @@
         "athlete_id": "4702555"
       }
     ],
-    "exp_home": 18.0,
-    "exp_away": 30.0,
-    "exp_total": 48.0,
-    "total_std": 14.1
-  },
-  {
-    "date": "2026-12-18T01:15Z",
-    "game_id": "401873124",
-    "match": "San Francisco 49ers @ Los Angeles Chargers",
-    "home_team": "Los Angeles Chargers",
-    "away_team": "San Francisco 49ers",
-    "home_form": {
-      "avg_scored": 22.0,
-      "avg_allowed": 24.0,
-      "n_games": 5,
-      "source": "current",
-      "scored_list": [
-        23.0,
-        24.0,
-        10.0,
-        12.0,
-        41.0
-      ],
-      "allowed_list": [
-        20.0,
-        27.0,
-        35.0,
-        20.0,
-        18.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 32.2,
-      "avg_allowed": 20.4,
-      "n_games": 5,
-      "source": "current",
-      "scored_list": [
-        46.0,
-        35.0,
-        20.0,
-        33.0,
-        27.0
-      ],
-      "allowed_list": [
-        40.0,
-        10.0,
-        17.0,
-        23.0,
-        12.0
-      ]
-    },
-    "home_props": [
-      {
-        "name": "Ladd McConkey",
-        "position": "WR",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.5,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          0.0,
-          4.0,
-          3.0,
-          5.0
-        ],
-        "athlete_id": "4612826"
-      },
-      {
-        "name": "Ladd McConkey",
-        "position": "WR",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "28%",
-        "prob_any": 28,
-        "projected_rate": 0.33,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "athlete_id": "4612826"
-      },
-      {
-        "name": "Justin Herbert",
-        "position": "QB",
-        "label": "Passing Yards",
-        "dist": "normal",
-        "std": 55,
-        "projected": 210.3,
-        "n_games": 5,
-        "recent_values": [
-          121.0,
-          189.0,
-          226.0,
-          192.0,
-          209.0
-        ],
-        "athlete_id": "4038941"
-      },
-      {
-        "name": "David Njoku",
-        "position": "TE",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.6,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          2.0,
-          0.0,
-          1.0,
-          5.0
-        ],
-        "athlete_id": "3123076"
-      },
-      {
-        "name": "David Njoku",
-        "position": "TE",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "11%",
-        "prob_any": 11,
-        "projected_rate": 0.11,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "athlete_id": "3123076"
-      },
-      {
-        "name": "Omarion Hampton",
-        "position": "RB",
-        "label": "Rushing Yards",
-        "dist": "normal",
-        "std": 28,
-        "projected": 58.1,
-        "n_games": 5,
-        "recent_values": [
-          33.0,
-          45.0,
-          56.0,
-          94.0,
-          43.0
-        ],
-        "athlete_id": "4685382"
-      },
-      {
-        "name": "Omarion Hampton",
-        "position": "RB",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "46%",
-        "prob_any": 46,
-        "projected_rate": 0.61,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          1.0,
-          0.0,
-          1.0,
-          1.0
-        ],
-        "athlete_id": "4685382"
-      }
-    ],
-    "away_props": [
-      {
-        "name": "Mike Evans",
-        "position": "WR",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 4.4,
-        "n_games": 5,
-        "recent_values": [
-          7.0,
-          5.0,
-          3.0,
-          3.0,
-          6.0
-        ],
-        "athlete_id": "16737"
-      },
-      {
-        "name": "Mike Evans",
-        "position": "WR",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "40%",
-        "prob_any": 40,
-        "projected_rate": 0.51,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          0.0,
-          1.0,
-          0.0,
-          1.0
-        ],
-        "athlete_id": "16737"
-      },
-      {
-        "name": "Brock Purdy",
-        "position": "QB",
-        "label": "Passing Yards",
-        "dist": "normal",
-        "std": 55,
-        "projected": 239.5,
-        "n_games": 5,
-        "recent_values": [
-          189.0,
-          218.0,
-          297.0,
-          287.0,
-          205.0
-        ],
-        "athlete_id": "4361741"
-      },
-      {
-        "name": "George Kittle",
-        "position": "TE",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.7,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          4.0,
-          6.0,
-          4.0,
-          2.0
-        ],
-        "athlete_id": "3040151"
-      },
-      {
-        "name": "George Kittle",
-        "position": "TE",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "44%",
-        "prob_any": 44,
-        "projected_rate": 0.59,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          1.0,
-          2.0,
-          1.0,
-          0.0
-        ],
-        "athlete_id": "3040151"
-      },
-      {
-        "name": "Christian McCaffrey",
-        "position": "RB",
-        "label": "Rushing Yards",
-        "dist": "normal",
-        "std": 28,
-        "projected": 57.5,
-        "n_games": 5,
-        "recent_values": [
-          68.0,
-          52.0,
-          75.0,
-          23.0,
-          68.0
-        ],
-        "athlete_id": "3117251"
-      },
-      {
-        "name": "Christian McCaffrey",
-        "position": "RB",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "53%",
-        "prob_any": 53,
-        "projected_rate": 0.75,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          1.0,
-          1.0,
-          2.0,
-          0.0
-        ],
-        "athlete_id": "3117251"
-      }
-    ],
-    "exp_home": 20.3,
-    "exp_away": 27.3,
-    "exp_total": 47.6,
+    "exp_home": 17.9,
+    "exp_away": 29.8,
+    "exp_total": 47.7,
     "total_std": 14.1
   },
   {
@@ -2790,320 +2168,9 @@
         "athlete_id": "4427366"
       }
     ],
-    "exp_home": 20.3,
-    "exp_away": 26.1,
-    "exp_total": 46.5,
-    "total_std": 14.1
-  },
-  {
-    "date": "2026-12-19T22:00Z",
-    "game_id": "401873125",
-    "match": "Seattle Seahawks @ Philadelphia Eagles",
-    "home_team": "Philadelphia Eagles",
-    "away_team": "Seattle Seahawks",
-    "home_form": {
-      "avg_scored": 21.4,
-      "avg_allowed": 27.8,
-      "n_games": 5,
-      "source": "current",
-      "scored_list": [
-        11.0,
-        19.0,
-        39.0,
-        38.0,
-        0.0
-      ],
-      "allowed_list": [
-        19.0,
-        16.0,
-        38.0,
-        39.0,
-        27.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 25.8,
-      "avg_allowed": 11.2,
-      "n_games": 5,
-      "source": "current",
-      "scored_list": [
-        17.0,
-        21.0,
-        17.0,
-        36.0,
-        38.0
-      ],
-      "allowed_list": [
-        3.0,
-        13.0,
-        20.0,
-        10.0,
-        10.0
-      ]
-    },
-    "home_props": [
-      {
-        "name": "DeVonta Smith",
-        "position": "WR",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 5.3,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          7.0,
-          6.0,
-          10.0,
-          3.0
-        ],
-        "athlete_id": "4241478"
-      },
-      {
-        "name": "DeVonta Smith",
-        "position": "WR",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "31%",
-        "prob_any": 31,
-        "projected_rate": 0.37,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          1.0,
-          0.0,
-          1.0,
-          0.0
-        ],
-        "athlete_id": "4241478"
-      },
-      {
-        "name": "Joe Milton III",
-        "position": "QB",
-        "label": "Passing Yards",
-        "dist": "normal",
-        "std": 55,
-        "projected": 200.3,
-        "n_games": 5,
-        "recent_values": [
-          69.0,
-          155.0,
-          331.0,
-          141.0,
-          169.0
-        ],
-        "athlete_id": "4360698"
-      },
-      {
-        "name": "Dallas Goedert",
-        "position": "TE",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 3.8,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          6.0,
-          6.0,
-          1.0,
-          4.0
-        ],
-        "athlete_id": "3121023"
-      },
-      {
-        "name": "Dallas Goedert",
-        "position": "TE",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "40%",
-        "prob_any": 40,
-        "projected_rate": 0.51,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          2.0
-        ],
-        "athlete_id": "3121023"
-      },
-      {
-        "name": "Saquon Barkley",
-        "position": "RB",
-        "label": "Rushing Yards",
-        "dist": "normal",
-        "std": 28,
-        "projected": 54.8,
-        "n_games": 5,
-        "recent_values": [
-          62.0,
-          8.0,
-          82.0,
-          9.0,
-          83.0
-        ],
-        "athlete_id": "3929630"
-      },
-      {
-        "name": "Saquon Barkley",
-        "position": "RB",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "21%",
-        "prob_any": 21,
-        "projected_rate": 0.24,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "athlete_id": "3929630"
-      }
-    ],
-    "away_props": [
-      {
-        "name": "Jaxon Smith-Njigba",
-        "position": "WR",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 6.4,
-        "n_games": 5,
-        "recent_values": [
-          5.0,
-          5.0,
-          10.0,
-          9.0,
-          8.0
-        ],
-        "athlete_id": "4430878"
-      },
-      {
-        "name": "Jaxon Smith-Njigba",
-        "position": "WR",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "66%",
-        "prob_any": 66,
-        "projected_rate": 1.09,
-        "n_games": 5,
-        "recent_values": [
-          1.0,
-          0.0,
-          2.0,
-          3.0,
-          1.0
-        ],
-        "athlete_id": "4430878"
-      },
-      {
-        "name": "Sam Darnold",
-        "position": "QB",
-        "label": "Passing Yards",
-        "dist": "normal",
-        "std": 55,
-        "projected": 204.6,
-        "n_games": 5,
-        "recent_values": [
-          278.0,
-          195.0,
-          168.0,
-          379.0,
-          13.0
-        ],
-        "athlete_id": "3912547"
-      },
-      {
-        "name": "AJ Barner",
-        "position": "TE",
-        "label": "Receptions",
-        "dist": "poisson",
-        "std": null,
-        "projected": 2.7,
-        "n_games": 5,
-        "recent_values": [
-          3.0,
-          1.0,
-          5.0,
-          1.0,
-          2.0
-        ],
-        "athlete_id": "4576297"
-      },
-      {
-        "name": "AJ Barner",
-        "position": "TE",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "11%",
-        "prob_any": 11,
-        "projected_rate": 0.11,
-        "n_games": 5,
-        "recent_values": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "athlete_id": "4576297"
-      },
-      {
-        "name": "Zach Charbonnet",
-        "position": "RB",
-        "label": "Rushing Yards",
-        "dist": "normal",
-        "std": 28,
-        "projected": 62.6,
-        "n_games": 5,
-        "recent_values": [
-          111.0,
-          58.0,
-          94.0,
-          77.0,
-          23.0
-        ],
-        "athlete_id": "4426385"
-      },
-      {
-        "name": "Zach Charbonnet",
-        "position": "RB",
-        "label": "Anytime TD",
-        "kind": "td",
-        "dist": null,
-        "std": null,
-        "projected": "26%",
-        "prob_any": 26,
-        "projected_rate": 0.31,
-        "n_games": 5,
-        "recent_values": [
-          2.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "athlete_id": "4426385"
-      }
-    ],
-    "exp_home": 14.6,
-    "exp_away": 30.8,
-    "exp_total": 45.4,
+    "exp_home": 20.2,
+    "exp_away": 26.0,
+    "exp_total": 46.2,
     "total_std": 14.1
   },
   {
@@ -3412,9 +2479,9 @@
         "athlete_id": "4685702"
       }
     ],
-    "exp_home": 17.0,
-    "exp_away": 28.1,
-    "exp_total": 45.0,
+    "exp_home": 16.9,
+    "exp_away": 27.9,
+    "exp_total": 44.8,
     "total_std": 14.1
   },
   {
@@ -3723,9 +2790,9 @@
         "athlete_id": "3043078"
       }
     ],
-    "exp_home": 21.4,
-    "exp_away": 21.7,
-    "exp_total": 43.1,
+    "exp_home": 21.3,
+    "exp_away": 21.5,
+    "exp_total": 42.8,
     "total_std": 14.1
   },
   {
@@ -4034,9 +3101,9 @@
         "athlete_id": "4429795"
       }
     ],
-    "exp_home": 20.5,
-    "exp_away": 21.4,
-    "exp_total": 41.9,
+    "exp_home": 20.3,
+    "exp_away": 21.3,
+    "exp_total": 41.7,
     "total_std": 14.1
   },
   {
@@ -4344,9 +3411,9 @@
         "athlete_id": "4430807"
       }
     ],
-    "exp_home": 25.1,
-    "exp_away": 15.8,
-    "exp_total": 40.9,
+    "exp_home": 24.9,
+    "exp_away": 15.7,
+    "exp_total": 40.7,
     "total_std": 14.1
   },
   {
@@ -4655,9 +3722,9 @@
         "athlete_id": "4882093"
       }
     ],
-    "exp_home": 18.4,
-    "exp_away": 20.4,
-    "exp_total": 38.8,
+    "exp_home": 18.3,
+    "exp_away": 20.3,
+    "exp_total": 38.5,
     "total_std": 14.1
   },
   {
@@ -4966,9 +4033,9 @@
         "athlete_id": "4569173"
       }
     ],
-    "exp_home": 20.2,
-    "exp_away": 17.4,
-    "exp_total": 37.6,
+    "exp_home": 20.1,
+    "exp_away": 17.3,
+    "exp_total": 37.4,
     "total_std": 14.1
   }
 ]
