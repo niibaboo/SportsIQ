@@ -1592,7 +1592,10 @@
     "logged_home_score": 17.0,
     "logged_away_score": 0.0,
     "pregame_total": 49.5,
-    "status": "pending"
+    "status": "hit",
+    "scorer_team_id": "10",
+    "final_home_score": 20.0,
+    "final_away_score": 14.0
   },
   "401873130_Away_Next_Score": {
     "id": "401873130_Away_Next_Score",
@@ -1609,7 +1612,10 @@
     "logged_home_score": 0.0,
     "logged_away_score": 10.0,
     "pregame_total": 44.8,
-    "status": "pending"
+    "status": "miss",
+    "scorer_team_id": "19",
+    "final_home_score": 21.0,
+    "final_away_score": 13.0
   },
   "401873128_Game_Total_Under": {
     "id": "401873128_Game_Total_Under",
@@ -1626,7 +1632,9 @@
     "logged_home_score": 0.0,
     "logged_away_score": 0.0,
     "pregame_total": 42.8,
-    "status": "pending"
+    "status": "hit",
+    "final_home_score": 13.0,
+    "final_away_score": 13.0
   },
   "401873134_Game_Total_Under": {
     "id": "401873134_Game_Total_Under",
@@ -1643,7 +1651,9 @@
     "logged_home_score": 7.0,
     "logged_away_score": 3.0,
     "pregame_total": 54.1,
-    "status": "pending"
+    "status": "hit",
+    "final_home_score": 20.0,
+    "final_away_score": 32.0
   },
   "401873127_Game_Total_Under": {
     "id": "401873127_Game_Total_Under",
@@ -1660,7 +1670,9 @@
     "logged_home_score": 7.0,
     "logged_away_score": 0.0,
     "pregame_total": 40.7,
-    "status": "pending"
+    "status": "miss",
+    "final_home_score": 21.0,
+    "final_away_score": 22.0
   },
   "401873129_Game_Total_Over": {
     "id": "401873129_Game_Total_Over",
@@ -1677,7 +1689,9 @@
     "logged_home_score": 17.0,
     "logged_away_score": 10.0,
     "pregame_total": 52.8,
-    "status": "pending"
+    "status": "hit",
+    "final_home_score": 45.0,
+    "final_away_score": 20.0
   },
   "401873132_Game_Total_Under": {
     "id": "401873132_Game_Total_Under",
@@ -1694,6 +1708,42 @@
     "logged_home_score": 0.0,
     "logged_away_score": 3.0,
     "pregame_total": 38.5,
+    "status": "hit",
+    "final_home_score": 10.0,
+    "final_away_score": 16.0
+  },
+  "401873135_Away_Next_Score": {
+    "id": "401873135_Away_Next_Score",
+    "game_id": "401873135",
+    "home_id": "22",
+    "away_id": "20",
+    "home_team": "Arizona Cardinals",
+    "away_team": "New York Jets",
+    "label": "Away Next Score",
+    "prob": 81,
+    "logged_at": "2026-12-20T22:06:39.733843+00:00",
+    "logged_period": 2,
+    "logged_clock": "6:46",
+    "logged_home_score": 0.0,
+    "logged_away_score": 17.0,
+    "pregame_total": 46.7,
+    "status": "pending"
+  },
+  "401873136_Game_Total_Under": {
+    "id": "401873136_Game_Total_Under",
+    "game_id": "401873136",
+    "home_id": "14",
+    "away_id": "6",
+    "home_team": "Los Angeles Rams",
+    "away_team": "Dallas Cowboys",
+    "label": "Game Total Under",
+    "prob": 81,
+    "logged_at": "2026-12-20T22:06:39.733851+00:00",
+    "logged_period": 2,
+    "logged_clock": "10:36",
+    "logged_home_score": 0.0,
+    "logged_away_score": 6.0,
+    "pregame_total": 49.8,
     "status": "pending"
   }
 }
