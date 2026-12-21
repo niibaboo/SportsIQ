@@ -1727,7 +1727,10 @@
     "logged_home_score": 0.0,
     "logged_away_score": 17.0,
     "pregame_total": 46.7,
-    "status": "pending"
+    "status": "hit",
+    "scorer_team_id": "20",
+    "final_home_score": 14.0,
+    "final_away_score": 35.0
   },
   "401873136_Game_Total_Under": {
     "id": "401873136_Game_Total_Under",
@@ -1744,6 +1747,8 @@
     "logged_home_score": 0.0,
     "logged_away_score": 6.0,
     "pregame_total": 49.8,
-    "status": "pending"
+    "status": "miss",
+    "final_home_score": 30.0,
+    "final_away_score": 23.0
   }
 }
