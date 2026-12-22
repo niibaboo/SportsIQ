@@ -1,5 +1,38 @@
 {
-  "generated": "2026-12-21T23:22:12.036862+00:00",
-  "total_live": 0,
-  "games": []
+  "generated": "2026-12-22T04:00:57.036167+00:00",
+  "total_live": 1,
+  "games": [
+    {
+      "game_id": "401873139",
+      "home_id": "12",
+      "away_id": "17",
+      "home_team": "Kansas City Chiefs",
+      "away_team": "New England Patriots",
+      "home_score": 20.0,
+      "away_score": 16.0,
+      "period": 4,
+      "display_clock": "2:00",
+      "status": "2:00 - 4th",
+      "elapsed_minute": 58.0,
+      "minutes_remaining": 2.0,
+      "next_score": {
+        "home": 56,
+        "away": 44
+      },
+      "game_total_pace": {
+        "prob": 46,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Home Next Score",
+        "prob": 56,
+        "qualifies": false
+      },
+      "pregame_projection": {
+        "exp_home": 20.2,
+        "exp_away": 17.4,
+        "exp_total": 37.6
+      }
+    }
+  ]
 }
