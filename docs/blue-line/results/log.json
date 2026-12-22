@@ -524643,9 +524643,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407652+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.158283+00:00"
   },
   {
     "id": "e5f67aa160507b3e",
@@ -524663,9 +524664,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407656+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.158306+00:00"
   },
   {
     "id": "1aecb82b85ca388f",
@@ -524683,9 +524685,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407659+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:41.158312+00:00"
   },
   {
     "id": "19332ed446eaafa3",
@@ -524703,9 +524706,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407663+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:41.158316+00:00"
   },
   {
     "id": "2e6fa582ab6e9bf5",
@@ -524723,9 +524727,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407666+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:41.158318+00:00"
   },
   {
     "id": "b87d7a2881efa026",
@@ -524803,9 +524808,10 @@
     "player_id": 8477956,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407680+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158333+00:00"
   },
   {
     "id": "60e3bf484024bc37",
@@ -524823,9 +524829,10 @@
     "player_id": 8477956,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407683+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158337+00:00"
   },
   {
     "id": "9b69642c6ecbe749",
@@ -524843,9 +524850,10 @@
     "player_id": 8477956,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407685+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:41.158342+00:00"
   },
   {
     "id": "5cceee6d5c7b57b9",
@@ -524863,9 +524871,10 @@
     "player_id": 8479987,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407689+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158345+00:00"
   },
   {
     "id": "1d0121c35c9f2065",
@@ -524883,9 +524892,10 @@
     "player_id": 8479987,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407691+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158347+00:00"
   },
   {
     "id": "b95861c90b698b30",
@@ -524903,9 +524913,10 @@
     "player_id": 8479987,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407694+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:41.158350+00:00"
   },
   {
     "id": "77bbf6a67a8f8ad6",
@@ -524923,9 +524934,10 @@
     "player_id": 8479999,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407696+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158353+00:00"
   },
   {
     "id": "704ee069fa0ca745",
@@ -524943,9 +524955,10 @@
     "player_id": 8479999,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407699+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.158356+00:00"
   },
   {
     "id": "2cb740b00df968e3",
@@ -524963,9 +524976,10 @@
     "player_id": 8479999,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407703+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.158359+00:00"
   },
   {
     "id": "9ced88883db20b3b",
@@ -524983,9 +524997,10 @@
     "player_id": 8482175,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407706+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158361+00:00"
   },
   {
     "id": "7d374675327c474d",
@@ -525003,9 +525018,10 @@
     "player_id": 8482175,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407710+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158364+00:00"
   },
   {
     "id": "a8824e78da6f8f63",
@@ -525023,9 +525039,10 @@
     "player_id": 8482175,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407713+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:41.158367+00:00"
   },
   {
     "id": "10350060181a58ff",
@@ -525043,9 +525060,10 @@
     "player_id": 8484387,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407716+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158370+00:00"
   },
   {
     "id": "b637b458baf06485",
@@ -525063,9 +525081,10 @@
     "player_id": 8484387,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407718+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158372+00:00"
   },
   {
     "id": "e392e8a6cab6c78f",
@@ -525083,9 +525102,10 @@
     "player_id": 8484387,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407721+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.158375+00:00"
   },
   {
     "id": "0f5630e22427afc8",
@@ -525103,9 +525123,10 @@
     "player_id": 8482159,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407723+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158378+00:00"
   },
   {
     "id": "e27880f45c0f3f6a",
@@ -525123,9 +525144,10 @@
     "player_id": 8482159,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407726+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158381+00:00"
   },
   {
     "id": "83d4989f36cbcb34",
@@ -525143,9 +525165,10 @@
     "player_id": 8482159,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407728+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.158384+00:00"
   },
   {
     "id": "b163ef15af483ed8",
@@ -525163,9 +525186,10 @@
     "player_id": 8483787,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407732+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158387+00:00"
   },
   {
     "id": "ad79cbb98d988b0b",
@@ -525183,9 +525207,10 @@
     "player_id": 8483787,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407734+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158389+00:00"
   },
   {
     "id": "705d64365f10e820",
@@ -525203,9 +525228,10 @@
     "player_id": 8483787,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407737+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.158392+00:00"
   },
   {
     "id": "d6e761b4f431aa71",
@@ -525223,9 +525249,10 @@
     "player_id": 8478439,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407739+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158395+00:00"
   },
   {
     "id": "82222e65af386a10",
@@ -525243,9 +525270,10 @@
     "player_id": 8478439,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407741+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158397+00:00"
   },
   {
     "id": "787bbe907e41f4fb",
@@ -525263,9 +525291,10 @@
     "player_id": 8478439,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407744+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158401+00:00"
   },
   {
     "id": "a99cd764d352a62d",
@@ -525283,9 +525312,10 @@
     "player_id": 8484142,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407746+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158404+00:00"
   },
   {
     "id": "2d1238c7ad795ca8",
@@ -525303,9 +525333,10 @@
     "player_id": 8484142,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407748+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158406+00:00"
   },
   {
     "id": "a922240a6372d6e0",
@@ -525323,9 +525354,10 @@
     "player_id": 8484142,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407750+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158409+00:00"
   },
   {
     "id": "fb147882427bf4ec",
@@ -525343,9 +525375,10 @@
     "player_id": 8480022,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407753+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158413+00:00"
   },
   {
     "id": "57a4f08ac25c65be",
@@ -525363,9 +525396,10 @@
     "player_id": 8480022,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407758+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158417+00:00"
   },
   {
     "id": "503f30cdd686446b",
@@ -525383,9 +525417,10 @@
     "player_id": 8479361,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407760+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158421+00:00"
   },
   {
     "id": "d1bdb3271cb85185",
@@ -525403,9 +525438,10 @@
     "player_id": 8479361,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407763+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.158424+00:00"
   },
   {
     "id": "2086460010ec52b3",
@@ -525423,9 +525459,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407766+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:41.404047+00:00"
   },
   {
     "id": "59e14b1b0e3ada22",
@@ -525443,9 +525480,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407769+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:41.404092+00:00"
   },
   {
     "id": "a92c2bcb7d585f44",
@@ -525463,9 +525501,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407772+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404112+00:00"
   },
   {
     "id": "3c9a15f35923408d",
@@ -525483,9 +525522,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407775+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404116+00:00"
   },
   {
     "id": "a99298bb9b01fbf2",
@@ -525503,9 +525543,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407777+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:41.404119+00:00"
   },
   {
     "id": "007b5b1d7456edbd",
@@ -525523,9 +525564,10 @@
     "player_id": 8482078,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407780+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404127+00:00"
   },
   {
     "id": "aec0fa1859188324",
@@ -525543,9 +525585,10 @@
     "player_id": 8482078,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407782+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404130+00:00"
   },
   {
     "id": "7d8a776fac265b3f",
@@ -525563,9 +525606,10 @@
     "player_id": 8482078,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407787+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:41.404134+00:00"
   },
   {
     "id": "57a3a1714e952192",
@@ -525583,9 +525627,10 @@
     "player_id": 8479337,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407790+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404137+00:00"
   },
   {
     "id": "b4369024a79aa44b",
@@ -525603,9 +525648,10 @@
     "player_id": 8479337,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407792+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404140+00:00"
   },
   {
     "id": "3e435e1252769a98",
@@ -525623,9 +525669,10 @@
     "player_id": 8479337,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407796+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:41.404143+00:00"
   },
   {
     "id": "ad904d9e55fabb17",
@@ -525643,9 +525690,10 @@
     "player_id": 8484471,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407799+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404146+00:00"
   },
   {
     "id": "6a142711c5a3806f",
@@ -525663,9 +525711,10 @@
     "player_id": 8484471,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407802+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404149+00:00"
   },
   {
     "id": "8429ad51c0aba6ec",
@@ -525683,9 +525732,10 @@
     "player_id": 8484471,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407805+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:41.404152+00:00"
   },
   {
     "id": "1c78638c5ed5bf64",
@@ -525703,9 +525753,10 @@
     "player_id": 8478042,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407807+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404154+00:00"
   },
   {
     "id": "987696ace2789743",
@@ -525723,9 +525774,10 @@
     "player_id": 8478042,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407810+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404157+00:00"
   },
   {
     "id": "e29765346bdcd1ad",
@@ -525743,9 +525795,10 @@
     "player_id": 8478042,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407818+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404160+00:00"
   },
   {
     "id": "dac47a29c4922125",
@@ -525763,9 +525816,10 @@
     "player_id": 8477456,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407822+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404163+00:00"
   },
   {
     "id": "ab27bc42271be815",
@@ -525783,9 +525837,10 @@
     "player_id": 8477456,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407825+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404165+00:00"
   },
   {
     "id": "4e7bde69a308f07e",
@@ -525803,9 +525858,10 @@
     "player_id": 8477456,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407827+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404168+00:00"
   },
   {
     "id": "279f0ba440e19e04",
@@ -525883,9 +525939,10 @@
     "player_id": 8477404,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407840+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404178+00:00"
   },
   {
     "id": "f6ac71c0c906e9fe",
@@ -525903,9 +525960,10 @@
     "player_id": 8477404,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407843+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404181+00:00"
   },
   {
     "id": "1efd785c86e1434d",
@@ -525923,9 +525981,10 @@
     "player_id": 8477404,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407845+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404184+00:00"
   },
   {
     "id": "70ada025d32f500a",
@@ -525943,9 +526002,10 @@
     "player_id": 8476453,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407847+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404187+00:00"
   },
   {
     "id": "7561a6575dfd5b5f",
@@ -525963,9 +526023,10 @@
     "player_id": 8476453,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407851+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404189+00:00"
   },
   {
     "id": "04b440d98c73436a",
@@ -525983,9 +526044,10 @@
     "player_id": 8476453,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407854+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:41.404192+00:00"
   },
   {
     "id": "82765972920bbfe5",
@@ -526003,9 +526065,10 @@
     "player_id": 8484770,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407857+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404194+00:00"
   },
   {
     "id": "24e9a001af5d12ba",
@@ -526023,9 +526086,10 @@
     "player_id": 8484770,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407859+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404197+00:00"
   },
   {
     "id": "c1c77ad958e56dd3",
@@ -526043,9 +526107,10 @@
     "player_id": 8484770,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407861+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.404199+00:00"
   },
   {
     "id": "22d11452f30051b3",
@@ -526063,9 +526128,10 @@
     "player_id": 8478519,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407864+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404201+00:00"
   },
   {
     "id": "4a0aac21f56e3fc8",
@@ -526083,9 +526149,10 @@
     "player_id": 8478519,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407866+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404204+00:00"
   },
   {
     "id": "34b615c932849256",
@@ -526103,9 +526170,10 @@
     "player_id": 8478519,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407868+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404206+00:00"
   },
   {
     "id": "97d8c13a7d366c32",
@@ -526123,9 +526191,10 @@
     "player_id": 8480193,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407870+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404210+00:00"
   },
   {
     "id": "64d2a5ef99336adc",
@@ -526143,9 +526212,10 @@
     "player_id": 8480193,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407873+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404214+00:00"
   },
   {
     "id": "051ad1dbe2929f17",
@@ -526163,9 +526233,10 @@
     "player_id": 8483710,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407877+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404217+00:00"
   },
   {
     "id": "775b7024d26b8b68",
@@ -526183,9 +526254,10 @@
     "player_id": 8483710,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407880+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.404221+00:00"
   },
   {
     "id": "c94bbacf7e9128ad",
@@ -526203,9 +526275,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407883+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:41.728329+00:00"
   },
   {
     "id": "0bb0421fc3276965",
@@ -526223,9 +526296,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407886+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:41.728350+00:00"
   },
   {
     "id": "fb10c99fe7cd032c",
@@ -526243,9 +526317,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407890+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:41.728355+00:00"
   },
   {
     "id": "be757fa1a28f8241",
@@ -526263,9 +526338,10 @@
     "player_id": 8479973,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407920+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 33,
+    "verified_at": "2026-12-22T16:32:41.728365+00:00"
   },
   {
     "id": "3dae77c4ed9f35dc",
@@ -526283,9 +526359,10 @@
     "player_id": 8479973,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407923+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 33,
+    "verified_at": "2026-12-22T16:32:41.728369+00:00"
   },
   {
     "id": "8017d06cb22778bb",
@@ -526303,9 +526380,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407928+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:41.977294+00:00"
   },
   {
     "id": "bcac27756de3aa7d",
@@ -526323,9 +526401,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407931+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:41.977316+00:00"
   },
   {
     "id": "ef8e181b8f9b0720",
@@ -526343,9 +526422,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407934+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:41.977321+00:00"
   },
   {
     "id": "18bcd56a77bbe077",
@@ -526363,9 +526443,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407939+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:41.977324+00:00"
   },
   {
     "id": "86bc7dc6db536229",
@@ -526383,9 +526464,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407941+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-22T16:32:41.977326+00:00"
   },
   {
     "id": "95c6af0fc8661b1e",
@@ -526403,9 +526485,10 @@
     "player_id": 8479420,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407944+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977334+00:00"
   },
   {
     "id": "c111e56ab205c003",
@@ -526423,9 +526506,10 @@
     "player_id": 8479420,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407947+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.977338+00:00"
   },
   {
     "id": "4b42121573c9c382",
@@ -526443,9 +526527,10 @@
     "player_id": 8479420,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407949+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:41.977343+00:00"
   },
   {
     "id": "b6fac357f19a5946",
@@ -526463,9 +526548,10 @@
     "player_id": 8482097,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407952+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977346+00:00"
   },
   {
     "id": "23c51804f232c4a5",
@@ -526483,9 +526569,10 @@
     "player_id": 8482097,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407954+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.977349+00:00"
   },
   {
     "id": "903b9196cf310a7d",
@@ -526503,9 +526590,10 @@
     "player_id": 8482097,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407956+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:41.977352+00:00"
   },
   {
     "id": "ce6755e739d554af",
@@ -526523,9 +526611,10 @@
     "player_id": 8484145,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407959+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:41.977355+00:00"
   },
   {
     "id": "a52c7806cb4d0a7f",
@@ -526543,9 +526632,10 @@
     "player_id": 8484145,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407962+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:41.977358+00:00"
   },
   {
     "id": "e5a51e6472bd1861",
@@ -526563,9 +526653,10 @@
     "player_id": 8484145,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407966+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:41.977361+00:00"
   },
   {
     "id": "ca05830be1116f5a",
@@ -526583,9 +526674,10 @@
     "player_id": 8480064,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407969+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977363+00:00"
   },
   {
     "id": "dedbc3bcb2f40691",
@@ -526603,9 +526695,10 @@
     "player_id": 8480064,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407971+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.977366+00:00"
   },
   {
     "id": "1419073cf25acf6c",
@@ -526623,9 +526716,10 @@
     "player_id": 8480064,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407974+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977369+00:00"
   },
   {
     "id": "5480173df710bc5f",
@@ -526643,9 +526737,10 @@
     "player_id": 8480839,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407976+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.977373+00:00"
   },
   {
     "id": "0a29c801280c75cf",
@@ -526663,9 +526758,10 @@
     "player_id": 8480839,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407979+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.977376+00:00"
   },
   {
     "id": "837c64cae9653fba",
@@ -526683,9 +526779,10 @@
     "player_id": 8480839,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407981+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:41.977379+00:00"
   },
   {
     "id": "28d17295b4e17601",
@@ -526703,9 +526800,10 @@
     "player_id": 8478550,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407984+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977382+00:00"
   },
   {
     "id": "902721ff0e29cf7a",
@@ -526723,9 +526821,10 @@
     "player_id": 8478550,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407987+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977385+00:00"
   },
   {
     "id": "c82bb089972162f4",
@@ -526743,9 +526842,10 @@
     "player_id": 8478550,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407994+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:41.977387+00:00"
   },
   {
     "id": "aa5f161f29fe607a",
@@ -526763,9 +526863,10 @@
     "player_id": 8482155,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.407998+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977390+00:00"
   },
   {
     "id": "f8067915d99dc9d4",
@@ -526783,9 +526884,10 @@
     "player_id": 8482155,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408000+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977393+00:00"
   },
   {
     "id": "112ec6c9f60757ff",
@@ -526803,9 +526905,10 @@
     "player_id": 8482155,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408002+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:41.977395+00:00"
   },
   {
     "id": "c23033651c45c308",
@@ -526823,9 +526926,10 @@
     "player_id": 8477960,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408005+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977398+00:00"
   },
   {
     "id": "d4e6cb0b86fbe097",
@@ -526843,9 +526947,10 @@
     "player_id": 8477960,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408007+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977400+00:00"
   },
   {
     "id": "2deb2cdfeb3b17ac",
@@ -526863,9 +526968,10 @@
     "player_id": 8477960,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408009+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:41.977403+00:00"
   },
   {
     "id": "9277a895f62ea72d",
@@ -526883,9 +526989,10 @@
     "player_id": 8482124,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408014+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977406+00:00"
   },
   {
     "id": "3becc20a5075748c",
@@ -526903,9 +527010,10 @@
     "player_id": 8482124,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408016+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977409+00:00"
   },
   {
     "id": "fbb85379cc2a12aa",
@@ -526923,9 +527031,10 @@
     "player_id": 8482124,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408019+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:41.977412+00:00"
   },
   {
     "id": "928bfe37d330709a",
@@ -527003,9 +527112,10 @@
     "player_id": 8479312,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408030+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977422+00:00"
   },
   {
     "id": "15700be9e87342b5",
@@ -527023,9 +527133,10 @@
     "player_id": 8479312,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.408032+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:41.977426+00:00"
   },
   {
     "id": "cfaf22e9d04eeff6",
@@ -527083,9 +527194,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408040+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.201459+00:00"
   },
   {
     "id": "ace15ff11a266284",
@@ -527103,9 +527215,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408043+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.201481+00:00"
   },
   {
     "id": "e2898601ffb530a6",
@@ -527123,9 +527236,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408046+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.201486+00:00"
   },
   {
     "id": "2d302e0fee5d65fb",
@@ -527143,9 +527257,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408050+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.201489+00:00"
   },
   {
     "id": "55c66de4afe28de0",
@@ -527163,9 +527278,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408054+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.201492+00:00"
   },
   {
     "id": "9a4c65eff95d49cd",
@@ -527183,9 +527299,10 @@
     "player_id": 8480002,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408057+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201499+00:00"
   },
   {
     "id": "9806c5b99d51529b",
@@ -527203,9 +527320,10 @@
     "player_id": 8480002,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408060+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201502+00:00"
   },
   {
     "id": "b6a18a25f464f2fd",
@@ -527223,9 +527341,10 @@
     "player_id": 8480002,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408062+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.201506+00:00"
   },
   {
     "id": "64c267460a1c7b7e",
@@ -527243,9 +527362,10 @@
     "player_id": 8477015,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408065+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201509+00:00"
   },
   {
     "id": "20aaa7cbb449569f",
@@ -527263,9 +527383,10 @@
     "player_id": 8477015,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408067+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201512+00:00"
   },
   {
     "id": "5bc9b254aa0348b9",
@@ -527283,9 +527404,10 @@
     "player_id": 8477015,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408070+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.201515+00:00"
   },
   {
     "id": "2362c27ab1eb9945",
@@ -527303,9 +527425,10 @@
     "player_id": 8481559,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408073+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201518+00:00"
   },
   {
     "id": "7e0ab0a5faabb394",
@@ -527323,9 +527446,10 @@
     "player_id": 8481559,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408075+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.201521+00:00"
   },
   {
     "id": "8edb8785dbeb64d3",
@@ -527343,9 +527467,10 @@
     "player_id": 8481559,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408078+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201524+00:00"
   },
   {
     "id": "c50e9fde497fbabd",
@@ -527363,9 +527488,10 @@
     "player_id": 8481721,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408082+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201528+00:00"
   },
   {
     "id": "2dc5c8c2d59d0eb3",
@@ -527383,9 +527509,10 @@
     "player_id": 8481721,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408085+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201530+00:00"
   },
   {
     "id": "ae6e93b5717948e8",
@@ -527403,9 +527530,10 @@
     "player_id": 8481721,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408087+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.201533+00:00"
   },
   {
     "id": "fa64fa4673ccfd0f",
@@ -527423,9 +527551,10 @@
     "player_id": 8478414,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408090+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.201536+00:00"
   },
   {
     "id": "73ad5b54d31baab3",
@@ -527443,9 +527572,10 @@
     "player_id": 8478414,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408093+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.201539+00:00"
   },
   {
     "id": "c9b91ebbb394a9e5",
@@ -527463,9 +527593,10 @@
     "player_id": 8478414,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408095+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.201541+00:00"
   },
   {
     "id": "b0b6c5a40e55a056",
@@ -527483,9 +527614,10 @@
     "player_id": 8474564,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408098+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201545+00:00"
   },
   {
     "id": "36c1b0ba064b8a56",
@@ -527503,9 +527635,10 @@
     "player_id": 8474564,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408101+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.201548+00:00"
   },
   {
     "id": "20386fb510293677",
@@ -527523,9 +527656,10 @@
     "player_id": 8474564,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408104+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201552+00:00"
   },
   {
     "id": "e1f387f18755afcd",
@@ -527543,9 +527677,10 @@
     "player_id": 8476887,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408106+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201554+00:00"
   },
   {
     "id": "f75e6548fcc87965",
@@ -527563,9 +527698,10 @@
     "player_id": 8476887,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408110+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.201557+00:00"
   },
   {
     "id": "8fe988d988e67e37",
@@ -527583,9 +527719,10 @@
     "player_id": 8476887,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408114+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.201559+00:00"
   },
   {
     "id": "a6dcf7a2fc15f952",
@@ -527603,9 +527740,10 @@
     "player_id": 8476539,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408116+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201562+00:00"
   },
   {
     "id": "71d494fd6a4d8e65",
@@ -527623,9 +527761,10 @@
     "player_id": 8476539,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408119+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201565+00:00"
   },
   {
     "id": "a3cb8344e3e7691f",
@@ -527643,9 +527782,10 @@
     "player_id": 8476539,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408121+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.201568+00:00"
   },
   {
     "id": "fb113e0d42bcf8df",
@@ -527663,9 +527803,10 @@
     "player_id": 8475158,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408123+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201571+00:00"
   },
   {
     "id": "b7f8b6d3f5b8d13c",
@@ -527683,9 +527824,10 @@
     "player_id": 8475158,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408126+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201574+00:00"
   },
   {
     "id": "b1e25ae0cb602865",
@@ -527703,9 +527845,10 @@
     "player_id": 8475158,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408128+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.201577+00:00"
   },
   {
     "id": "056b1c4ef6c5b0ec",
@@ -527723,9 +527866,10 @@
     "player_id": 8479525,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408131+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201580+00:00"
   },
   {
     "id": "e13e4ad14343a2ab",
@@ -527743,9 +527887,10 @@
     "player_id": 8479525,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408133+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201582+00:00"
   },
   {
     "id": "4b5270f9b1139261",
@@ -527763,9 +527908,10 @@
     "player_id": 8479525,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408139+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201585+00:00"
   },
   {
     "id": "bf9046f122e76cd6",
@@ -527783,9 +527929,10 @@
     "player_id": 8474596,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408141+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201590+00:00"
   },
   {
     "id": "294eabb2d5db9026",
@@ -527803,9 +527950,10 @@
     "player_id": 8474596,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408144+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201593+00:00"
   },
   {
     "id": "aad525292f8e2f37",
@@ -527823,9 +527971,10 @@
     "player_id": 8477424,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408146+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201597+00:00"
   },
   {
     "id": "0044d20ccf129d3e",
@@ -527843,9 +527992,10 @@
     "player_id": 8477424,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408149+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.201600+00:00"
   },
   {
     "id": "09666bebb181d908",
@@ -527863,9 +528013,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408152+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.313891+00:00"
   },
   {
     "id": "b7034b14dbef9d6c",
@@ -527883,9 +528034,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408155+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.313913+00:00"
   },
   {
     "id": "d813733ee6b70c2d",
@@ -527903,9 +528055,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408158+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.313918+00:00"
   },
   {
     "id": "a46651b16ce1b563",
@@ -527923,9 +528076,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408161+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.313921+00:00"
   },
   {
     "id": "b079520e182784ba",
@@ -527943,9 +528097,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408164+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-22T16:32:42.313925+00:00"
   },
   {
     "id": "a04b12c6cbcd1172",
@@ -528023,9 +528178,10 @@
     "player_id": 8481601,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408176+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.313938+00:00"
   },
   {
     "id": "eb57d0fc24b1700f",
@@ -528043,9 +528199,10 @@
     "player_id": 8481601,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408179+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.313942+00:00"
   },
   {
     "id": "056a4bb05c3de493",
@@ -528063,9 +528220,10 @@
     "player_id": 8481601,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408183+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.313947+00:00"
   },
   {
     "id": "921445fed1a7fb0e",
@@ -528143,9 +528301,10 @@
     "player_id": 8485366,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408194+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.313955+00:00"
   },
   {
     "id": "2bef89b9fa86f287",
@@ -528163,9 +528322,10 @@
     "player_id": 8485366,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408199+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.313958+00:00"
   },
   {
     "id": "0b2c89e3e55f7aed",
@@ -528183,9 +528343,10 @@
     "player_id": 8485366,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408202+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.313962+00:00"
   },
   {
     "id": "6bb716facdb968de",
@@ -528203,9 +528364,10 @@
     "player_id": 8485388,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408205+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.313964+00:00"
   },
   {
     "id": "aa54c4a272d70964",
@@ -528223,9 +528385,10 @@
     "player_id": 8485388,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408208+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.313967+00:00"
   },
   {
     "id": "8ee3a697305e6e92",
@@ -528243,9 +528406,10 @@
     "player_id": 8485388,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408210+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.313970+00:00"
   },
   {
     "id": "cad9d91e6ac4acd3",
@@ -528263,9 +528427,10 @@
     "player_id": 8482109,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408213+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.313973+00:00"
   },
   {
     "id": "dd0bb84820de6fdc",
@@ -528283,9 +528448,10 @@
     "player_id": 8482109,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408216+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.313976+00:00"
   },
   {
     "id": "aa186a9d488199dd",
@@ -528303,9 +528469,10 @@
     "player_id": 8482109,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408219+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.313978+00:00"
   },
   {
     "id": "43c3d79524179406",
@@ -528323,9 +528490,10 @@
     "player_id": 8482157,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408221+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.313981+00:00"
   },
   {
     "id": "5ee070135c52ba8a",
@@ -528343,9 +528511,10 @@
     "player_id": 8482157,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408224+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.313984+00:00"
   },
   {
     "id": "b5fb3e12bc245bc0",
@@ -528363,9 +528532,10 @@
     "player_id": 8482157,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408228+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.313987+00:00"
   },
   {
     "id": "d455937d06e52f5b",
@@ -528383,9 +528553,10 @@
     "player_id": 8476459,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408230+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.313990+00:00"
   },
   {
     "id": "a84b6f76f4abdb9c",
@@ -528403,9 +528574,10 @@
     "player_id": 8476459,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408233+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.313993+00:00"
   },
   {
     "id": "fbd3a5172ebc1e96",
@@ -528423,9 +528595,10 @@
     "player_id": 8476459,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408237+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.313996+00:00"
   },
   {
     "id": "b6960e1b5b1df84d",
@@ -528503,9 +528676,10 @@
     "player_id": 8484210,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408246+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.314004+00:00"
   },
   {
     "id": "c610f546b47933ed",
@@ -528523,9 +528697,10 @@
     "player_id": 8484210,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408248+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.314007+00:00"
   },
   {
     "id": "4251b5c2b6a73c59",
@@ -528543,9 +528718,10 @@
     "player_id": 8484210,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408251+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.314011+00:00"
   },
   {
     "id": "5ea2b221c500a47f",
@@ -528563,9 +528739,10 @@
     "player_id": 8478009,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408255+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 20,
+    "verified_at": "2026-12-22T16:32:42.314015+00:00"
   },
   {
     "id": "3a1d49a170a3fc42",
@@ -528583,9 +528760,10 @@
     "player_id": 8478009,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408258+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 20,
+    "verified_at": "2026-12-22T16:32:42.314018+00:00"
   },
   {
     "id": "e95ccb52ebe5eb49",
@@ -528603,9 +528781,10 @@
     "player_id": 8476914,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408261+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.314021+00:00"
   },
   {
     "id": "bcdc9b9e026fd52a",
@@ -528623,9 +528802,10 @@
     "player_id": 8476914,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408263+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.314025+00:00"
   },
   {
     "id": "7cb7dea0949aaf78",
@@ -528643,9 +528823,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408266+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.455634+00:00"
   },
   {
     "id": "28b6a86d4f971e74",
@@ -528663,9 +528844,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408270+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.455656+00:00"
   },
   {
     "id": "a32f12c6117ff030",
@@ -528683,9 +528865,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408273+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.455661+00:00"
   },
   {
     "id": "5e9aacf0a013f693",
@@ -528703,9 +528886,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408276+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.455663+00:00"
   },
   {
     "id": "d61357a7641b5373",
@@ -528723,9 +528907,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408278+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.455666+00:00"
   },
   {
     "id": "a0ee8ecff3aaaf8d",
@@ -528743,9 +528928,10 @@
     "player_id": 8477934,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408281+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.455672+00:00"
   },
   {
     "id": "5bf180a1db79450b",
@@ -528763,9 +528949,10 @@
     "player_id": 8477934,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408285+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.455676+00:00"
   },
   {
     "id": "365702cde8bd57e8",
@@ -528783,9 +528970,10 @@
     "player_id": 8477934,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408289+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.455680+00:00"
   },
   {
     "id": "baddda04479df842",
@@ -528803,9 +528991,10 @@
     "player_id": 8478402,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408292+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.455683+00:00"
   },
   {
     "id": "f6d4e1f212c9f1a6",
@@ -528823,9 +529012,10 @@
     "player_id": 8478402,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408294+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.455687+00:00"
   },
   {
     "id": "a64cbd24673845ff",
@@ -528843,9 +529033,10 @@
     "player_id": 8478402,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408297+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.455689+00:00"
   },
   {
     "id": "48d141cb29e02b41",
@@ -528863,9 +529054,10 @@
     "player_id": 8481617,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408299+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.455693+00:00"
   },
   {
     "id": "41f23b0ffc7a9d89",
@@ -528883,9 +529075,10 @@
     "player_id": 8481617,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408302+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.455695+00:00"
   },
   {
     "id": "68500bf41c8b8628",
@@ -528903,9 +529096,10 @@
     "player_id": 8481617,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408304+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.455698+00:00"
   },
   {
     "id": "feac54e50f407cc3",
@@ -528923,9 +529117,10 @@
     "player_id": 8480803,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408307+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.455701+00:00"
   },
   {
     "id": "af2c349d68a661c1",
@@ -528943,9 +529138,10 @@
     "player_id": 8480803,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408310+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.455705+00:00"
   },
   {
     "id": "48b54a3dde494550",
@@ -528963,9 +529159,10 @@
     "player_id": 8480803,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408314+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.455708+00:00"
   },
   {
     "id": "7d960ad86bb97340",
@@ -529043,9 +529240,10 @@
     "player_id": 8483445,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408325+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.455717+00:00"
   },
   {
     "id": "f56e85b29a8337d7",
@@ -529063,9 +529261,10 @@
     "player_id": 8483445,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408328+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.455720+00:00"
   },
   {
     "id": "b392d6323bc237ac",
@@ -529083,9 +529282,10 @@
     "player_id": 8483445,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408331+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-22T16:32:42.455723+00:00"
   },
   {
     "id": "e84c1f4793a7d9b3",
@@ -529103,9 +529303,10 @@
     "player_id": 8484762,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408333+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.455726+00:00"
   },
   {
     "id": "8e58c116cf71b2ad",
@@ -529123,9 +529324,10 @@
     "player_id": 8484762,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408335+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.455729+00:00"
   },
   {
     "id": "81fa351239a786b5",
@@ -529143,9 +529345,10 @@
     "player_id": 8484762,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408338+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.455731+00:00"
   },
   {
     "id": "50445c57d4539448",
@@ -529223,9 +529426,10 @@
     "player_id": 8480068,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408349+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.455739+00:00"
   },
   {
     "id": "132a26c2cd79af6c",
@@ -529243,9 +529447,10 @@
     "player_id": 8480068,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408351+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.455741+00:00"
   },
   {
     "id": "834d54596be5d210",
@@ -529263,9 +529468,10 @@
     "player_id": 8480068,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408355+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.455744+00:00"
   },
   {
     "id": "1641e5eb9c2e8a8e",
@@ -529283,9 +529489,10 @@
     "player_id": 8484153,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408357+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.455747+00:00"
   },
   {
     "id": "03948f30c2dd4b7f",
@@ -529303,9 +529510,10 @@
     "player_id": 8484153,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408360+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.455750+00:00"
   },
   {
     "id": "cc1c3979fe1338f7",
@@ -529323,9 +529531,10 @@
     "player_id": 8484153,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408362+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.455753+00:00"
   },
   {
     "id": "3d708d3b1481da8f",
@@ -529423,9 +529632,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408377+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.544671+00:00"
   },
   {
     "id": "3c3b7ca55dfd7cee",
@@ -529443,9 +529653,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408385+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.544692+00:00"
   },
   {
     "id": "8ac6a76ab6f869ef",
@@ -529463,9 +529674,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408388+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.544697+00:00"
   },
   {
     "id": "c01c75bae5d18e3e",
@@ -529483,9 +529695,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408391+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.544700+00:00"
   },
   {
     "id": "203e23b999247e15",
@@ -529503,9 +529716,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408395+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 9,
+    "verified_at": "2026-12-22T16:32:42.544702+00:00"
   },
   {
     "id": "5387d407748a0435",
@@ -529523,9 +529737,10 @@
     "player_id": 8477476,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408398+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.544710+00:00"
   },
   {
     "id": "b64aabf4b0095a36",
@@ -529543,9 +529758,10 @@
     "player_id": 8477476,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408400+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.544713+00:00"
   },
   {
     "id": "07865f355241b8b2",
@@ -529563,9 +529779,10 @@
     "player_id": 8477476,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408404+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.544716+00:00"
   },
   {
     "id": "b15234eaf88199c8",
@@ -529583,9 +529800,10 @@
     "player_id": 8477492,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408407+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.544719+00:00"
   },
   {
     "id": "2be2ce49da64ee98",
@@ -529603,9 +529821,10 @@
     "player_id": 8477492,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408409+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.544722+00:00"
   },
   {
     "id": "ac34a99f32b7cdc4",
@@ -529623,9 +529842,10 @@
     "player_id": 8477492,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408412+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-22T16:32:42.544725+00:00"
   },
   {
     "id": "2d9f6bb2d21d1d7a",
@@ -529643,9 +529863,10 @@
     "player_id": 8480039,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408414+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.544728+00:00"
   },
   {
     "id": "4f4bcebb877df5b0",
@@ -529663,9 +529884,10 @@
     "player_id": 8480039,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408417+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.544731+00:00"
   },
   {
     "id": "7b58ad596fecbad7",
@@ -529683,9 +529905,10 @@
     "player_id": 8480039,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408419+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.544735+00:00"
   },
   {
     "id": "64b26975c1103eb8",
@@ -529703,9 +529926,10 @@
     "player_id": 8475754,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408422+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.544738+00:00"
   },
   {
     "id": "16a106365353c687",
@@ -529723,9 +529947,10 @@
     "player_id": 8475754,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408425+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.544740+00:00"
   },
   {
     "id": "6c8ce41c3a5d2e90",
@@ -529743,9 +529968,10 @@
     "player_id": 8475754,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408427+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.544743+00:00"
   },
   {
     "id": "3b5a439db012d07e",
@@ -529763,9 +529989,10 @@
     "player_id": 8478038,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408431+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.544746+00:00"
   },
   {
     "id": "d8784efb73ae2f47",
@@ -529783,9 +530010,10 @@
     "player_id": 8478038,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408434+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.544749+00:00"
   },
   {
     "id": "f4e4d1a6ca11d477",
@@ -529803,9 +530031,10 @@
     "player_id": 8478038,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408437+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.544752+00:00"
   },
   {
     "id": "6ff9caeedb0becd9",
@@ -529823,9 +530052,10 @@
     "player_id": 8474586,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408441+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.544755+00:00"
   },
   {
     "id": "0af6bba0c32a89f8",
@@ -529843,9 +530073,10 @@
     "player_id": 8474586,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408444+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.544757+00:00"
   },
   {
     "id": "492193edc6bff247",
@@ -529863,9 +530094,10 @@
     "player_id": 8474586,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408446+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.544760+00:00"
   },
   {
     "id": "2cf563700816ca5d",
@@ -529883,9 +530115,10 @@
     "player_id": 8482665,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408449+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.544762+00:00"
   },
   {
     "id": "8c625a9ff190493f",
@@ -529903,9 +530136,10 @@
     "player_id": 8482665,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408451+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.544765+00:00"
   },
   {
     "id": "57df4e0157a2e475",
@@ -529923,9 +530157,10 @@
     "player_id": 8482665,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408454+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.544767+00:00"
   },
   {
     "id": "d09a6afd19a2e2c7",
@@ -530003,9 +530238,10 @@
     "player_id": 8477955,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408465+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.544776+00:00"
   },
   {
     "id": "7fa31ea98cf1da1b",
@@ -530023,9 +530259,10 @@
     "player_id": 8477955,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408467+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.544778+00:00"
   },
   {
     "id": "2d169d83fa4cba61",
@@ -530043,9 +530280,10 @@
     "player_id": 8477955,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408469+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.544781+00:00"
   },
   {
     "id": "525d2a45ee832c5a",
@@ -530123,9 +530361,10 @@
     "player_id": 8484996,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408481+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 27,
+    "verified_at": "2026-12-22T16:32:42.544789+00:00"
   },
   {
     "id": "3efbbeb3183bebf3",
@@ -530143,9 +530382,10 @@
     "player_id": 8484996,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408483+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 27,
+    "verified_at": "2026-12-22T16:32:42.544792+00:00"
   },
   {
     "id": "00e4439d36e6bffc",
@@ -530163,9 +530403,10 @@
     "player_id": 8475831,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408487+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 28,
+    "verified_at": "2026-12-22T16:32:42.544796+00:00"
   },
   {
     "id": "22211984e57c4d76",
@@ -530183,9 +530424,10 @@
     "player_id": 8475831,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408490+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 28,
+    "verified_at": "2026-12-22T16:32:42.544799+00:00"
   },
   {
     "id": "b09709a1f47f803c",
@@ -530203,9 +530445,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408493+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641002+00:00"
   },
   {
     "id": "275f26dbade6ff3a",
@@ -530223,9 +530466,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408495+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641023+00:00"
   },
   {
     "id": "67347a7468451e2b",
@@ -530243,9 +530487,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408498+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.641027+00:00"
   },
   {
     "id": "4c473732d030c607",
@@ -530263,9 +530508,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408501+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.641030+00:00"
   },
   {
     "id": "5bbb664631ed43fd",
@@ -530283,9 +530529,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408504+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.641032+00:00"
   },
   {
     "id": "d4f88d9c437b441a",
@@ -530303,9 +530550,10 @@
     "player_id": 8479318,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408507+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641039+00:00"
   },
   {
     "id": "7a4001cc0fc49a88",
@@ -530323,9 +530571,10 @@
     "player_id": 8479318,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408510+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641043+00:00"
   },
   {
     "id": "4060d58b08ccb819",
@@ -530343,9 +530592,10 @@
     "player_id": 8479318,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408513+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.641047+00:00"
   },
   {
     "id": "4db514c8e55aff90",
@@ -530363,9 +530613,10 @@
     "player_id": 8477939,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408517+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641050+00:00"
   },
   {
     "id": "bc17f78122bc2388",
@@ -530383,9 +530634,10 @@
     "player_id": 8477939,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408520+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641053+00:00"
   },
   {
     "id": "764015e328e6167b",
@@ -530403,9 +530655,10 @@
     "player_id": 8477939,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408522+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.641057+00:00"
   },
   {
     "id": "a803820acea719e1",
@@ -530423,9 +530676,10 @@
     "player_id": 8478458,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408525+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641060+00:00"
   },
   {
     "id": "fad2a62c27613e88",
@@ -530443,9 +530697,10 @@
     "player_id": 8478458,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408527+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641062+00:00"
   },
   {
     "id": "39b4c9e00db12ce2",
@@ -530463,9 +530718,10 @@
     "player_id": 8478458,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408530+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.641066+00:00"
   },
   {
     "id": "1ee9d0d59fb55f55",
@@ -530483,9 +530739,10 @@
     "player_id": 8480893,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408533+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641069+00:00"
   },
   {
     "id": "24c6a67a9d856158",
@@ -530503,9 +530760,10 @@
     "player_id": 8480893,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408536+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641102+00:00"
   },
   {
     "id": "2b1318b5eb221efc",
@@ -530523,9 +530781,10 @@
     "player_id": 8480893,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408539+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.641109+00:00"
   },
   {
     "id": "8e012eda128c658e",
@@ -530543,9 +530802,10 @@
     "player_id": 8484158,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408542+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641114+00:00"
   },
   {
     "id": "91452cc75b10910e",
@@ -530563,9 +530823,10 @@
     "player_id": 8484158,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408546+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641119+00:00"
   },
   {
     "id": "c9ce442474e584b7",
@@ -530583,9 +530844,10 @@
     "player_id": 8484158,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408549+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.641123+00:00"
   },
   {
     "id": "66ff56feef0d9ece",
@@ -530603,9 +530865,10 @@
     "player_id": 8477949,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408551+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641129+00:00"
   },
   {
     "id": "ec447e8bd627b181",
@@ -530623,9 +530886,10 @@
     "player_id": 8477949,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408554+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.641136+00:00"
   },
   {
     "id": "76d773112602774b",
@@ -530643,9 +530907,10 @@
     "player_id": 8477949,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408556+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641142+00:00"
   },
   {
     "id": "ba0cb69062a08964",
@@ -530723,9 +530988,10 @@
     "player_id": 8484873,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408568+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641154+00:00"
   },
   {
     "id": "15cf64cd871a2e4a",
@@ -530743,9 +531009,10 @@
     "player_id": 8484873,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408570+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641157+00:00"
   },
   {
     "id": "7fc472f09e86979c",
@@ -530763,9 +531030,10 @@
     "player_id": 8484873,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408574+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.641161+00:00"
   },
   {
     "id": "1e7f8fd42e7c015c",
@@ -530843,9 +531111,10 @@
     "player_id": 8484186,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408598+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.641169+00:00"
   },
   {
     "id": "d1e1b57a0bc03d35",
@@ -530863,9 +531132,10 @@
     "player_id": 8484186,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408600+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.641172+00:00"
   },
   {
     "id": "988fe5fd7ab1b61a",
@@ -530883,9 +531153,10 @@
     "player_id": 8484186,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408603+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.641175+00:00"
   },
   {
     "id": "8bd378b7e6a69894",
@@ -530903,9 +531174,10 @@
     "player_id": 8476932,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408606+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641179+00:00"
   },
   {
     "id": "71e890a4a63f00ec",
@@ -530923,9 +531195,10 @@
     "player_id": 8476932,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408608+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 0,
+    "verified_at": "2026-12-22T16:32:42.641183+00:00"
   },
   {
     "id": "1c6ee61dad8a0cb2",
@@ -530943,9 +531216,10 @@
     "player_id": 8480313,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408611+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 24,
+    "verified_at": "2026-12-22T16:32:42.641186+00:00"
   },
   {
     "id": "9c0fb793ec3ac7af",
@@ -530963,9 +531237,10 @@
     "player_id": 8480313,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.408615+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 24,
+    "verified_at": "2026-12-22T16:32:42.641190+00:00"
   },
   {
     "id": "dea95655fe7275e5",
@@ -534102,9 +534377,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409074+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.641218+00:00"
   },
   {
     "id": "08747f8dbc3ae0e9",
@@ -534121,9 +534397,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409078+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.641222+00:00"
   },
   {
     "id": "0ea7ddfd77565399",
@@ -534140,9 +534417,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409082+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.641225+00:00"
   },
   {
     "id": "1cab9352478b36d6",
@@ -534159,9 +534437,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409086+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.641227+00:00"
   },
   {
     "id": "a7306b37b664635d",
@@ -534178,9 +534457,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409091+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.641231+00:00"
   },
   {
     "id": "25d90c0479ec55f5",
@@ -534197,9 +534477,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.409096+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.641234+00:00"
   },
   {
     "id": "da9b18871e730e15",
@@ -534216,9 +534497,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.409098+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.641237+00:00"
   },
   {
     "id": "3ba40c148b85c723",
@@ -534235,9 +534517,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.409101+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.641243+00:00"
   },
   {
     "id": "6e16c96b64f3e819",
@@ -534254,9 +534537,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.409104+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.641247+00:00"
   },
   {
     "id": "b7de073d74c380c4",
@@ -534413,9 +534697,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409129+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.641252+00:00"
   },
   {
     "id": "ef0ec60bebf8d928",
@@ -534438,9 +534723,10 @@
     "player_id": null,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409133+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-22T16:32:42.641255+00:00"
   },
   {
     "id": "b164923ceabcb093",
@@ -534462,9 +534748,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.409136+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.641258+00:00"
   },
   {
     "id": "72466c6c1c7a5576",
@@ -534486,9 +534773,10 @@
     "player_id": null,
     "date_key": "2026-12-21",
     "logged_at": "2026-12-20T15:05:05.409138+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.641260+00:00"
   },
   {
     "id": "06c088fd642c903b",
@@ -534556,9 +534844,10 @@
     "player_id": 8482116,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409149+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.641267+00:00"
   },
   {
     "id": "64b6152ade829594",
@@ -534575,9 +534864,10 @@
     "player_id": 8481596,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409154+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.641270+00:00"
   },
   {
     "id": "c488d85e11d53165",
@@ -534613,9 +534903,10 @@
     "player_id": 8479987,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409163+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-22T16:32:42.641279+00:00"
   },
   {
     "id": "5d21109210eb04c5",
@@ -534632,9 +534923,10 @@
     "player_id": 8479337,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409166+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.641284+00:00"
   },
   {
     "id": "c36a7376569807e8",
@@ -534670,9 +534962,10 @@
     "player_id": 8476453,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409172+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.641293+00:00"
   },
   {
     "id": "a9ff25964e181da5",
@@ -534689,9 +534982,10 @@
     "player_id": 8482097,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409178+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-22T16:32:42.641299+00:00"
   },
   {
     "id": "a58c799adee522e7",
@@ -534708,9 +535002,10 @@
     "player_id": 8480839,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409180+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-22T16:32:42.641304+00:00"
   },
   {
     "id": "4db11ff60c3ecc2a",
@@ -534727,9 +535022,10 @@
     "player_id": 8478550,
     "date_key": "2026-12-20",
     "logged_at": "2026-12-20T15:05:05.409183+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-22T16:32:42.641307+00:00"
   },
   {
     "id": "ee27d637e93e3eab",
@@ -547640,6 +547936,641 @@
     "player_id": 8476316,
     "date_key": "2026-12-23",
     "logged_at": "2026-12-21T18:40:51.200119+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "810446644513686d",
+    "scanner": "team_total",
+    "subject": "STL Under 4.5 Goals",
+    "match": "STL @ FLA",
+    "market": "STL Under 4.5 Goals",
+    "value": 76,
+    "detail": "proj 3.29 goals",
+    "line": 4.5,
+    "direction": "under",
+    "game_id": 2026020586,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": null,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.626286+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "b7e205f8e2e156e2",
+    "scanner": "anytime_goal",
+    "subject": "Matthew Tkachuk Anytime Goal",
+    "match": "STL @ FLA",
+    "market": "Matthew Tkachuk Anytime Goal",
+    "value": 32,
+    "detail": "FLA \u00b7 L",
+    "line": null,
+    "direction": "over",
+    "game_id": 2026020586,
+    "game_date": "2026-12-22",
+    "is_home": true,
+    "player_id": 8479314,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.626333+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "87ea6d565a723363",
+    "scanner": "to_record_point",
+    "subject": "Matthew Tkachuk Over 0.5 Points",
+    "match": "STL @ FLA",
+    "market": "Matthew Tkachuk Over 0.5 Points",
+    "value": 81,
+    "detail": "FLA \u00b7 L",
+    "line": null,
+    "direction": "over",
+    "game_id": 2026020586,
+    "game_date": "2026-12-22",
+    "is_home": true,
+    "player_id": 8479314,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.626338+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "6d8bd2300fec00ea",
+    "scanner": "shots_on_goal",
+    "subject": "Matthew Tkachuk Over 1.5 SOG",
+    "match": "STL @ FLA",
+    "market": "Matthew Tkachuk Over 1.5 SOG",
+    "value": 77,
+    "detail": "FLA \u00b7 L \u00b7 proj 2.8 SOG",
+    "line": 1.5,
+    "direction": "over",
+    "game_id": 2026020586,
+    "game_date": "2026-12-22",
+    "is_home": true,
+    "player_id": 8479314,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.626342+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "d29aba8ba25e8bef",
+    "scanner": "team_total",
+    "subject": "CBJ Under 3.5 Goals",
+    "match": "CBJ @ PHI",
+    "market": "CBJ Under 3.5 Goals",
+    "value": 75,
+    "detail": "proj 2.52 goals",
+    "line": 3.5,
+    "direction": "under",
+    "game_id": 2026020587,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": null,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.626373+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "40597af325b3e511",
+    "scanner": "team_total",
+    "subject": "VGK Over 1.5 Goals",
+    "match": "CAR @ VGK",
+    "market": "VGK Over 1.5 Goals",
+    "value": 76,
+    "detail": "proj 2.75 goals",
+    "line": 1.5,
+    "direction": "over",
+    "game_id": 2026020589,
+    "game_date": "2026-12-22",
+    "is_home": true,
+    "player_id": null,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.626467+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "7e30ef6485da8f81",
+    "scanner": "team_total",
+    "subject": "CAR Over 1.5 Goals",
+    "match": "CAR @ VGK",
+    "market": "CAR Over 1.5 Goals",
+    "value": 87,
+    "detail": "proj 3.56 goals",
+    "line": 1.5,
+    "direction": "over",
+    "game_id": 2026020589,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": null,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.626475+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "b7f4b0465633100a",
+    "scanner": "team_total",
+    "subject": "CAR Under 5.0 Goals",
+    "match": "CAR @ VGK",
+    "market": "CAR Under 5.0 Goals",
+    "value": 85,
+    "detail": "proj 3.56 goals",
+    "line": 5.0,
+    "direction": "under",
+    "game_id": 2026020589,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": null,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.626479+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "af7c7e297d6c096b",
+    "scanner": "team_total",
+    "subject": "STL Over 1.5 Goals",
+    "match": "STL @ TBL",
+    "market": "STL Over 1.5 Goals",
+    "value": 78,
+    "detail": "proj 2.86 goals",
+    "line": 1.5,
+    "direction": "over",
+    "game_id": 2026020590,
+    "game_date": "2026-12-23",
+    "is_home": false,
+    "player_id": null,
+    "date_key": "2026-12-23",
+    "logged_at": "2026-12-22T16:31:33.626528+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "0f9971713761f60d",
+    "scanner": "team_total",
+    "subject": "STL Under 4.0 Goals",
+    "match": "STL @ TBL",
+    "market": "STL Under 4.0 Goals",
+    "value": 84,
+    "detail": "proj 2.86 goals",
+    "line": 4.0,
+    "direction": "under",
+    "game_id": 2026020590,
+    "game_date": "2026-12-23",
+    "is_home": false,
+    "player_id": null,
+    "date_key": "2026-12-23",
+    "logged_at": "2026-12-22T16:31:33.626532+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "4b6d06460de33146",
+    "scanner": "real_streak",
+    "subject": "STL",
+    "match": "STL @ FLA",
+    "market": "Real Streak vs FLA",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      5,
+      5,
+      7
+    ],
+    "line": null,
+    "game_id": 2026020586,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": null,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627056+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "15697ab4ac16fe64",
+    "scanner": "real_streak",
+    "subject": "CBJ",
+    "match": "CBJ @ PHI",
+    "market": "Real Streak vs PHI",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      4,
+      6,
+      4
+    ],
+    "line": null,
+    "game_id": 2026020587,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": null,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627062+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "77621bd2ae793e20",
+    "scanner": "real_streak",
+    "subject": "STL",
+    "match": "STL @ TBL",
+    "market": "Real Streak vs TBL",
+    "value": 3,
+    "detail": "is_home=False",
+    "streak_games": [
+      5,
+      5,
+      7
+    ],
+    "line": null,
+    "game_id": 2026020590,
+    "game_date": "2026-12-23",
+    "is_home": false,
+    "player_id": null,
+    "date_key": "2026-12-23",
+    "logged_at": "2026-12-22T16:31:33.627066+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e8edcd3814be7f76",
+    "scanner": "real_streak",
+    "subject": "CBJ",
+    "match": "CBJ vs MTL",
+    "market": "Real Streak vs MTL",
+    "value": 3,
+    "detail": "is_home=True",
+    "streak_games": [
+      4,
+      6,
+      4
+    ],
+    "line": null,
+    "game_id": 2026020594,
+    "game_date": "2026-12-23",
+    "is_home": true,
+    "player_id": null,
+    "date_key": "2026-12-23",
+    "logged_at": "2026-12-22T16:31:33.627082+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "222737fce3ffa034",
+    "scanner": "sog_hot_form",
+    "subject": "Ryan Leonard",
+    "match": "WSH @ TOR",
+    "market": "Ryan Leonard SOG Hot Form vs TOR",
+    "value": 3.4,
+    "detail": "WSH \u00b7 R \u00b7 is_home=False",
+    "line": null,
+    "game_id": 2026020585,
+    "game_date": "2026-12-21",
+    "is_home": false,
+    "player_id": 8484186,
+    "date_key": "2026-12-21",
+    "logged_at": "2026-12-22T16:31:33.627096+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "767949ea5dd02f17",
+    "scanner": "sog_hot_form",
+    "subject": "Cole Hutson",
+    "match": "WSH @ TOR",
+    "market": "Cole Hutson SOG Hot Form vs TOR",
+    "value": 3.0,
+    "detail": "WSH \u00b7 D \u00b7 is_home=False",
+    "line": null,
+    "game_id": 2026020585,
+    "game_date": "2026-12-21",
+    "is_home": false,
+    "player_id": 8484873,
+    "date_key": "2026-12-21",
+    "logged_at": "2026-12-22T16:31:33.627102+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e66dcbbb1106ee0b",
+    "scanner": "sog_hot_form",
+    "subject": "Brady Tkachuk",
+    "match": "FLA vs STL",
+    "market": "Brady Tkachuk SOG Hot Form vs STL",
+    "value": 3.0,
+    "detail": "FLA \u00b7 L \u00b7 is_home=True",
+    "line": null,
+    "game_id": 2026020586,
+    "game_date": "2026-12-22",
+    "is_home": true,
+    "player_id": 8480801,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627108+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "bb49afa50a5e9e01",
+    "scanner": "sog_hot_form",
+    "subject": "Matthew Tkachuk",
+    "match": "FLA vs STL",
+    "market": "Matthew Tkachuk SOG Hot Form vs STL",
+    "value": 3.0,
+    "detail": "FLA \u00b7 L \u00b7 is_home=True",
+    "line": null,
+    "game_id": 2026020586,
+    "game_date": "2026-12-22",
+    "is_home": true,
+    "player_id": 8479314,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627112+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "03dcff8a8420b80f",
+    "scanner": "sog_hot_form",
+    "subject": "Jimmy Snuggerud",
+    "match": "STL @ FLA",
+    "market": "Jimmy Snuggerud SOG Hot Form vs FLA",
+    "value": 3.2,
+    "detail": "STL \u00b7 R \u00b7 is_home=False",
+    "line": null,
+    "game_id": 2026020586,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": 8483516,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627118+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "8b681efccaa3fe32",
+    "scanner": "sog_hot_form",
+    "subject": "Sebastian Aho",
+    "match": "CAR @ VGK",
+    "market": "Sebastian Aho SOG Hot Form vs VGK",
+    "value": 3.2,
+    "detail": "CAR \u00b7 C \u00b7 is_home=False",
+    "line": null,
+    "game_id": 2026020589,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": 8478427,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627126+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "27a0a5e495c6af3c",
+    "scanner": "sog_hot_form",
+    "subject": "Andrei Svechnikov",
+    "match": "CAR @ VGK",
+    "market": "Andrei Svechnikov SOG Hot Form vs VGK",
+    "value": 3.4,
+    "detail": "CAR \u00b7 R \u00b7 is_home=False",
+    "line": null,
+    "game_id": 2026020589,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": 8480830,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627131+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "e127507567c358cb",
+    "scanner": "sog_hot_form",
+    "subject": "Jimmy Snuggerud",
+    "match": "STL @ TBL",
+    "market": "Jimmy Snuggerud SOG Hot Form vs TBL",
+    "value": 3.2,
+    "detail": "STL \u00b7 R \u00b7 is_home=False",
+    "line": null,
+    "game_id": 2026020590,
+    "game_date": "2026-12-23",
+    "is_home": false,
+    "player_id": 8483516,
+    "date_key": "2026-12-23",
+    "logged_at": "2026-12-22T16:31:33.627137+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "34b029a443f589a7",
+    "scanner": "sog_real_streak",
+    "subject": "Kirill Marchenko",
+    "match": "TOR vs WSH",
+    "market": "Kirill Marchenko SOG Real Streak vs WSH",
+    "value": 3,
+    "detail": "TOR \u00b7 R \u00b7 is_home=True",
+    "streak_games": [
+      2,
+      2,
+      2
+    ],
+    "line": null,
+    "game_id": 2026020585,
+    "game_date": "2026-12-21",
+    "is_home": true,
+    "player_id": 8480893,
+    "date_key": "2026-12-21",
+    "logged_at": "2026-12-22T16:31:33.627169+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "bd49fa721103eb09",
+    "scanner": "sog_real_streak",
+    "subject": "Ryan Leonard",
+    "match": "WSH @ TOR",
+    "market": "Ryan Leonard SOG Real Streak vs TOR",
+    "value": 3,
+    "detail": "WSH \u00b7 R \u00b7 is_home=False",
+    "streak_games": [
+      2,
+      4,
+      5
+    ],
+    "line": null,
+    "game_id": 2026020585,
+    "game_date": "2026-12-21",
+    "is_home": false,
+    "player_id": 8484186,
+    "date_key": "2026-12-21",
+    "logged_at": "2026-12-22T16:31:33.627173+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "33fc6b9fe8c3d9af",
+    "scanner": "sog_real_streak",
+    "subject": "Adam Fantilli",
+    "match": "CBJ @ PHI",
+    "market": "Adam Fantilli SOG Real Streak vs PHI",
+    "value": 3,
+    "detail": "CBJ \u00b7 C \u00b7 is_home=False",
+    "streak_games": [
+      3,
+      5,
+      3
+    ],
+    "line": null,
+    "game_id": 2026020587,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": 8484166,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627185+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "5e267f8652e3daff",
+    "scanner": "sog_real_streak",
+    "subject": "Adam Fantilli",
+    "match": "CBJ vs MTL",
+    "market": "Adam Fantilli SOG Real Streak vs MTL",
+    "value": 3,
+    "detail": "CBJ \u00b7 C \u00b7 is_home=True",
+    "streak_games": [
+      3,
+      5,
+      3
+    ],
+    "line": null,
+    "game_id": 2026020594,
+    "game_date": "2026-12-23",
+    "is_home": true,
+    "player_id": 8484166,
+    "date_key": "2026-12-23",
+    "logged_at": "2026-12-22T16:31:33.627210+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "5f749036ee5eaa95",
+    "scanner": "sog_real_streak",
+    "subject": "Kirill Marchenko",
+    "match": "TOR @ DET",
+    "market": "Kirill Marchenko SOG Real Streak vs DET",
+    "value": 3,
+    "detail": "TOR \u00b7 R \u00b7 is_home=False",
+    "streak_games": [
+      2,
+      2,
+      2
+    ],
+    "line": null,
+    "game_id": 2026020595,
+    "game_date": "2026-12-23",
+    "is_home": false,
+    "player_id": 8480893,
+    "date_key": "2026-12-23",
+    "logged_at": "2026-12-22T16:31:33.627219+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "4a992fead0f0680b",
+    "scanner": "saves_hot_form",
+    "subject": "Joseph Woll",
+    "match": "PHI vs CBJ",
+    "market": "Joseph Woll Saves Hot Form vs CBJ",
+    "value": 28.0,
+    "detail": "PHI \u00b7 G \u00b7 is_home=True",
+    "line": null,
+    "game_id": 2026020587,
+    "game_date": "2026-12-22",
+    "is_home": true,
+    "player_id": 8479361,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627246+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "09520e1879438f1a",
+    "scanner": "sog_under_streak",
+    "subject": "Nick Schmaltz",
+    "match": "UTA @ VAN",
+    "market": "Nick Schmaltz SOG Under Streak vs VAN",
+    "value": 3,
+    "detail": "UTA \u00b7 C \u00b7 is_home=False",
+    "streak_games": [
+      1,
+      1,
+      1
+    ],
+    "line": null,
+    "game_id": 2026020588,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": 8477951,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627271+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "534c9eeaa0a02f02",
+    "scanner": "sog_under_streak",
+    "subject": "Mark Jankowski",
+    "match": "CAR @ VGK",
+    "market": "Mark Jankowski SOG Under Streak vs VGK",
+    "value": 3,
+    "detail": "CAR \u00b7 L \u00b7 is_home=False",
+    "streak_games": [
+      0,
+      1,
+      0
+    ],
+    "line": null,
+    "game_id": 2026020589,
+    "game_date": "2026-12-22",
+    "is_home": false,
+    "player_id": 8476873,
+    "date_key": "2026-12-22",
+    "logged_at": "2026-12-22T16:31:33.627277+00:00",
     "status": "pending",
     "result": null,
     "actual": null
