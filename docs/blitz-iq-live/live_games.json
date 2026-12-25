@@ -1,5 +1,38 @@
 {
-  "generated": "2026-12-24T22:19:52.112563+00:00",
-  "total_live": 0,
-  "games": []
+  "generated": "2026-12-25T02:39:38.180020+00:00",
+  "total_live": 1,
+  "games": [
+    {
+      "game_id": "401873140",
+      "home_id": "21",
+      "away_id": "34",
+      "home_team": "Philadelphia Eagles",
+      "away_team": "Houston Texans",
+      "home_score": 7.0,
+      "away_score": 10.0,
+      "period": 2,
+      "display_clock": "0:00",
+      "status": "Halftime",
+      "elapsed_minute": 30.0,
+      "minutes_remaining": 30.0,
+      "next_score": {
+        "home": 41,
+        "away": 59
+      },
+      "game_total_pace": {
+        "prob": 40,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Game Total Under",
+        "prob": 60,
+        "qualifies": false
+      },
+      "pregame_projection": {
+        "exp_home": 17.2,
+        "exp_away": 21.5,
+        "exp_total": 38.8
+      }
+    }
+  ]
 }
