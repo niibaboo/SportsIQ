@@ -57686,9 +57686,10 @@
     "match_date": "2026-12-22T18:45:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038467+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:39.137371+00:00"
   },
   {
     "id": "a66f0047430ade73",
@@ -57706,9 +57707,10 @@
     "match_date": "2026-12-22T18:45:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038470+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-27T17:09:39.644357+00:00"
   },
   {
     "id": "ab52b32707686813",
@@ -57726,9 +57728,10 @@
     "match_date": "2026-12-22T18:30:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038475+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:39.945142+00:00"
   },
   {
     "id": "3fa74c6a925c6fdb",
@@ -57746,9 +57749,10 @@
     "match_date": "2026-12-22T18:30:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038478+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-27T17:09:40.468938+00:00"
   },
   {
     "id": "b96642e34b3deda1",
@@ -57766,9 +57770,10 @@
     "match_date": "2026-12-22T18:30:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038481+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 7,
+    "verified_at": "2026-12-27T17:09:40.822682+00:00"
   },
   {
     "id": "8214de02bf569b7f",
@@ -57786,9 +57791,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038484+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-27T17:09:41.171840+00:00"
   },
   {
     "id": "19c24637f3927de5",
@@ -57806,9 +57812,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038487+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-27T17:09:41.475737+00:00"
   },
   {
     "id": "8617dbc530a3b16e",
@@ -57826,9 +57833,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038490+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:41.735842+00:00"
   },
   {
     "id": "bf37031257b574d5",
@@ -57846,9 +57854,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038493+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:42.022037+00:00"
   },
   {
     "id": "68cdeecade724782",
@@ -57866,9 +57875,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038497+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-27T17:09:42.401655+00:00"
   },
   {
     "id": "3a9d08d1de92941a",
@@ -57886,9 +57896,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038507+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-27T17:09:42.770431+00:00"
   },
   {
     "id": "d563e793c75ef868",
@@ -57906,9 +57917,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038510+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 6,
+    "verified_at": "2026-12-27T17:09:43.322685+00:00"
   },
   {
     "id": "2af8e99d5868b264",
@@ -57926,9 +57938,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038512+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 2,
+    "verified_at": "2026-12-27T17:09:43.680925+00:00"
   },
   {
     "id": "6bca2a68219d3895",
@@ -57946,9 +57959,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038516+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 8,
+    "verified_at": "2026-12-27T17:09:43.969028+00:00"
   },
   {
     "id": "cdeaedee7447c7eb",
@@ -57966,9 +57980,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038519+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-27T17:09:44.309440+00:00"
   },
   {
     "id": "2875e282bf3a8afe",
@@ -57986,9 +58001,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038521+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:44.777624+00:00"
   },
   {
     "id": "1ea4ee6606f25dd1",
@@ -58006,9 +58022,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038524+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 9,
+    "verified_at": "2026-12-27T17:09:45.405236+00:00"
   },
   {
     "id": "8187bfb13bb7f72f",
@@ -58026,9 +58043,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038528+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1,
+    "verified_at": "2026-12-27T17:09:46.072570+00:00"
   },
   {
     "id": "f31e3b684ae26949",
@@ -58046,9 +58064,10 @@
     "match_date": "2026-12-22T18:45:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038532+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:47.004644+00:00"
   },
   {
     "id": "174d9d356dccc280",
@@ -58066,9 +58085,10 @@
     "match_date": "2026-12-22T18:30:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038534+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-27T17:09:47.494856+00:00"
   },
   {
     "id": "b240234f49b05591",
@@ -58086,9 +58106,10 @@
     "match_date": "2026-12-22T18:45:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038538+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-27T17:09:47.834921+00:00"
   },
   {
     "id": "978d324c991ab25d",
@@ -58106,9 +58127,10 @@
     "match_date": "2026-12-22T18:45:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038541+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-27T17:09:48.130998+00:00"
   },
   {
     "id": "0ce9410ebeb43f29",
@@ -58126,9 +58148,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038543+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-27T17:09:48.528849+00:00"
   },
   {
     "id": "aa4d56fb010d872b",
@@ -58152,9 +58175,10 @@
     "match_date": "2026-12-22T18:45:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038547+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:48.894432+00:00"
   },
   {
     "id": "51d621956d34b142",
@@ -58177,9 +58201,10 @@
     "match_date": "2026-12-22T18:45:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038550+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-27T17:09:49.283352+00:00"
   },
   {
     "id": "4c47cc4af5c9928f",
@@ -58202,9 +58227,10 @@
     "match_date": "2026-12-22T18:15:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038552+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-27T17:09:49.962833+00:00"
   },
   {
     "id": "c2b2f4a0d30eb832",
@@ -58250,9 +58276,10 @@
     "match_date": "2026-12-22T18:45:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038558+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-27T17:09:51.772275+00:00"
   },
   {
     "id": "23dbd54be3d9e6d8",
@@ -58275,9 +58302,10 @@
     "match_date": "2026-12-22T18:45:00.000Z",
     "date_key": "2026-12-22",
     "logged_at": "2026-12-22T17:45:44.038562+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:52.112360+00:00"
   },
   {
     "id": "8e0bfc0f2c97922e",
@@ -58295,9 +58323,10 @@
     "match_date": "2026-12-23T18:30:00.000Z",
     "date_key": "2026-12-23",
     "logged_at": "2026-12-23T17:39:47.459183+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 2,
+    "verified_at": "2026-12-27T17:09:52.596095+00:00"
   },
   {
     "id": "1470b5bdc20385ef",
@@ -58315,9 +58344,10 @@
     "match_date": "2026-12-23T18:30:00.000Z",
     "date_key": "2026-12-23",
     "logged_at": "2026-12-23T17:39:47.459218+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 3,
+    "verified_at": "2026-12-27T17:09:53.665161+00:00"
   },
   {
     "id": "6def34a2a8e8f7af",
@@ -58335,9 +58365,10 @@
     "match_date": "2026-12-23T18:30:00.000Z",
     "date_key": "2026-12-23",
     "logged_at": "2026-12-23T17:39:47.459223+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-27T17:09:54.031700+00:00"
   },
   {
     "id": "bbdd567ea4f0c120",
@@ -58355,9 +58386,10 @@
     "match_date": "2026-12-23T18:30:00.000Z",
     "date_key": "2026-12-23",
     "logged_at": "2026-12-23T17:39:47.459228+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 5,
+    "verified_at": "2026-12-27T17:09:54.290791+00:00"
   },
   {
     "id": "b5d532fd8d77f359",
@@ -58375,9 +58407,10 @@
     "match_date": "2026-12-23T18:30:00.000Z",
     "date_key": "2026-12-23",
     "logged_at": "2026-12-23T17:39:47.459231+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:54.673744+00:00"
   },
   {
     "id": "0e657435d6c3c9e4",
@@ -58395,9 +58428,10 @@
     "match_date": "2026-12-23T18:30:00.000Z",
     "date_key": "2026-12-23",
     "logged_at": "2026-12-23T17:39:47.459235+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 9,
+    "verified_at": "2026-12-27T17:09:54.959254+00:00"
   },
   {
     "id": "1c98b6a6bef96aa1",
@@ -58415,9 +58449,10 @@
     "match_date": "2026-12-23T18:30:00.000Z",
     "date_key": "2026-12-23",
     "logged_at": "2026-12-23T17:39:47.459238+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "hit",
+    "actual": 4,
+    "verified_at": "2026-12-27T17:09:55.651674+00:00"
   },
   {
     "id": "ead21dcd28117186",
@@ -60055,6 +60090,92 @@
     "match_date": "2026-12-26T17:00:00.000Z",
     "date_key": "2026-12-26",
     "logged_at": "2026-12-26T16:42:01.040363+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "146338d5ead2d527",
+    "scanner": "team_total",
+    "subject": "L\u00f6wen Frankfurt",
+    "market": "L\u00f6wen Frankfurt Over 1.0 Goals",
+    "value": 59,
+    "detail": "line=1.0",
+    "streak_games": null,
+    "is_home": true,
+    "league": "DEL",
+    "league_id": 16953,
+    "home_name": "L\u00f6wen Frankfurt",
+    "away_name": "K\u00f6lner Haie",
+    "match_date": "2026-12-27T18:00:00.000Z",
+    "date_key": "2026-12-27",
+    "logged_at": "2026-12-27T17:09:26.725233+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "5028f86f52aa9763",
+    "scanner": "team_total",
+    "subject": "K\u00f6lner Haie",
+    "market": "K\u00f6lner Haie Over 1.5 Goals",
+    "value": 62,
+    "detail": "line=1.5",
+    "streak_games": null,
+    "is_home": false,
+    "league": "DEL",
+    "league_id": 16953,
+    "home_name": "L\u00f6wen Frankfurt",
+    "away_name": "K\u00f6lner Haie",
+    "match_date": "2026-12-27T18:00:00.000Z",
+    "date_key": "2026-12-27",
+    "logged_at": "2026-12-27T17:09:26.725268+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "fbb804dde1bd32d8",
+    "scanner": "game_total",
+    "subject": "L\u00f6wen Frankfurt vs K\u00f6lner Haie",
+    "market": "Game Over 2.5 Total Goals",
+    "value": 77,
+    "detail": "line=2.5",
+    "streak_games": null,
+    "is_home": null,
+    "league": "DEL",
+    "league_id": 16953,
+    "home_name": "L\u00f6wen Frankfurt",
+    "away_name": "K\u00f6lner Haie",
+    "match_date": "2026-12-27T18:00:00.000Z",
+    "date_key": "2026-12-27",
+    "logged_at": "2026-12-27T17:09:26.725275+00:00",
+    "status": "pending",
+    "result": null,
+    "actual": null
+  },
+  {
+    "id": "a45057b486bcde89",
+    "scanner": "under_streak",
+    "subject": "K\u00f6lner Haie",
+    "market": "Under Streak vs L\u00f6wen Frankfurt",
+    "value": 5,
+    "detail": "max=2;p_under=65",
+    "streak_games": [
+      2,
+      2,
+      1,
+      2,
+      1
+    ],
+    "is_home": false,
+    "league": "DEL",
+    "league_id": 16953,
+    "home_name": "L\u00f6wen Frankfurt",
+    "away_name": "K\u00f6lner Haie",
+    "match_date": "2026-12-27T18:00:00.000Z",
+    "date_key": "2026-12-27",
+    "logged_at": "2026-12-27T17:09:26.725282+00:00",
     "status": "pending",
     "result": null,
     "actual": null
