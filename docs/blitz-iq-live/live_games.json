@@ -1,5 +1,70 @@
 {
-  "generated": "2026-12-27T17:03:37.438790+00:00",
-  "total_live": 0,
-  "games": []
+  "generated": "2026-12-27T21:23:40.933568+00:00",
+  "total_live": 2,
+  "games": [
+    {
+      "game_id": "401873149",
+      "home_id": "33",
+      "away_id": "5",
+      "home_team": "Baltimore Ravens",
+      "away_team": "Cleveland Browns",
+      "home_score": 20.0,
+      "away_score": 20.0,
+      "period": 5,
+      "display_clock": "3:25",
+      "status": "3:25 - OT",
+      "elapsed_minute": 66.6,
+      "minutes_remaining": 0,
+      "next_score": {
+        "home": 50,
+        "away": 50
+      },
+      "game_total_pace": {
+        "prob": 0,
+        "status": "Final: Under pregame total"
+      },
+      "model_signal": {
+        "label": "Game Total Under pregame total",
+        "prob": 100,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 19.1,
+        "exp_away": 22.4,
+        "exp_total": 41.4
+      }
+    },
+    {
+      "game_id": "401873152",
+      "home_id": "13",
+      "away_id": "10",
+      "home_team": "Las Vegas Raiders",
+      "away_team": "Tennessee Titans",
+      "home_score": 0.0,
+      "away_score": 0.0,
+      "period": 1,
+      "display_clock": "6:05",
+      "status": "6:05 - 1st",
+      "elapsed_minute": 8.9,
+      "minutes_remaining": 51.1,
+      "next_score": {
+        "home": 47,
+        "away": 53
+      },
+      "game_total_pace": {
+        "prob": 28,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Game Total Under",
+        "prob": 72,
+        "qualifies": true
+      },
+      "pregame_projection": {
+        "exp_home": 24.4,
+        "exp_away": 27.6,
+        "exp_total": 52.0
+      }
+    }
+  ]
 }
