@@ -1,38 +1,5 @@
 {
-  "generated": "2026-12-27T03:20:48.588028+00:00",
-  "total_live": 1,
-  "games": [
-    {
-      "game_id": "401873147",
-      "home_id": "16",
-      "away_id": "28",
-      "home_team": "Minnesota Vikings",
-      "away_team": "Washington Commanders",
-      "home_score": 10.0,
-      "away_score": 10.0,
-      "period": 4,
-      "display_clock": "15:00",
-      "status": "15:00 - 4th",
-      "elapsed_minute": 45.0,
-      "minutes_remaining": 15.0,
-      "next_score": {
-        "home": 50,
-        "away": 50
-      },
-      "game_total_pace": {
-        "prob": 8,
-        "status": "On Pace: Under"
-      },
-      "model_signal": {
-        "label": "Game Total Under",
-        "prob": 92,
-        "qualifies": true
-      },
-      "pregame_projection": {
-        "exp_home": 20.1,
-        "exp_away": 19.9,
-        "exp_total": 40.0
-      }
-    }
-  ]
+  "generated": "2026-12-27T10:30:53.711969+00:00",
+  "total_live": 0,
+  "games": []
 }
