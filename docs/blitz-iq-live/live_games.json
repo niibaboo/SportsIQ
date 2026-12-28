@@ -1,38 +1,5 @@
 {
-  "generated": "2026-12-28T01:26:23.264343+00:00",
-  "total_live": 1,
-  "games": [
-    {
-      "game_id": "401873154",
-      "home_id": "6",
-      "away_id": "30",
-      "home_team": "Dallas Cowboys",
-      "away_team": "Jacksonville Jaguars",
-      "home_score": 0.0,
-      "away_score": 0.0,
-      "period": 1,
-      "display_clock": "14:29",
-      "status": "14:29 - 1st",
-      "elapsed_minute": 0.5,
-      "minutes_remaining": 59.5,
-      "next_score": {
-        "home": 43,
-        "away": 57
-      },
-      "game_total_pace": {
-        "prob": 49,
-        "status": "On Pace: Under"
-      },
-      "model_signal": {
-        "label": "Away Next Score",
-        "prob": 57,
-        "qualifies": false
-      },
-      "pregame_projection": {
-        "exp_home": 21.3,
-        "exp_away": 28.4,
-        "exp_total": 49.7
-      }
-    }
-  ]
+  "generated": "2026-12-28T08:27:42.685654+00:00",
+  "total_live": 0,
+  "games": []
 }
