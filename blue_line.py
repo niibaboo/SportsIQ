@@ -656,14 +656,19 @@ for g in games:
         goalie_a = get_goalie_props(away, home)
 
         def render_props(lst):
-            return "".join([
-                f"<div style='display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:6px 0;border-bottom:1px solid #1e3a6a'>"
-                f"<span style='min-width:120px'>{x['name']} ({x['pos']})"
-                f"{' <span style=\"color:#f87171;font-size:10px\">OUT</span>' if x.get('injury_status')=='OUT' else ''}"
-                f"{' <span style=\"color:#4ade80;font-size:10px\">+USAGE</span>' if x.get('injury_boost') else ''}"
-                f"</span><span style='text-align:right'>Goal {x['any']*100:.0f}% | 1+Pt {x['pts']*100:.0f}% | SOG {x['sog']:.1f} O1.5 {x['o1']*100:.0f}%</span></div>"
-                for x in lst
-            ])
+            rows = []
+            for x in lst:
+                badge = ""
+                if x.get("injury_status") == "OUT":
+                    badge = ' <span style="color:#f87171;font-size:10px">OUT</span>'
+                elif x.get("injury_boost"):
+                    badge = ' <span style="color:#4ade80;font-size:10px">+USAGE</span>'
+                rows.append(
+                    f"<div style='display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:6px 0;border-bottom:1px solid #1e3a6a'>"
+                    f"<span style='min-width:120px'>{x['name']} ({x['pos']}){badge}</span>"
+                    f"<span style='text-align:right'>Goal {x['any']*100:.0f}% | 1+Pt {x['pts']*100:.0f}% | SOG {x['sog']:.1f} O1.5 {x['o1']*100:.0f}%</span></div>"
+                )
+            return "".join(rows)
 
         def render_goalie(lst):
             return "".join([
@@ -871,25 +876,4 @@ goalie_under_panel = render_player_under_panel(
     f"Consecutive games with {SAVES_UNDER_MAX} or fewer saves",
     "goalieunder")
 
-fallback_note = ('<p style="margin:4px 0 0;color:#ffb84e;font-size:12px">⚠️ Early season — projections use last season\'s final standings.</p>') if using_fallback_standings else ""
-
-html = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blue Line v2</title><style>body{{background:#081229;color:#fff;font-family:-apple-system,system-ui,sans-serif;padding:16px;max-width:800px;margin:0 auto}}h1{{color:#4ea1ff;font-size:22px}}</style></head><body><h1>🔵 Blue Line v2 — Sharp Streaks</h1><p style="color:#8aa;font-size:12px">Last: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} | Games: {len(games)}</p>{fallback_note}<p style="margin:4px 0 0"><a href="results/index.html" style="color:#ffeb3b;text-decoration:none;font-size:12px">📊 Results Tracker</a></p>{builder}{streak_panel}{player_streak_panel}{player_under_panel}{goalie_streak_panel}{goalie_under_panel}{cards or '<p>No games today — model ready.</p>'}<p style="font-size:11px;color:#5a6a8a;margin-top:24px">Sharp thresholds applied. Injury stub ready (wire fetch_nhl_injuries). OUT / +USAGE tags on props when active.</p></body></html>"""
-
-import os as _os
-_os.makedirs("docs/blue-line", exist_ok=True)
-with open("docs/blue-line/index.html", "w") as f:
-    f.write(html)
-
-try:
-    import results_tracker_blue_line
-    results_tracker_blue_line.run_results_tracker(
-        all_legs, hot_form_entries, real_streak_entries,
-        player_hot_form_entries, player_real_streak_entries,
-        goalie_hot_form_entries, goalie_real_streak_entries,
-        under_streak_entries=under_streak_entries,
-        player_under_entries=player_under_entries, goalie_under_entries=goalie_under_entries,
-    )
-except Exception as e:
-    print(f"[!] Results tracker failed, but the rest of this run succeeded: {e}", file=sys.stderr)
-
-print(f"Done {len(games)}")
+fallback_note = ('<p style="margin:4px 0 0;color:#ffb84e;font-size:12px">⚠️ Early season — projections use last season\'s final standings.</p>') if
