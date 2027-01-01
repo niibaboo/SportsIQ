@@ -1,5 +1,38 @@
 {
-  "generated": "2026-12-31T20:02:47.271185+00:00",
-  "total_live": 0,
-  "games": []
+  "generated": "2027-01-01T01:21:12.646330+00:00",
+  "total_live": 1,
+  "games": [
+    {
+      "game_id": "401873156",
+      "home_id": "4",
+      "away_id": "33",
+      "home_team": "Cincinnati Bengals",
+      "away_team": "Baltimore Ravens",
+      "home_score": 0.0,
+      "away_score": 0.0,
+      "period": 1,
+      "display_clock": "11:29",
+      "status": "11:29 - 1st",
+      "elapsed_minute": 3.5,
+      "minutes_remaining": 56.5,
+      "next_score": {
+        "home": 50,
+        "away": 50
+      },
+      "game_total_pace": {
+        "prob": 41,
+        "status": "On Pace: Under"
+      },
+      "model_signal": {
+        "label": "Game Total Under",
+        "prob": 59,
+        "qualifies": false
+      },
+      "pregame_projection": {
+        "exp_home": 25.7,
+        "exp_away": 25.7,
+        "exp_total": 51.4
+      }
+    }
+  ]
 }
