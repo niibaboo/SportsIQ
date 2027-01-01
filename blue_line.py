@@ -3,7 +3,10 @@
 Blue Line v2 — NHL Props + Sharp Streaks + Injury Stub
 """
 
-import math, requests, sys, json
+import math
+import requests
+import sys
+import json
 from datetime import datetime, timezone
 
 BASE = "https://api-web.nhle.com/v1"
@@ -638,3 +641,77 @@ for g in games:
             for j in range(0, 10):
                 p = pois(i, lh) * pois(j, la)
                 if i > j:
+                    ph += p
+                elif j > i:
+                    pa += p
+                else:
+                    pt += p
+        scores = []
+        for i in range(0, 7):
+            for j in range(0, 7):
+                scores.append(((j, i), pois(j, la) * pois(i, lh)))
+        scores.sort(key=lambda x: x[1], reverse=True)
+        top3 = scores[:3]
+
+        props_h = get_props(home, away, True)
+        props_a = get_props(away, home, False)
+        goalie_h = get_goalie_props(home, away)
+        goalie_a = get_goalie_props(away, home)
+
+        def render_props(lst):
+            rows = []
+            for x in lst:
+                badge = ""
+                if x.get("injury_status") == "OUT":
+                    badge = ' <span style="color:#f87171;font-size:10px">OUT</span>'
+                elif x.get("injury_boost"):
+                    badge = ' <span style="color:#4ade80;font-size:10px">+USAGE</span>'
+                rows.append(
+                    f"<div style='display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:6px 0;border-bottom:1px solid #1e3a6a'>"
+                    f"<span style='min-width:120px'>{x['name']} ({x['pos']}){badge}</span>"
+                    f"<span style='text-align:right'>Goal {x['any']*100:.0f}% | 1+Pt {x['pts']*100:.0f}% | SOG {x['sog']:.1f} O1.5 {x['o1']*100:.0f}%</span></div>"
+                )
+            return "".join(rows)
+
+        def render_goalie(lst):
+            return "".join([
+                f"<div style='display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:6px 0;border-bottom:1px solid #1e3a6a'>"
+                f"<span style='min-width:120px'>{x['name']} (G)</span>"
+                f"<span style='text-align:right'>Proj {x['saves_proj']:.1f} saves | O{GOALIE_SAVES_LINE_LOW} {x['o_low']*100:.0f}% | O{GOALIE_SAVES_LINE_HIGH} {x['o_high']*100:.0f}%</span></div>"
+                for x in lst
+            ])
+
+        def render_scores():
+            return "".join([
+                f"<div style='background:#0a1730;border-radius:8px;padding:8px;text-align:center'>"
+                f"<div style='font-size:12px;color:#8aa'>{away} {a}-{h} {home}</div>"
+                f"<div style='font-weight:700;margin-top:2px'>{p*100:.1f}%</div></div>"
+                for (a, h), p in top3
+            ])
+
+        recent_goals_by_team = {home: get_team_recent_goals(home), away: get_team_recent_goals(away)}
+        home_hist = "/".join(str(v) for v in recent_goals_by_team[home]) or "—"
+        away_hist = "/".join(str(v) for v in recent_goals_by_team[away]) or "—"
+
+        win_bar = f"""<div style="margin:10px 0 6px 0"><div style="display:flex;justify-content:space-between;align-items:flex-start;font-size:12px;margin-bottom:4px"><div><div>{away} {pa*100:.0f}%</div><div style="font-size:10px;color:#cbd5e1;margin-top:2px">last {HOT_FORM_MIN_GAMES} (old→new): {away_hist}</div></div><span>Tie {pt*100:.0f}%</span><div style="text-align:right"><div>{home} {ph*100:.0f}%</div><div style="font-size:10px;color:#cbd5e1;margin-top:2px">last {HOT_FORM_MIN_GAMES} (old→new): {home_hist}</div></div></div><div style="display:flex;height:10px;border-radius:999px;overflow:hidden;background:#0a1730"><div style="width:{pa*100:.1f}%;background:#ff4d5a"></div><div style="width:{pt*100:.1f}%;background:#5a5f7a"></div><div style="width:{ph*100:.1f}%;background:#4ea1ff"></div></div></div>"""
+
+        home_o_line, away_o_line = safe_line(lh), safe_line(la)
+        home_u_line, away_u_line = safe_line_under(lh), safe_line_under(la)
+        team_total_line = f"""<p style="margin:4px 0 0;color:#8aa;font-size:12px">Team Total — {away} O{away_o_line} {over_prob(away_o_line,la)*100:.0f}% / U{away_u_line} {under_prob(away_u_line,la)*100:.0f}% · {home} O{home_o_line} {over_prob(home_o_line,lh)*100:.0f}% / U{home_u_line} {under_prob(home_u_line,lh)*100:.0f}%</p>"""
+
+        cards += f"""<div style="background:#0f1e3a;border:1px solid #1e3a6a;border-radius:14px;padding:16px;margin:18px 0"><h3 style="margin:0 0 4px 0">{away} @ {home} <span style="color:#7ec8ff;font-weight:normal;font-size:13px">· {date_label}</span> — Total {tot:.2f}</h3><p style="margin:0;color:#b7c5e6;font-size:13px">Proj: {away} {la:.2f} - {lh:.2f} {home} | O5.5 {o55*100:.0f}%</p>{team_total_line}{win_bar}<div style="margin-top:12px"><div style="font-size:12px;color:#8aa;margin-bottom:6px">Correct Score</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px">{render_scores()}</div></div><details style="margin-top:12px"><summary style="cursor:pointer;color:#4ea1ff;font-size:13px">{home} Props</summary><div style="margin-top:8px">{render_props(props_h) or 'No data'}</div></details><details style="margin-top:8px"><summary style="cursor:pointer;color:#4ea1ff;font-size:13px">{away} Props</summary><div style="margin-top:8px">{render_props(props_a) or 'No data'}</div></details><details style="margin-top:8px"><summary style="cursor:pointer;color:#4ea1ff;font-size:13px">Goalie Saves</summary><div style="margin-top:8px">{render_goalie(goalie_h+goalie_a) or 'No data'}</div></details></div>"""
+
+        match_label = f"{away} @ {home}"
+        game_id = g.get("id")
+
+        for team_label, opp_label, is_home_flag in [(home, away, True), (away, home, False)]:
+            recent_goals = recent_goals_by_team[team_label]
+            if len(recent_goals) >= HOT_FORM_MIN_GAMES:
+                avg5 = round(sum(recent_goals) / len(recent_goals), 2)
+                if avg5 >= HOT_FORM_MIN:
+                    hot_form_entries.append({
+                        "team": team_label, "opponent": opp_label, "is_home": is_home_flag,
+                        "last5_avg": avg5, "game_id": game_id, "date": game_date,
+                    })
+            streak_len = _current_goal_streak(recent_goals)
+            if streak_len >= REAL_STREAK_MIN_LENGTH:
