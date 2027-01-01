@@ -41073,1481 +41073,6 @@
     "total_std": 15.6
   },
   {
-    "date": "2027-01-01T17:00Z",
-    "game_id": "401922067",
-    "league": "WNCAAB",
-    "match": "Michigan Wolverines @ Purdue Boilermakers",
-    "home_team": "Purdue Boilermakers",
-    "away_team": "Michigan Wolverines",
-    "home_abbr": "PUR",
-    "away_abbr": "MICH",
-    "home_team_id": "2509",
-    "away_team_id": "130",
-    "home_props": [
-      {
-        "name": "Averi Aaron",
-        "player_id": "5239976",
-        "position": "F",
-        "reb_proj": 3.6,
-        "ast_proj": 1.7,
-        "ra_proj": 5.4,
-        "pts_proj": 6.4,
-        "pts_proj_raw": 7.5,
-        "tpm_proj": 1.0,
-        "min_avg": 21.4,
-        "min_last": 27.0,
-        "rest_risk": false,
-        "rebs": [
-          4.0,
-          5.0,
-          8.0,
-          7.0,
-          0.0,
-          3.0,
-          2.0
-        ],
-        "asts": [
-          4.0,
-          2.0,
-          1.0,
-          1.0,
-          1.0,
-          0.0,
-          3.0
-        ],
-        "ra_values": [
-          8.0,
-          7.0,
-          9.0,
-          8.0,
-          1.0,
-          3.0,
-          5.0
-        ],
-        "pts": [
-          6.0,
-          15.0,
-          11.0,
-          6.0,
-          0.0,
-          2.0,
-          13.0
-        ],
-        "tpm": [
-          0.0,
-          2.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          3.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Jelena Bulajic",
-        "player_id": "5315054",
-        "position": "G",
-        "reb_proj": 2.9,
-        "ast_proj": 2.7,
-        "ra_proj": 5.6,
-        "pts_proj": 8.0,
-        "pts_proj_raw": 9.3,
-        "tpm_proj": 1.4,
-        "min_avg": 31.4,
-        "min_last": 30.0,
-        "rest_risk": false,
-        "rebs": [
-          5.0,
-          2.0,
-          4.0,
-          3.0,
-          2.0,
-          1.0,
-          2.0
-        ],
-        "asts": [
-          3.0,
-          4.0,
-          3.0,
-          2.0,
-          2.0,
-          6.0,
-          2.0
-        ],
-        "ra_values": [
-          8.0,
-          6.0,
-          7.0,
-          5.0,
-          4.0,
-          7.0,
-          4.0
-        ],
-        "pts": [
-          12.0,
-          20.0,
-          11.0,
-          6.0,
-          9.0,
-          9.0,
-          10.0
-        ],
-        "tpm": [
-          3.0,
-          3.0,
-          0.0,
-          2.0,
-          1.0,
-          1.0,
-          2.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Keona Douwstra",
-        "player_id": "5456419",
-        "position": "G",
-        "reb_proj": 1.7,
-        "ast_proj": 0.7,
-        "ra_proj": 2.4,
-        "pts_proj": 2.9,
-        "pts_proj_raw": 3.4,
-        "tpm_proj": 0.5,
-        "min_avg": 5.3,
-        "min_last": 7.0,
-        "rest_risk": false,
-        "rebs": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0,
-          1.0,
-          0.0
-        ],
-        "asts": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "ra_values": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0,
-          1.0,
-          0.0
-        ],
-        "pts": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          3.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Avery Gordon",
-        "player_id": "5311739",
-        "position": "C",
-        "reb_proj": 4.5,
-        "ast_proj": 0.9,
-        "ra_proj": 5.4,
-        "pts_proj": 8.1,
-        "pts_proj_raw": 9.5,
-        "tpm_proj": 0.4,
-        "min_avg": 17.6,
-        "min_last": 24.0,
-        "rest_risk": false,
-        "rebs": [
-          3.0,
-          4.0,
-          4.0,
-          4.0,
-          6.0,
-          4.0,
-          6.0
-        ],
-        "asts": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0,
-          0.0
-        ],
-        "ra_values": [
-          3.0,
-          4.0,
-          4.0,
-          4.0,
-          6.0,
-          5.0,
-          6.0
-        ],
-        "pts": [
-          4.0,
-          2.0,
-          11.0,
-          15.0,
-          2.0,
-          24.0,
-          6.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Taylor Henderson",
-        "player_id": "5108895",
-        "position": "G",
-        "reb_proj": 5.4,
-        "ast_proj": 2.2,
-        "ra_proj": 7.6,
-        "pts_proj": 8.6,
-        "pts_proj_raw": 10.0,
-        "tpm_proj": 1.2,
-        "min_avg": 33.1,
-        "min_last": 35.0,
-        "rest_risk": false,
-        "rebs": [
-          10.0,
-          3.0,
-          8.0,
-          8.0,
-          10.0,
-          3.0,
-          5.0
-        ],
-        "asts": [
-          3.0,
-          1.0,
-          1.0,
-          6.0,
-          0.0,
-          2.0,
-          3.0
-        ],
-        "ra_values": [
-          13.0,
-          4.0,
-          9.0,
-          14.0,
-          10.0,
-          5.0,
-          8.0
-        ],
-        "pts": [
-          15.0,
-          10.0,
-          9.0,
-          12.0,
-          14.0,
-          8.0,
-          12.0
-        ],
-        "tpm": [
-          1.0,
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          2.0,
-          3.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Kyndall Hunter",
-        "player_id": "4433806",
-        "position": "G",
-        "reb_proj": 3.0,
-        "ast_proj": 3.0,
-        "ra_proj": 6.0,
-        "pts_proj": 7.5,
-        "pts_proj_raw": 8.7,
-        "tpm_proj": 1.2,
-        "min_avg": 33.9,
-        "min_last": 32.0,
-        "rest_risk": false,
-        "rebs": [
-          4.0,
-          4.0,
-          4.0,
-          1.0,
-          3.0,
-          3.0,
-          1.0
-        ],
-        "asts": [
-          2.0,
-          2.0,
-          7.0,
-          3.0,
-          2.0,
-          5.0,
-          3.0
-        ],
-        "ra_values": [
-          6.0,
-          6.0,
-          11.0,
-          4.0,
-          5.0,
-          8.0,
-          4.0
-        ],
-        "pts": [
-          22.0,
-          13.0,
-          6.0,
-          15.0,
-          17.0,
-          3.0,
-          4.0
-        ],
-        "tpm": [
-          4.0,
-          3.0,
-          0.0,
-          1.0,
-          3.0,
-          1.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "McKenna Layden",
-        "player_id": "5175722",
-        "position": "G",
-        "reb_proj": 3.7,
-        "ast_proj": 1.8,
-        "ra_proj": 5.4,
-        "pts_proj": 5.1,
-        "pts_proj_raw": 6.0,
-        "tpm_proj": 1.2,
-        "min_avg": 28.1,
-        "min_last": 35.0,
-        "rest_risk": false,
-        "rebs": [
-          9.0,
-          2.0,
-          2.0,
-          2.0,
-          3.0,
-          5.0,
-          3.0
-        ],
-        "asts": [
-          2.0,
-          0.0,
-          2.0,
-          0.0,
-          2.0,
-          1.0,
-          3.0
-        ],
-        "ra_values": [
-          11.0,
-          2.0,
-          4.0,
-          2.0,
-          5.0,
-          6.0,
-          6.0
-        ],
-        "pts": [
-          3.0,
-          0.0,
-          3.0,
-          5.0,
-          5.0,
-          2.0,
-          9.0
-        ],
-        "tpm": [
-          1.0,
-          0.0,
-          1.0,
-          1.0,
-          1.0,
-          0.0,
-          3.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Anjela Minja",
-        "player_id": "5456422",
-        "position": "C",
-        "reb_proj": 2.3,
-        "ast_proj": 0.9,
-        "ra_proj": 3.2,
-        "pts_proj": 3.0,
-        "pts_proj_raw": 3.6,
-        "tpm_proj": 0.4,
-        "min_avg": 4.5,
-        "min_last": 7.0,
-        "rest_risk": false,
-        "rebs": [
-          1.0,
-          0.0,
-          1.0,
-          0.0,
-          1.0,
-          1.0,
-          3.0
-        ],
-        "asts": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          2.0,
-          0.0,
-          0.0
-        ],
-        "ra_values": [
-          1.0,
-          0.0,
-          1.0,
-          0.0,
-          3.0,
-          1.0,
-          3.0
-        ],
-        "pts": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          2.0,
-          2.0,
-          1.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Aysia Proctor",
-        "player_id": "5175419",
-        "position": "G",
-        "reb_proj": 3.3,
-        "ast_proj": 1.7,
-        "ra_proj": 5.0,
-        "pts_proj": 11.0,
-        "pts_proj_raw": 12.8,
-        "tpm_proj": 1.6,
-        "min_avg": 32.4,
-        "min_last": 34.0,
-        "rest_risk": false,
-        "rebs": [
-          2.0,
-          1.0,
-          1.0,
-          4.0,
-          3.0,
-          0.0,
-          6.0
-        ],
-        "asts": [
-          3.0,
-          0.0,
-          1.0,
-          1.0,
-          1.0,
-          2.0,
-          2.0
-        ],
-        "ra_values": [
-          5.0,
-          1.0,
-          2.0,
-          5.0,
-          4.0,
-          2.0,
-          8.0
-        ],
-        "pts": [
-          16.0,
-          12.0,
-          13.0,
-          19.0,
-          24.0,
-          14.0,
-          12.0
-        ],
-        "tpm": [
-          2.0,
-          2.0,
-          1.0,
-          1.0,
-          5.0,
-          2.0,
-          1.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Katka Sediva",
-        "player_id": "5456421",
-        "position": "F",
-        "reb_proj": 3.1,
-        "ast_proj": 1.7,
-        "ra_proj": 4.9,
-        "pts_proj": 4.7,
-        "pts_proj_raw": 5.5,
-        "tpm_proj": 0.4,
-        "min_avg": 17.7,
-        "min_last": 17.0,
-        "rest_risk": false,
-        "rebs": [
-          1.0,
-          1.0,
-          1.0,
-          5.0,
-          3.0,
-          6.0,
-          0.0
-        ],
-        "asts": [
-          0.0,
-          0.0,
-          0.0,
-          2.0,
-          1.0,
-          3.0,
-          2.0
-        ],
-        "ra_values": [
-          1.0,
-          1.0,
-          1.0,
-          7.0,
-          4.0,
-          9.0,
-          2.0
-        ],
-        "pts": [
-          0.0,
-          0.0,
-          4.0,
-          2.0,
-          4.0,
-          3.0,
-          8.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Saige Stahl",
-        "player_id": "5178283",
-        "position": "F",
-        "reb_proj": 2.8,
-        "ast_proj": 0.9,
-        "ra_proj": 3.7,
-        "pts_proj": 2.8,
-        "pts_proj_raw": 3.3,
-        "tpm_proj": 0.4,
-        "min_avg": 7.5,
-        "min_last": 15.0,
-        "rest_risk": false,
-        "rebs": [
-          1.0,
-          1.0,
-          0.0,
-          3.0,
-          3.0,
-          0.0,
-          4.0
-        ],
-        "asts": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "ra_values": [
-          1.0,
-          1.0,
-          0.0,
-          3.0,
-          3.0,
-          0.0,
-          5.0
-        ],
-        "pts": [
-          1.0,
-          3.0,
-          0.0,
-          0.0,
-          2.0,
-          0.0,
-          0.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      }
-    ],
-    "away_props": [
-      {
-        "name": "Fope Ayo",
-        "player_id": "5455232",
-        "position": "F",
-        "reb_proj": 1.9,
-        "ast_proj": 1.0,
-        "ra_proj": 2.9,
-        "pts_proj": 2.8,
-        "pts_proj_raw": 3.3,
-        "tpm_proj": 0.4,
-        "min_avg": 4.3,
-        "min_last": 3.0,
-        "rest_risk": false,
-        "rebs": [
-          1.0,
-          3.0,
-          0.0,
-          0.0,
-          3.0,
-          0.0,
-          0.0
-        ],
-        "asts": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0,
-          0.0,
-          1.0
-        ],
-        "ra_values": [
-          1.0,
-          3.0,
-          0.0,
-          0.0,
-          4.0,
-          0.0,
-          1.0
-        ],
-        "pts": [
-          5.0,
-          0.0,
-          1.0,
-          0.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Macy Brown",
-        "player_id": "5175688",
-        "position": "G",
-        "reb_proj": 2.1,
-        "ast_proj": 1.3,
-        "ra_proj": 3.4,
-        "pts_proj": 4.1,
-        "pts_proj_raw": 4.7,
-        "tpm_proj": 0.7,
-        "min_avg": 14.8,
-        "min_last": 11.0,
-        "rest_risk": false,
-        "rebs": [
-          0.0,
-          0.0,
-          3.0,
-          2.0,
-          1.0,
-          0.0,
-          1.0
-        ],
-        "asts": [
-          3.0,
-          0.0,
-          2.0,
-          3.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        "ra_values": [
-          3.0,
-          0.0,
-          5.0,
-          5.0,
-          2.0,
-          0.0,
-          1.0
-        ],
-        "pts": [
-          2.0,
-          0.0,
-          8.0,
-          7.0,
-          4.0,
-          2.0,
-          0.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          2.0,
-          1.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Ciara Byars",
-        "player_id": "5311556",
-        "position": "F",
-        "reb_proj": 2.4,
-        "ast_proj": 1.0,
-        "ra_proj": 3.4,
-        "pts_proj": 4.2,
-        "pts_proj_raw": 4.8,
-        "tpm_proj": 0.4,
-        "min_avg": 9.8,
-        "min_last": 12.0,
-        "rest_risk": false,
-        "rebs": [
-          1.0,
-          2.0,
-          2.0,
-          0.0,
-          3.0,
-          0.0,
-          2.0
-        ],
-        "asts": [
-          0.0,
-          0.0,
-          1.0,
-          0.0,
-          1.0,
-          1.0,
-          0.0
-        ],
-        "ra_values": [
-          1.0,
-          2.0,
-          3.0,
-          0.0,
-          4.0,
-          1.0,
-          2.0
-        ],
-        "pts": [
-          0.0,
-          4.0,
-          2.0,
-          0.0,
-          1.0,
-          6.0,
-          4.0
-        ],
-        "tpm": [
-          0.0,
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Devin Cosgriff",
-        "player_id": "5455231",
-        "position": "G",
-        "reb_proj": 1.7,
-        "ast_proj": 0.8,
-        "ra_proj": 2.5,
-        "pts_proj": 3.1,
-        "pts_proj_raw": 3.5,
-        "tpm_proj": 0.5,
-        "min_avg": 6.5,
-        "min_last": 4.0,
-        "rest_risk": false,
-        "rebs": [
-          0.0,
-          1.0,
-          1.0,
-          0.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        "asts": [
-          0.0,
-          0.0,
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "ra_values": [
-          0.0,
-          1.0,
-          2.0,
-          0.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        "pts": [
-          0.0,
-          0.0,
-          2.0,
-          0.0,
-          5.0,
-          0.0,
-          0.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Te'Yala Delfosse",
-        "player_id": "5240186",
-        "position": "G",
-        "reb_proj": 5.2,
-        "ast_proj": 2.7,
-        "ra_proj": 7.8,
-        "pts_proj": 10.0,
-        "pts_proj_raw": 11.5,
-        "tpm_proj": 1.4,
-        "min_avg": 30.5,
-        "min_last": 31.0,
-        "rest_risk": false,
-        "rebs": [
-          2.0,
-          2.0,
-          2.0,
-          3.0,
-          10.0,
-          7.0,
-          7.0
-        ],
-        "asts": [
-          0.0,
-          5.0,
-          3.0,
-          3.0,
-          2.0,
-          4.0,
-          3.0
-        ],
-        "ra_values": [
-          2.0,
-          7.0,
-          5.0,
-          6.0,
-          12.0,
-          11.0,
-          10.0
-        ],
-        "pts": [
-          17.0,
-          11.0,
-          20.0,
-          10.0,
-          19.0,
-          17.0,
-          7.0
-        ],
-        "tpm": [
-          0.0,
-          2.0,
-          2.0,
-          1.0,
-          2.0,
-          1.0,
-          2.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Kendall Dudley",
-        "player_id": "5239705",
-        "position": "G",
-        "reb_proj": 4.6,
-        "ast_proj": 2.2,
-        "ra_proj": 6.8,
-        "pts_proj": 9.0,
-        "pts_proj_raw": 10.4,
-        "tpm_proj": 0.7,
-        "min_avg": 28.2,
-        "min_last": 27.0,
-        "rest_risk": false,
-        "rebs": [
-          6.0,
-          2.0,
-          11.0,
-          4.0,
-          6.0,
-          1.0,
-          6.0
-        ],
-        "asts": [
-          5.0,
-          3.0,
-          3.0,
-          5.0,
-          3.0,
-          2.0,
-          0.0
-        ],
-        "ra_values": [
-          11.0,
-          5.0,
-          14.0,
-          9.0,
-          9.0,
-          3.0,
-          6.0
-        ],
-        "pts": [
-          21.0,
-          4.0,
-          13.0,
-          6.0,
-          17.0,
-          4.0,
-          17.0
-        ],
-        "tpm": [
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0,
-          0.0,
-          1.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Aaiyanna Dunbar",
-        "player_id": "5240187",
-        "position": "F",
-        "reb_proj": 1.8,
-        "ast_proj": 0.8,
-        "ra_proj": 2.6,
-        "pts_proj": 2.8,
-        "pts_proj_raw": 3.2,
-        "tpm_proj": 0.4,
-        "min_avg": 1.6,
-        "min_last": 1.0,
-        "rest_risk": false,
-        "rebs": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "asts": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "ra_values": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "pts": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 6,
-        "tpm_n_games": 6
-      },
-      {
-        "name": "Jessica Fields",
-        "player_id": "5311555",
-        "position": "F",
-        "reb_proj": 2.6,
-        "ast_proj": 0.9,
-        "ra_proj": 3.5,
-        "pts_proj": 4.3,
-        "pts_proj_raw": 5.0,
-        "tpm_proj": 0.4,
-        "min_avg": 8.5,
-        "min_last": 11.0,
-        "rest_risk": false,
-        "rebs": [
-          3.0,
-          1.0,
-          0.0,
-          0.0,
-          8.0,
-          1.0,
-          0.0
-        ],
-        "asts": [
-          1.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ],
-        "ra_values": [
-          4.0,
-          1.0,
-          0.0,
-          0.0,
-          8.0,
-          1.0,
-          1.0
-        ],
-        "pts": [
-          6.0,
-          2.0,
-          1.0,
-          0.0,
-          8.0,
-          4.0,
-          2.0
-        ],
-        "tpm": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Mila Holloway",
-        "player_id": "5240184",
-        "position": "G",
-        "reb_proj": 4.5,
-        "ast_proj": 4.0,
-        "ra_proj": 8.5,
-        "pts_proj": 8.6,
-        "pts_proj_raw": 9.9,
-        "tpm_proj": 1.0,
-        "min_avg": 30.2,
-        "min_last": 27.0,
-        "rest_risk": false,
-        "rebs": [
-          2.0,
-          3.0,
-          3.0,
-          8.0,
-          9.0,
-          4.0,
-          3.0
-        ],
-        "asts": [
-          6.0,
-          10.0,
-          2.0,
-          7.0,
-          6.0,
-          7.0,
-          2.0
-        ],
-        "ra_values": [
-          8.0,
-          13.0,
-          5.0,
-          15.0,
-          15.0,
-          11.0,
-          5.0
-        ],
-        "pts": [
-          12.0,
-          9.0,
-          10.0,
-          20.0,
-          13.0,
-          5.0,
-          11.0
-        ],
-        "tpm": [
-          2.0,
-          0.0,
-          1.0,
-          5.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Dallas Loughridge",
-        "player_id": "5455230",
-        "position": "G",
-        "reb_proj": 2.6,
-        "ast_proj": 4.1,
-        "ra_proj": 6.7,
-        "pts_proj": 8.9,
-        "pts_proj_raw": 10.3,
-        "tpm_proj": 1.3,
-        "min_avg": 28.5,
-        "min_last": 37.0,
-        "rest_risk": false,
-        "rebs": [
-          3.0,
-          1.0,
-          1.0,
-          3.0,
-          2.0,
-          1.0,
-          2.0
-        ],
-        "asts": [
-          7.0,
-          8.0,
-          7.0,
-          4.0,
-          10.0,
-          3.0,
-          3.0
-        ],
-        "ra_values": [
-          10.0,
-          9.0,
-          8.0,
-          7.0,
-          12.0,
-          4.0,
-          5.0
-        ],
-        "pts": [
-          18.0,
-          6.0,
-          11.0,
-          16.0,
-          17.0,
-          13.0,
-          6.0
-        ],
-        "tpm": [
-          3.0,
-          0.0,
-          3.0,
-          1.0,
-          2.0,
-          3.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Courtney Ogden",
-        "player_id": "5175936",
-        "position": "G",
-        "reb_proj": 2.8,
-        "ast_proj": 2.1,
-        "ra_proj": 4.9,
-        "pts_proj": 5.0,
-        "pts_proj_raw": 5.8,
-        "tpm_proj": 0.8,
-        "min_avg": 20.5,
-        "min_last": 18.0,
-        "rest_risk": false,
-        "rebs": [
-          3.0,
-          1.0,
-          3.0,
-          1.0,
-          0.0,
-          3.0,
-          3.0
-        ],
-        "asts": [
-          4.0,
-          3.0,
-          1.0,
-          3.0,
-          2.0,
-          2.0,
-          2.0
-        ],
-        "ra_values": [
-          7.0,
-          4.0,
-          4.0,
-          4.0,
-          2.0,
-          5.0,
-          5.0
-        ],
-        "pts": [
-          6.0,
-          13.0,
-          3.0,
-          8.0,
-          5.0,
-          0.0,
-          4.0
-        ],
-        "tpm": [
-          0.0,
-          3.0,
-          1.0,
-          2.0,
-          1.0,
-          0.0,
-          0.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      },
-      {
-        "name": "Olivia Olson",
-        "player_id": "5240183",
-        "position": "G",
-        "reb_proj": 5.3,
-        "ast_proj": 2.7,
-        "ra_proj": 8.0,
-        "pts_proj": 13.7,
-        "pts_proj_raw": 15.8,
-        "tpm_proj": 1.2,
-        "min_avg": 32.3,
-        "min_last": 38.0,
-        "rest_risk": false,
-        "rebs": [
-          6.0,
-          4.0,
-          7.0,
-          2.0,
-          13.0,
-          2.0,
-          7.0
-        ],
-        "asts": [
-          2.0,
-          4.0,
-          3.0,
-          6.0,
-          1.0,
-          6.0,
-          1.0
-        ],
-        "ra_values": [
-          8.0,
-          8.0,
-          10.0,
-          8.0,
-          14.0,
-          8.0,
-          8.0
-        ],
-        "pts": [
-          22.0,
-          17.0,
-          30.0,
-          11.0,
-          19.0,
-          22.0,
-          21.0
-        ],
-        "tpm": [
-          1.0,
-          4.0,
-          1.0,
-          3.0,
-          1.0,
-          0.0,
-          1.0
-        ],
-        "n_games": 7,
-        "tpm_n_games": 7
-      }
-    ],
-    "home_form": {
-      "avg_scored": 73.6,
-      "avg_allowed": 66.7,
-      "n_games": 7,
-      "source": "current",
-      "scored_list": [
-        85.0,
-        73.0,
-        73.0,
-        86.0,
-        61.0,
-        67.0,
-        70.0
-      ],
-      "allowed_list": [
-        67.0,
-        85.0,
-        61.0,
-        45.0,
-        73.0,
-        77.0,
-        59.0
-      ]
-    },
-    "away_form": {
-      "avg_scored": 96.4,
-      "avg_allowed": 54.3,
-      "n_games": 7,
-      "source": "current",
-      "scored_list": [
-        102.0,
-        96.0,
-        105.0,
-        109.0,
-        93.0,
-        81.0,
-        89.0
-      ],
-      "allowed_list": [
-        56.0,
-        48.0,
-        70.0,
-        33.0,
-        51.0,
-        44.0,
-        78.0
-      ]
-    },
-    "pace": {
-      "home_label": "Fast",
-      "home_pct": 6.3,
-      "away_label": "Fast",
-      "away_pct": 14.2,
-      "verdict": "Fast-paced matchup \u2014 leans Over",
-      "icon": "\ud83d\udd25"
-    },
-    "playstyle": null,
-    "exp_home": 63.0,
-    "exp_away": 83.3,
-    "exp_total": 146.3,
-    "total_std": 15.6
-  },
-  {
     "date": "2027-01-02T22:00Z",
     "game_id": "401922073",
     "league": "WNCAAB",
@@ -49754,6 +48279,1471 @@
     "exp_home": 60.8,
     "exp_away": 68.8,
     "exp_total": 129.7,
+    "total_std": 15.6
+  },
+  {
+    "date": "2027-01-02T22:00Z",
+    "game_id": "401922074",
+    "league": "WNCAAB",
+    "match": "Wisconsin Badgers @ Washington Huskies",
+    "home_team": "Washington Huskies",
+    "away_team": "Wisconsin Badgers",
+    "home_abbr": "WASH",
+    "away_abbr": "WIS",
+    "home_team_id": "264",
+    "away_team_id": "275",
+    "home_props": [
+      {
+        "name": "Nina Cain",
+        "player_id": "5311757",
+        "position": "F",
+        "reb_proj": 1.6,
+        "ast_proj": 0.7,
+        "ra_proj": 2.3,
+        "pts_proj": 3.0,
+        "pts_proj_raw": 3.4,
+        "tpm_proj": 0.4,
+        "min_avg": 3.6,
+        "min_last": 1.0,
+        "rest_risk": false,
+        "rebs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "asts": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ra_values": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "pts": [
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          4.0,
+          0.0,
+          0.0
+        ],
+        "tpm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Brooke Carlson",
+        "player_id": "5242455",
+        "position": "G",
+        "reb_proj": 3.4,
+        "ast_proj": 2.5,
+        "ra_proj": 5.9,
+        "pts_proj": 8.0,
+        "pts_proj_raw": 9.0,
+        "tpm_proj": 1.2,
+        "min_avg": 24.4,
+        "min_last": 33.0,
+        "rest_risk": false,
+        "rebs": [
+          0.0,
+          3.0,
+          5.0,
+          0.0,
+          4.0,
+          3.0,
+          4.0
+        ],
+        "asts": [
+          1.0,
+          3.0,
+          2.0,
+          3.0,
+          2.0,
+          5.0,
+          2.0
+        ],
+        "ra_values": [
+          1.0,
+          6.0,
+          7.0,
+          3.0,
+          6.0,
+          8.0,
+          6.0
+        ],
+        "pts": [
+          8.0,
+          3.0,
+          4.0,
+          4.0,
+          7.0,
+          12.0,
+          16.0
+        ],
+        "tpm": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          3.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Kaelyn Carroll",
+        "player_id": "5311619",
+        "position": "F",
+        "reb_proj": 2.6,
+        "ast_proj": 1.3,
+        "ra_proj": 3.9,
+        "pts_proj": 3.9,
+        "pts_proj_raw": 4.4,
+        "tpm_proj": 0.8,
+        "min_avg": 13.2,
+        "min_last": 3.0,
+        "rest_risk": false,
+        "rebs": [
+          1.0,
+          3.0,
+          1.0,
+          1.0,
+          3.0,
+          4.0,
+          0.0
+        ],
+        "asts": [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          3.0,
+          0.0
+        ],
+        "ra_values": [
+          2.0,
+          4.0,
+          1.0,
+          1.0,
+          4.0,
+          7.0,
+          0.0
+        ],
+        "pts": [
+          0.0,
+          0.0,
+          3.0,
+          0.0,
+          5.0,
+          6.0,
+          0.0
+        ],
+        "tpm": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          2.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Devin Coppinger",
+        "player_id": "5240010",
+        "position": "G",
+        "reb_proj": 2.8,
+        "ast_proj": 1.2,
+        "ra_proj": 4.0,
+        "pts_proj": 7.9,
+        "pts_proj_raw": 9.0,
+        "tpm_proj": 1.5,
+        "min_avg": 30.5,
+        "min_last": 39.0,
+        "rest_risk": false,
+        "rebs": [
+          2.0,
+          4.0,
+          2.0,
+          1.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "asts": [
+          2.0,
+          0.0,
+          0.0,
+          2.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "ra_values": [
+          4.0,
+          4.0,
+          2.0,
+          3.0,
+          3.0,
+          2.0,
+          3.0
+        ],
+        "pts": [
+          7.0,
+          0.0,
+          6.0,
+          9.0,
+          5.0,
+          21.0,
+          8.0
+        ],
+        "tpm": [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          5.0,
+          2.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Amayah Garcia",
+        "player_id": "5456432",
+        "position": "G",
+        "reb_proj": 3.0,
+        "ast_proj": 1.3,
+        "ra_proj": 4.3,
+        "pts_proj": 3.6,
+        "pts_proj_raw": 4.1,
+        "tpm_proj": 0.6,
+        "min_avg": 19.3,
+        "min_last": 20.0,
+        "rest_risk": false,
+        "rebs": [
+          3.0,
+          2.0,
+          2.0,
+          0.0,
+          3.0,
+          4.0,
+          2.0
+        ],
+        "asts": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          4.0,
+          1.0,
+          0.0
+        ],
+        "ra_values": [
+          4.0,
+          2.0,
+          2.0,
+          0.0,
+          7.0,
+          5.0,
+          2.0
+        ],
+        "pts": [
+          2.0,
+          0.0,
+          2.0,
+          3.0,
+          2.0,
+          0.0,
+          3.0
+        ],
+        "tpm": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Avery Howell",
+        "player_id": "5239666",
+        "position": "G",
+        "reb_proj": 4.3,
+        "ast_proj": 1.4,
+        "ra_proj": 5.7,
+        "pts_proj": 11.3,
+        "pts_proj_raw": 12.8,
+        "tpm_proj": 1.9,
+        "min_avg": 24.0,
+        "min_last": 4.0,
+        "rest_risk": true,
+        "rebs": [
+          11.0,
+          6.0,
+          6.0,
+          8.0,
+          7.0,
+          3.0,
+          0.0
+        ],
+        "asts": [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          2.0,
+          1.0,
+          1.0
+        ],
+        "ra_values": [
+          12.0,
+          7.0,
+          6.0,
+          9.0,
+          9.0,
+          4.0,
+          1.0
+        ],
+        "pts": [
+          10.0,
+          26.0,
+          13.0,
+          18.0,
+          19.0,
+          29.0,
+          1.0
+        ],
+        "tpm": [
+          2.0,
+          6.0,
+          1.0,
+          3.0,
+          3.0,
+          4.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Macey Huard",
+        "player_id": "5175995",
+        "position": "G",
+        "reb_proj": 3.2,
+        "ast_proj": 0.9,
+        "ra_proj": 4.2,
+        "pts_proj": 4.6,
+        "pts_proj_raw": 5.2,
+        "tpm_proj": 0.5,
+        "min_avg": 7.9,
+        "min_last": 15.0,
+        "rest_risk": false,
+        "rebs": [
+          4.0,
+          3.0,
+          0.0,
+          2.0,
+          1.0,
+          0.0,
+          7.0
+        ],
+        "asts": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "ra_values": [
+          4.0,
+          4.0,
+          0.0,
+          2.0,
+          1.0,
+          0.0,
+          8.0
+        ],
+        "pts": [
+          5.0,
+          11.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          8.0
+        ],
+        "tpm": [
+          1.0,
+          3.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Brynn McGaughy",
+        "player_id": "5311756",
+        "position": "F",
+        "reb_proj": 5.5,
+        "ast_proj": 1.6,
+        "ra_proj": 7.0,
+        "pts_proj": 8.8,
+        "pts_proj_raw": 10.0,
+        "tpm_proj": 0.9,
+        "min_avg": 24.9,
+        "min_last": 29.0,
+        "rest_risk": false,
+        "rebs": [
+          3.0,
+          2.0,
+          8.0,
+          7.0,
+          5.0,
+          9.0,
+          6.0
+        ],
+        "asts": [
+          2.0,
+          0.0,
+          2.0,
+          0.0,
+          2.0,
+          2.0,
+          1.0
+        ],
+        "ra_values": [
+          5.0,
+          2.0,
+          10.0,
+          7.0,
+          7.0,
+          11.0,
+          7.0
+        ],
+        "pts": [
+          17.0,
+          14.0,
+          5.0,
+          10.0,
+          16.0,
+          11.0,
+          9.0
+        ],
+        "tpm": [
+          3.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Daniella McLean",
+        "player_id": "5311755",
+        "position": "F",
+        "reb_proj": 2.3,
+        "ast_proj": 0.9,
+        "ra_proj": 3.2,
+        "pts_proj": 3.8,
+        "pts_proj_raw": 4.3,
+        "tpm_proj": 0.4,
+        "min_avg": 6.9,
+        "min_last": 12.0,
+        "rest_risk": false,
+        "rebs": [
+          2.0,
+          0.0,
+          0.0,
+          2.0,
+          1.0,
+          1.0,
+          2.0
+        ],
+        "asts": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "ra_values": [
+          2.0,
+          0.0,
+          0.0,
+          2.0,
+          1.0,
+          1.0,
+          3.0
+        ],
+        "pts": [
+          2.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          7.0
+        ],
+        "tpm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Sayvia Sellers",
+        "player_id": "5175965",
+        "position": "G",
+        "reb_proj": 3.8,
+        "ast_proj": 4.7,
+        "ra_proj": 8.5,
+        "pts_proj": 13.5,
+        "pts_proj_raw": 15.3,
+        "tpm_proj": 1.6,
+        "min_avg": 28.9,
+        "min_last": 40.0,
+        "rest_risk": false,
+        "rebs": [
+          3.0,
+          4.0,
+          4.0,
+          4.0,
+          1.0,
+          1.0,
+          7.0
+        ],
+        "asts": [
+          9.0,
+          6.0,
+          6.0,
+          3.0,
+          7.0,
+          6.0,
+          7.0
+        ],
+        "ra_values": [
+          12.0,
+          10.0,
+          10.0,
+          7.0,
+          8.0,
+          7.0,
+          14.0
+        ],
+        "pts": [
+          6.0,
+          28.0,
+          13.0,
+          14.0,
+          22.0,
+          4.0,
+          35.0
+        ],
+        "tpm": [
+          0.0,
+          1.0,
+          3.0,
+          0.0,
+          3.0,
+          0.0,
+          4.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Petra Toman",
+        "player_id": "5456433",
+        "position": "G",
+        "reb_proj": 2.0,
+        "ast_proj": 1.2,
+        "ra_proj": 3.2,
+        "pts_proj": 3.5,
+        "pts_proj_raw": 4.0,
+        "tpm_proj": 0.7,
+        "min_avg": 9.6,
+        "min_last": 3.0,
+        "rest_risk": false,
+        "rebs": [
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          3.0,
+          1.0,
+          0.0
+        ],
+        "asts": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "ra_values": [
+          0.0,
+          0.0,
+          3.0,
+          0.0,
+          4.0,
+          2.0,
+          1.0
+        ],
+        "pts": [
+          0.0,
+          0.0,
+          0.0,
+          3.0,
+          0.0,
+          6.0,
+          0.0
+        ],
+        "tpm": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Tilda Trygger",
+        "player_id": "5238301",
+        "position": "F",
+        "reb_proj": 7.1,
+        "ast_proj": 1.7,
+        "ra_proj": 8.7,
+        "pts_proj": 8.2,
+        "pts_proj_raw": 9.2,
+        "tpm_proj": 0.6,
+        "min_avg": 26.8,
+        "min_last": 33.0,
+        "rest_risk": false,
+        "rebs": [
+          12.0,
+          12.0,
+          11.0,
+          9.0,
+          9.0,
+          8.0,
+          7.0
+        ],
+        "asts": [
+          2.0,
+          3.0,
+          2.0,
+          1.0,
+          2.0,
+          1.0,
+          1.0
+        ],
+        "ra_values": [
+          14.0,
+          15.0,
+          13.0,
+          10.0,
+          11.0,
+          9.0,
+          8.0
+        ],
+        "pts": [
+          19.0,
+          8.0,
+          8.0,
+          13.0,
+          10.0,
+          15.0,
+          4.0
+        ],
+        "tpm": [
+          4.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      }
+    ],
+    "away_props": [
+      {
+        "name": "Shay Bollin",
+        "player_id": "5106234",
+        "position": "G",
+        "reb_proj": 2.2,
+        "ast_proj": 1.4,
+        "ra_proj": 3.6,
+        "pts_proj": 5.1,
+        "pts_proj_raw": 6.0,
+        "tpm_proj": 0.8,
+        "min_avg": 15.2,
+        "min_last": 7.0,
+        "rest_risk": true,
+        "rebs": [
+          3.0,
+          6.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "asts": [
+          1.0,
+          4.0,
+          1.0,
+          0.0,
+          1.0,
+          2.0,
+          0.0
+        ],
+        "ra_values": [
+          4.0,
+          10.0,
+          2.0,
+          1.0,
+          2.0,
+          3.0,
+          0.0
+        ],
+        "pts": [
+          9.0,
+          11.0,
+          1.0,
+          3.0,
+          7.0,
+          9.0,
+          0.0
+        ],
+        "tpm": [
+          2.0,
+          3.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Alicia Courthiau",
+        "player_id": "5456440",
+        "position": "G",
+        "reb_proj": 3.0,
+        "ast_proj": 1.8,
+        "ra_proj": 4.7,
+        "pts_proj": 8.1,
+        "pts_proj_raw": 9.6,
+        "tpm_proj": 0.9,
+        "min_avg": 18.7,
+        "min_last": 18.0,
+        "rest_risk": false,
+        "rebs": [
+          1.0,
+          2.0,
+          2.0,
+          0.0,
+          4.0,
+          1.0,
+          4.0
+        ],
+        "asts": [
+          1.0,
+          1.0,
+          3.0,
+          2.0,
+          0.0,
+          2.0,
+          2.0
+        ],
+        "ra_values": [
+          2.0,
+          3.0,
+          5.0,
+          2.0,
+          4.0,
+          3.0,
+          6.0
+        ],
+        "pts": [
+          2.0,
+          10.0,
+          15.0,
+          12.0,
+          10.0,
+          16.0,
+          6.0
+        ],
+        "tpm": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          3.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Kyrah Daniels",
+        "player_id": "5178528",
+        "position": "G",
+        "reb_proj": 3.7,
+        "ast_proj": 1.9,
+        "ra_proj": 5.7,
+        "pts_proj": 8.2,
+        "pts_proj_raw": 9.7,
+        "tpm_proj": 1.9,
+        "min_avg": 20.8,
+        "min_last": 23.0,
+        "rest_risk": false,
+        "rebs": [
+          3.0,
+          7.0,
+          3.0,
+          2.0
+        ],
+        "asts": [
+          1.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "ra_values": [
+          4.0,
+          9.0,
+          5.0,
+          4.0
+        ],
+        "pts": [
+          7.0,
+          9.0,
+          20.0,
+          8.0
+        ],
+        "tpm": [
+          2.0,
+          3.0,
+          4.0,
+          2.0
+        ],
+        "n_games": 4,
+        "tpm_n_games": 4
+      },
+      {
+        "name": "Addie Deal",
+        "player_id": "5311543",
+        "position": "G",
+        "reb_proj": 3.1,
+        "ast_proj": 1.2,
+        "ra_proj": 4.3,
+        "pts_proj": 9.0,
+        "pts_proj_raw": 10.6,
+        "tpm_proj": 1.5,
+        "min_avg": 23.8,
+        "min_last": 31.0,
+        "rest_risk": false,
+        "rebs": [
+          0.0,
+          1.0,
+          3.0,
+          4.0,
+          1.0,
+          2.0,
+          4.0
+        ],
+        "asts": [
+          1.0,
+          5.0,
+          2.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "ra_values": [
+          1.0,
+          6.0,
+          5.0,
+          4.0,
+          2.0,
+          2.0,
+          4.0
+        ],
+        "pts": [
+          4.0,
+          26.0,
+          6.0,
+          7.0,
+          13.0,
+          11.0,
+          15.0
+        ],
+        "tpm": [
+          0.0,
+          4.0,
+          0.0,
+          0.0,
+          3.0,
+          1.0,
+          3.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Giselle Janowski",
+        "player_id": "5456435",
+        "position": "G",
+        "reb_proj": 2.7,
+        "ast_proj": 1.9,
+        "ra_proj": 4.6,
+        "pts_proj": 4.3,
+        "pts_proj_raw": 5.1,
+        "tpm_proj": 0.7,
+        "min_avg": 15.2,
+        "min_last": 12.0,
+        "rest_risk": false,
+        "rebs": [
+          0.0,
+          4.0,
+          1.0,
+          3.0,
+          5.0,
+          2.0,
+          0.0
+        ],
+        "asts": [
+          4.0,
+          0.0,
+          0.0,
+          2.0,
+          5.0,
+          1.0,
+          1.0
+        ],
+        "ra_values": [
+          4.0,
+          4.0,
+          1.0,
+          5.0,
+          10.0,
+          3.0,
+          1.0
+        ],
+        "pts": [
+          5.0,
+          8.0,
+          5.0,
+          2.0,
+          5.0,
+          2.0,
+          2.0
+        ],
+        "tpm": [
+          1.0,
+          2.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Nikki Kerstein",
+        "player_id": "5311768",
+        "position": "PG",
+        "reb_proj": 2.4,
+        "ast_proj": 1.6,
+        "ra_proj": 4.0,
+        "pts_proj": 2.9,
+        "pts_proj_raw": 3.4,
+        "tpm_proj": 0.4,
+        "min_avg": 9.9,
+        "min_last": 7.0,
+        "rest_risk": false,
+        "rebs": [
+          1.0,
+          2.0,
+          0.0,
+          2.0,
+          1.0,
+          4.0,
+          0.0
+        ],
+        "asts": [
+          1.0,
+          0.0,
+          0.0,
+          2.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        "ra_values": [
+          2.0,
+          2.0,
+          0.0,
+          4.0,
+          2.0,
+          6.0,
+          2.0
+        ],
+        "pts": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.0,
+          0.0
+        ],
+        "tpm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Teagan Mallegni",
+        "player_id": "5240178",
+        "position": "G",
+        "reb_proj": 2.6,
+        "ast_proj": 1.8,
+        "ra_proj": 4.4,
+        "pts_proj": 5.9,
+        "pts_proj_raw": 6.9,
+        "tpm_proj": 0.7,
+        "min_avg": 17.6,
+        "min_last": 17.0,
+        "rest_risk": false,
+        "rebs": [
+          3.0,
+          1.0,
+          4.0,
+          3.0,
+          1.0,
+          2.0,
+          1.0
+        ],
+        "asts": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          2.0
+        ],
+        "ra_values": [
+          4.0,
+          1.0,
+          4.0,
+          4.0,
+          3.0,
+          5.0,
+          3.0
+        ],
+        "pts": [
+          10.0,
+          4.0,
+          9.0,
+          7.0,
+          7.0,
+          7.0,
+          4.0
+        ],
+        "tpm": [
+          1.0,
+          0.0,
+          2.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Leah Nordin",
+        "player_id": "5456439",
+        "position": "G",
+        "reb_proj": 2.1,
+        "ast_proj": 0.9,
+        "ra_proj": 3.0,
+        "pts_proj": 2.9,
+        "pts_proj_raw": 3.4,
+        "tpm_proj": 0.4,
+        "min_avg": 6.2,
+        "min_last": 5.0,
+        "rest_risk": false,
+        "rebs": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          3.0
+        ],
+        "asts": [
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ra_values": [
+          0.0,
+          1.0,
+          0.0,
+          2.0,
+          1.0,
+          0.0,
+          3.0
+        ],
+        "pts": [
+          0.0,
+          3.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0
+        ],
+        "tpm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Caia Rose",
+        "player_id": "5176512",
+        "position": "G",
+        "reb_proj": 1.9,
+        "ast_proj": 2.2,
+        "ra_proj": 4.1,
+        "pts_proj": 3.4,
+        "pts_proj_raw": 4.0,
+        "tpm_proj": 0.4,
+        "min_avg": 12.5,
+        "min_last": 11.0,
+        "rest_risk": false,
+        "rebs": [
+          0.0,
+          2.0,
+          3.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "asts": [
+          0.0,
+          1.0,
+          3.0,
+          3.0,
+          3.0,
+          4.0,
+          1.0
+        ],
+        "ra_values": [
+          0.0,
+          3.0,
+          6.0,
+          5.0,
+          3.0,
+          4.0,
+          1.0
+        ],
+        "pts": [
+          2.0,
+          7.0,
+          2.0,
+          4.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "tpm": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Adaline Sheplee",
+        "player_id": "5456438",
+        "position": "G",
+        "reb_proj": 3.8,
+        "ast_proj": 1.4,
+        "ra_proj": 5.2,
+        "pts_proj": 7.6,
+        "pts_proj_raw": 8.9,
+        "tpm_proj": 0.9,
+        "min_avg": 24.5,
+        "min_last": 30.0,
+        "rest_risk": false,
+        "rebs": [
+          4.0,
+          5.0,
+          6.0,
+          4.0,
+          5.0,
+          2.0,
+          3.0
+        ],
+        "asts": [
+          1.0,
+          3.0,
+          2.0,
+          1.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        "ra_values": [
+          5.0,
+          8.0,
+          8.0,
+          5.0,
+          5.0,
+          4.0,
+          3.0
+        ],
+        "pts": [
+          19.0,
+          7.0,
+          14.0,
+          14.0,
+          9.0,
+          9.0,
+          5.0
+        ],
+        "tpm": [
+          0.0,
+          1.0,
+          1.0,
+          2.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      },
+      {
+        "name": "Laci Steele",
+        "player_id": "5174355",
+        "position": "G",
+        "reb_proj": 4.0,
+        "ast_proj": 2.1,
+        "ra_proj": 6.0,
+        "pts_proj": 5.4,
+        "pts_proj_raw": 6.3,
+        "tpm_proj": 0.8,
+        "min_avg": 18.3,
+        "min_last": 17.0,
+        "rest_risk": false,
+        "rebs": [
+          2.0,
+          4.0,
+          4.0,
+          2.0,
+          5.0,
+          6.0,
+          3.0
+        ],
+        "asts": [
+          0.0,
+          1.0,
+          0.0,
+          3.0,
+          6.0,
+          2.0,
+          1.0
+        ],
+        "ra_values": [
+          2.0,
+          5.0,
+          4.0,
+          5.0,
+          11.0,
+          8.0,
+          4.0
+        ],
+        "pts": [
+          0.0,
+          10.0,
+          2.0,
+          2.0,
+          13.0,
+          6.0,
+          3.0
+        ],
+        "tpm": [
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          1.0
+        ],
+        "n_games": 7,
+        "tpm_n_games": 7
+      }
+    ],
+    "home_form": {
+      "avg_scored": 77.4,
+      "avg_allowed": 53.0,
+      "n_games": 7,
+      "source": "current",
+      "scored_list": [
+        82.0,
+        63.0,
+        60.0,
+        75.0,
+        96.0,
+        91.0,
+        75.0
+      ],
+      "allowed_list": [
+        52.0,
+        82.0,
+        23.0,
+        58.0,
+        47.0,
+        36.0,
+        73.0
+      ]
+    },
+    "away_form": {
+      "avg_scored": 79.0,
+      "avg_allowed": 57.9,
+      "n_games": 7,
+      "source": "current",
+      "scored_list": [
+        62.0,
+        93.0,
+        62.0,
+        77.0,
+        102.0,
+        102.0,
+        55.0
+      ],
+      "allowed_list": [
+        75.0,
+        51.0,
+        76.0,
+        46.0,
+        40.0,
+        38.0,
+        79.0
+      ]
+    },
+    "pace": {
+      "home_label": "Average",
+      "home_pct": -1.2,
+      "away_label": "Average",
+      "away_pct": 3.7,
+      "verdict": "Average pace both sides",
+      "icon": "\u2696\ufe0f"
+    },
+    "playstyle": null,
+    "exp_home": 68.5,
+    "exp_away": 65.6,
+    "exp_total": 134.2,
     "total_std": 15.6
   }
 ]
