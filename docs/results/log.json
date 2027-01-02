@@ -51535,9 +51535,10 @@
     "player_code": "012201",
     "stat_key": "assistances",
     "logged_at": "2026-10-30T13:55:18.250471+00:00",
-    "status": "pending",
-    "result": null,
-    "actual": null
+    "status": "verified",
+    "result": "miss",
+    "actual": 1.0,
+    "verified_at": "2027-01-02T14:19:33.746218+00:00"
   },
   {
     "id": "8d5b2516c402c23e",
